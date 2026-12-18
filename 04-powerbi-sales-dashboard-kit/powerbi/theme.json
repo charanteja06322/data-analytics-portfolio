@@ -1,0 +1,19 @@
+{
+  "name": "Portfolio Blue",
+  "dataColors": ["#2F5D8A", "#E07A3F", "#48C9B0", "#9AA5B1", "#85C1E9", "#C0392B", "#7D3C98", "#F4D03F"],
+  "background": "#FFFFFF",
+  "foreground": "#1B2631",
+  "tableAccent": "#2F5D8A",
+  "good": "#27AE60",
+  "neutral": "#F39C12",
+  "bad": "#C0392B",
+  "maximum": "#2F5D8A",
+  "center": "#F4D03F",
+  "minimum": "#E8EEF4",
+  "textClasses": {
+    "callout": { "fontSize": 28, "fontFace": "Segoe UI Semibold", "color": "#1B2631" },
+    "title":   { "fontSize": 12, "fontFace": "Segoe UI Semibold", "color": "#1B2631" },
+    "header":  { "fontSize": 12, "fontFace": "Segoe UI Semibold", "color": "#1B2631" },
+    "label":   { "fontSize": 10, "fontFace": "Segoe UI", "color": "#52606D" }
+  }
+}

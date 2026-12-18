@@ -1,0 +1,25 @@
+product_key,category,product_name,list_price,unit_cost
+1,Electronics,Wireless Mouse,25.0,9.5
+2,Electronics,Mechanical Keyboard,79.0,38.0
+3,Electronics,USB-C Hub,45.0,21.0
+4,Electronics,Headphones,129.0,78.0
+5,Electronics,Webcam,69.0,30.0
+6,Electronics,Power Bank,35.0,14.0
+7,Home Office,Desk Mat,39.0,14.0
+8,Home Office,Ergonomic Chair,249.0,170.0
+9,Home Office,Desk Lamp,34.0,15.0
+10,Home Office,Monitor Arm,59.0,27.0
+11,Home Office,Cable Organiser,14.0,4.0
+12,Home Office,Footrest,42.0,18.0
+13,Stationery,Notebook Pack,12.5,4.0
+14,Stationery,Gel Pen Set,9.0,2.8
+15,Stationery,Planner,18.0,6.5
+16,Stationery,Markers,9.5,3.4
+17,Stationery,Sticky Notes,6.0,1.8
+18,Stationery,Desk Organiser,22.0,8.0
+19,Fitness,Yoga Mat,29.0,12.0
+20,Fitness,Resistance Bands,19.0,6.0
+21,Fitness,Water Bottle,16.0,5.5
+22,Fitness,Dumbbells,149.0,95.0
+23,Fitness,Jump Rope,11.0,3.5
+24,Fitness,Foam Roller,27.0,10.0

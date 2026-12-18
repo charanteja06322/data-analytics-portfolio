@@ -1,0 +1,3351 @@
+order_id,customer_id,order_date,status,channel
+1,1,2023-11-20,Completed,Mobile App
+2,2,2024-03-02,Completed,Mobile App
+3,3,2023-12-01,Completed,Web
+4,4,2024-04-07,Completed,Mobile App
+5,4,2024-09-06,Completed,Web
+6,5,2024-01-23,Completed,Marketplace
+7,6,2024-04-27,Completed,Marketplace
+8,7,2024-11-08,Cancelled,Mobile App
+9,7,2024-11-13,Completed,Mobile App
+10,7,2024-11-18,Completed,Web
+11,8,2023-05-01,Completed,Web
+12,8,2023-10-10,Completed,Web
+13,8,2023-12-07,Cancelled,Web
+14,8,2023-12-18,Completed,Web
+15,9,2024-02-12,Completed,Mobile App
+16,10,2023-11-26,Completed,Mobile App
+17,10,2024-06-17,Returned,Marketplace
+18,11,2023-09-29,Completed,Marketplace
+19,11,2023-11-16,Returned,Web
+20,12,2023-06-18,Completed,Mobile App
+21,12,2023-07-08,Returned,Mobile App
+22,12,2023-10-13,Completed,Mobile App
+23,13,2023-02-13,Returned,Web
+24,14,2023-11-04,Completed,Mobile App
+25,15,2024-08-21,Completed,Web
+26,15,2024-09-04,Completed,Marketplace
+27,15,2024-12-08,Returned,Marketplace
+28,15,2024-12-15,Completed,Web
+29,16,2023-03-19,Completed,Mobile App
+30,16,2023-04-21,Completed,Web
+31,16,2024-01-08,Completed,Mobile App
+32,16,2024-02-24,Returned,Web
+33,16,2024-07-21,Completed,Mobile App
+34,17,2023-10-12,Completed,Marketplace
+35,18,2024-11-11,Completed,Web
+36,19,2024-11-01,Completed,Mobile App
+37,20,2023-06-27,Completed,Web
+38,20,2023-07-27,Completed,Web
+39,20,2023-12-21,Completed,Web
+40,20,2024-03-13,Completed,Web
+41,21,2023-01-29,Completed,Marketplace
+42,21,2023-02-08,Completed,Mobile App
+43,22,2024-04-15,Completed,Mobile App
+44,23,2023-01-29,Completed,Web
+45,24,2023-08-16,Returned,Web
+46,24,2023-08-27,Completed,Mobile App
+47,25,2023-12-19,Completed,Web
+48,26,2024-09-27,Completed,Web
+49,27,2023-03-17,Completed,Web
+50,28,2024-05-01,Completed,Mobile App
+51,28,2024-06-09,Completed,Web
+52,28,2024-08-05,Completed,Marketplace
+53,29,2024-01-18,Completed,Mobile App
+54,29,2024-04-15,Returned,Web
+55,29,2024-05-31,Completed,Web
+56,29,2024-07-20,Completed,Web
+57,29,2024-09-22,Cancelled,Marketplace
+58,29,2024-09-27,Completed,Web
+59,30,2023-04-24,Completed,Mobile App
+60,30,2023-05-20,Completed,Web
+61,31,2024-08-27,Cancelled,Web
+62,32,2024-08-17,Completed,Mobile App
+63,33,2023-12-06,Completed,Mobile App
+64,33,2023-12-11,Cancelled,Web
+65,33,2024-04-01,Completed,Web
+66,33,2024-08-10,Completed,Web
+67,34,2024-11-08,Completed,Marketplace
+68,35,2024-03-27,Completed,Web
+69,36,2024-09-25,Completed,Mobile App
+70,36,2024-11-22,Completed,Marketplace
+71,37,2024-11-15,Completed,Mobile App
+72,38,2024-02-22,Completed,Web
+73,39,2023-08-02,Completed,Mobile App
+74,40,2023-04-17,Completed,Web
+75,41,2024-02-23,Completed,Web
+76,41,2024-06-13,Cancelled,Web
+77,41,2024-08-23,Completed,Marketplace
+78,42,2023-06-12,Completed,Marketplace
+79,42,2023-08-02,Completed,Web
+80,43,2024-06-28,Completed,Web
+81,43,2024-07-18,Cancelled,Web
+82,44,2024-10-26,Completed,Web
+83,45,2023-06-22,Completed,Web
+84,45,2023-07-23,Completed,Mobile App
+85,46,2024-01-30,Completed,Mobile App
+86,47,2023-02-19,Completed,Web
+87,48,2023-05-31,Completed,Web
+88,48,2023-08-19,Completed,Mobile App
+89,49,2023-10-01,Completed,Mobile App
+90,49,2023-11-11,Completed,Mobile App
+91,50,2024-10-04,Completed,Mobile App
+92,50,2024-10-17,Completed,Mobile App
+93,50,2024-12-07,Completed,Mobile App
+94,51,2024-12-05,Completed,Mobile App
+95,52,2024-04-03,Completed,Marketplace
+96,53,2024-02-17,Completed,Web
+97,54,2024-02-04,Completed,Web
+98,55,2023-03-12,Completed,Web
+99,55,2023-05-27,Completed,Mobile App
+100,56,2023-09-23,Completed,Web
+101,56,2023-10-02,Completed,Web
+102,56,2023-10-07,Completed,Web
+103,57,2024-12-02,Completed,Web
+104,58,2023-11-02,Completed,Mobile App
+105,58,2023-11-17,Completed,Web
+106,58,2024-01-11,Completed,Web
+107,59,2023-06-15,Completed,Marketplace
+108,59,2023-09-20,Completed,Web
+109,59,2023-12-17,Completed,Web
+110,59,2024-03-16,Completed,Mobile App
+111,60,2023-07-02,Completed,Marketplace
+112,60,2023-10-05,Completed,Web
+113,60,2023-10-19,Completed,Web
+114,60,2023-11-25,Completed,Web
+115,60,2023-12-01,Completed,Mobile App
+116,61,2024-05-31,Completed,Web
+117,62,2023-02-14,Completed,Marketplace
+118,62,2023-03-07,Cancelled,Web
+119,62,2023-04-15,Completed,Mobile App
+120,62,2023-05-23,Completed,Mobile App
+121,62,2023-06-05,Completed,Web
+122,62,2023-06-10,Completed,Web
+123,62,2023-07-02,Cancelled,Web
+124,63,2024-11-18,Completed,Mobile App
+125,63,2024-11-24,Completed,Mobile App
+126,64,2024-09-15,Cancelled,Mobile App
+127,64,2024-10-06,Returned,Web
+128,65,2024-02-21,Returned,Mobile App
+129,65,2024-03-06,Completed,Mobile App
+130,65,2024-03-20,Completed,Web
+131,66,2023-12-12,Completed,Mobile App
+132,66,2024-01-25,Cancelled,Mobile App
+133,66,2024-02-27,Completed,Web
+134,66,2024-03-15,Completed,Marketplace
+135,67,2024-07-01,Returned,Web
+136,67,2024-09-15,Completed,Web
+137,68,2024-02-08,Completed,Web
+138,68,2024-03-19,Completed,Web
+139,68,2024-05-04,Returned,Web
+140,68,2024-05-24,Completed,Mobile App
+141,68,2024-09-12,Completed,Web
+142,69,2023-12-08,Completed,Mobile App
+143,69,2024-01-24,Cancelled,Mobile App
+144,70,2023-09-09,Completed,Mobile App
+145,71,2023-11-17,Completed,Web
+146,72,2024-06-13,Completed,Web
+147,72,2024-06-22,Completed,Web
+148,73,2023-02-27,Completed,Mobile App
+149,73,2023-03-04,Completed,Web
+150,73,2023-04-24,Completed,Marketplace
+151,73,2023-07-04,Completed,Web
+152,74,2023-01-22,Returned,Marketplace
+153,75,2024-05-19,Completed,Mobile App
+154,75,2024-07-15,Completed,Web
+155,76,2023-09-25,Completed,Marketplace
+156,77,2024-08-11,Completed,Web
+157,78,2023-01-24,Completed,Web
+158,78,2023-04-08,Completed,Marketplace
+159,78,2023-07-31,Completed,Mobile App
+160,78,2023-08-14,Completed,Marketplace
+161,78,2023-10-11,Completed,Web
+162,78,2023-10-25,Completed,Web
+163,78,2024-03-02,Completed,Marketplace
+164,78,2024-07-20,Completed,Web
+165,78,2024-09-04,Completed,Web
+166,78,2024-09-21,Completed,Web
+167,78,2024-11-06,Completed,Web
+168,78,2024-12-05,Completed,Web
+169,79,2024-10-08,Completed,Mobile App
+170,80,2023-04-01,Completed,Web
+171,80,2023-04-06,Completed,Mobile App
+172,80,2023-07-10,Completed,Web
+173,80,2023-08-26,Completed,Web
+174,80,2023-09-07,Cancelled,Web
+175,81,2023-11-06,Returned,Mobile App
+176,82,2024-11-19,Completed,Web
+177,83,2023-03-27,Completed,Mobile App
+178,84,2024-04-11,Completed,Web
+179,84,2024-05-23,Returned,Mobile App
+180,85,2024-05-31,Completed,Web
+181,86,2023-11-14,Completed,Web
+182,87,2023-03-06,Completed,Marketplace
+183,87,2023-05-27,Completed,Web
+184,88,2024-01-14,Returned,Web
+185,89,2023-11-09,Completed,Mobile App
+186,90,2024-09-21,Completed,Mobile App
+187,91,2024-05-03,Completed,Mobile App
+188,92,2023-09-10,Completed,Mobile App
+189,93,2023-03-02,Completed,Mobile App
+190,93,2023-04-09,Completed,Web
+191,94,2024-02-25,Completed,Web
+192,95,2023-07-21,Completed,Web
+193,95,2023-08-17,Completed,Web
+194,95,2024-04-10,Completed,Marketplace
+195,96,2024-05-02,Completed,Web
+196,97,2024-09-18,Completed,Mobile App
+197,97,2024-10-16,Completed,Mobile App
+198,98,2023-10-03,Completed,Web
+199,98,2023-11-12,Completed,Web
+200,98,2023-12-20,Completed,Web
+201,99,2024-10-15,Returned,Mobile App
+202,100,2024-01-24,Completed,Web
+203,100,2024-01-29,Completed,Mobile App
+204,100,2024-02-03,Completed,Web
+205,100,2024-02-08,Completed,Mobile App
+206,100,2024-03-06,Returned,Mobile App
+207,100,2024-03-30,Cancelled,Web
+208,101,2024-01-09,Completed,Web
+209,101,2024-01-19,Completed,Mobile App
+210,101,2024-02-03,Completed,Mobile App
+211,101,2024-04-08,Completed,Web
+212,101,2024-07-10,Completed,Web
+213,102,2024-06-22,Completed,Web
+214,102,2024-06-30,Completed,Marketplace
+215,103,2024-07-24,Completed,Web
+216,104,2024-10-08,Completed,Mobile App
+217,104,2024-11-09,Completed,Marketplace
+218,105,2024-12-05,Completed,Mobile App
+219,106,2023-04-16,Completed,Marketplace
+220,106,2023-10-09,Cancelled,Marketplace
+221,107,2023-11-02,Completed,Web
+222,108,2024-11-06,Completed,Marketplace
+223,109,2023-08-11,Completed,Marketplace
+224,110,2023-01-19,Completed,Web
+225,110,2023-03-04,Completed,Marketplace
+226,110,2023-04-11,Returned,Web
+227,111,2024-02-18,Completed,Mobile App
+228,112,2024-06-22,Completed,Mobile App
+229,112,2024-08-23,Completed,Mobile App
+230,112,2024-10-06,Completed,Web
+231,112,2024-11-12,Cancelled,Mobile App
+232,113,2024-06-17,Completed,Web
+233,114,2024-07-26,Completed,Web
+234,114,2024-11-07,Completed,Mobile App
+235,115,2024-04-13,Cancelled,Mobile App
+236,115,2024-05-11,Completed,Web
+237,115,2024-05-16,Completed,Marketplace
+238,115,2024-05-30,Completed,Mobile App
+239,116,2023-05-04,Completed,Mobile App
+240,116,2023-06-25,Completed,Mobile App
+241,116,2023-07-04,Completed,Web
+242,116,2023-08-11,Completed,Web
+243,116,2023-09-22,Completed,Web
+244,116,2023-11-14,Completed,Mobile App
+245,117,2024-09-05,Completed,Mobile App
+246,117,2024-10-13,Returned,Web
+247,118,2023-10-31,Completed,Mobile App
+248,119,2024-09-05,Completed,Web
+249,119,2024-09-25,Completed,Marketplace
+250,120,2024-08-19,Completed,Marketplace
+251,120,2024-09-26,Completed,Web
+252,120,2024-10-11,Completed,Web
+253,121,2024-11-29,Completed,Marketplace
+254,122,2023-01-11,Completed,Mobile App
+255,122,2023-01-16,Completed,Web
+256,122,2023-02-12,Completed,Web
+257,122,2023-04-25,Completed,Web
+258,122,2023-04-30,Completed,Mobile App
+259,123,2024-09-04,Completed,Marketplace
+260,123,2024-11-02,Completed,Mobile App
+261,123,2024-11-24,Completed,Marketplace
+262,124,2024-03-22,Completed,Mobile App
+263,125,2023-12-12,Completed,Web
+264,126,2024-07-14,Completed,Mobile App
+265,126,2024-11-08,Completed,Mobile App
+266,127,2024-10-28,Completed,Web
+267,127,2024-11-24,Completed,Mobile App
+268,127,2024-12-06,Completed,Marketplace
+269,128,2024-01-07,Completed,Mobile App
+270,129,2023-03-15,Completed,Mobile App
+271,129,2023-09-13,Completed,Mobile App
+272,130,2024-05-26,Returned,Web
+273,130,2024-06-25,Completed,Mobile App
+274,130,2024-07-21,Completed,Marketplace
+275,131,2023-06-16,Completed,Mobile App
+276,131,2023-08-17,Completed,Web
+277,132,2023-06-19,Completed,Web
+278,132,2023-07-04,Completed,Mobile App
+279,132,2023-11-17,Completed,Web
+280,133,2023-06-14,Completed,Marketplace
+281,133,2023-10-24,Completed,Web
+282,133,2023-10-30,Completed,Web
+283,133,2023-11-25,Completed,Web
+284,134,2023-06-05,Completed,Mobile App
+285,135,2024-10-13,Completed,Web
+286,136,2023-09-30,Completed,Marketplace
+287,136,2023-10-05,Completed,Web
+288,136,2023-12-04,Completed,Marketplace
+289,136,2024-01-05,Completed,Mobile App
+290,136,2024-06-05,Returned,Web
+291,136,2024-07-03,Completed,Web
+292,136,2024-09-21,Completed,Mobile App
+293,137,2023-03-21,Completed,Marketplace
+294,137,2023-03-30,Returned,Web
+295,137,2023-05-11,Completed,Mobile App
+296,137,2023-06-22,Completed,Web
+297,138,2023-05-19,Completed,Web
+298,139,2023-10-14,Completed,Web
+299,140,2023-09-13,Completed,Marketplace
+300,140,2023-09-18,Completed,Web
+301,140,2023-09-25,Completed,Mobile App
+302,140,2023-11-15,Completed,Mobile App
+303,141,2023-08-17,Completed,Mobile App
+304,142,2024-10-26,Completed,Web
+305,143,2024-09-08,Completed,Mobile App
+306,143,2024-10-27,Cancelled,Web
+307,144,2024-02-26,Completed,Web
+308,145,2024-11-30,Completed,Marketplace
+309,145,2024-12-05,Completed,Web
+310,145,2024-12-10,Completed,Web
+311,146,2023-09-11,Completed,Marketplace
+312,147,2023-05-05,Returned,Mobile App
+313,147,2023-05-19,Returned,Mobile App
+314,147,2023-05-24,Completed,Marketplace
+315,147,2023-06-18,Completed,Web
+316,147,2023-08-07,Completed,Marketplace
+317,148,2023-07-16,Completed,Marketplace
+318,148,2023-09-23,Completed,Web
+319,148,2023-12-24,Completed,Mobile App
+320,149,2023-03-09,Completed,Web
+321,150,2024-11-04,Completed,Marketplace
+322,150,2024-12-11,Completed,Mobile App
+323,151,2023-06-07,Completed,Web
+324,152,2023-11-14,Completed,Mobile App
+325,153,2023-06-04,Completed,Web
+326,154,2024-12-03,Completed,Web
+327,155,2023-04-30,Completed,Web
+328,156,2024-01-06,Completed,Web
+329,156,2024-01-23,Completed,Mobile App
+330,156,2024-03-06,Completed,Web
+331,156,2024-03-27,Completed,Web
+332,156,2024-04-08,Completed,Marketplace
+333,157,2024-11-10,Completed,Mobile App
+334,158,2024-01-17,Completed,Mobile App
+335,158,2024-02-08,Completed,Web
+336,159,2024-10-12,Completed,Mobile App
+337,160,2024-09-29,Completed,Marketplace
+338,160,2024-11-23,Completed,Mobile App
+339,161,2024-07-14,Completed,Mobile App
+340,162,2024-06-20,Completed,Mobile App
+341,162,2024-11-21,Completed,Marketplace
+342,163,2024-02-25,Completed,Web
+343,163,2024-04-01,Completed,Web
+344,164,2024-02-25,Completed,Mobile App
+345,164,2024-03-24,Completed,Web
+346,164,2024-04-28,Completed,Web
+347,165,2024-08-30,Completed,Web
+348,165,2024-10-04,Completed,Web
+349,165,2024-12-20,Completed,Web
+350,166,2023-11-07,Completed,Web
+351,167,2024-11-06,Completed,Marketplace
+352,168,2024-09-17,Completed,Web
+353,169,2023-09-20,Completed,Web
+354,170,2023-11-09,Completed,Marketplace
+355,171,2024-05-30,Completed,Mobile App
+356,171,2024-09-13,Completed,Mobile App
+357,171,2024-09-18,Completed,Web
+358,172,2024-10-27,Completed,Marketplace
+359,173,2023-03-23,Completed,Mobile App
+360,174,2023-03-05,Returned,Mobile App
+361,175,2023-07-21,Completed,Marketplace
+362,175,2023-07-26,Completed,Web
+363,176,2023-11-23,Completed,Web
+364,177,2023-05-10,Completed,Web
+365,177,2023-06-04,Completed,Mobile App
+366,177,2023-08-26,Completed,Web
+367,177,2024-01-19,Completed,Marketplace
+368,177,2024-01-24,Completed,Web
+369,178,2024-01-26,Completed,Mobile App
+370,179,2024-01-15,Completed,Mobile App
+371,179,2024-03-08,Cancelled,Web
+372,179,2024-03-30,Completed,Web
+373,180,2024-10-29,Completed,Web
+374,181,2024-06-17,Completed,Web
+375,181,2024-10-08,Completed,Mobile App
+376,181,2024-10-15,Completed,Mobile App
+377,181,2024-11-28,Completed,Mobile App
+378,182,2023-07-23,Completed,Web
+379,182,2023-08-13,Completed,Web
+380,182,2023-09-04,Completed,Mobile App
+381,183,2024-07-20,Completed,Web
+382,183,2024-08-01,Returned,Marketplace
+383,183,2024-09-07,Completed,Web
+384,183,2024-10-05,Completed,Marketplace
+385,184,2024-07-18,Completed,Web
+386,185,2024-04-21,Completed,Mobile App
+387,186,2024-04-24,Completed,Web
+388,187,2023-09-01,Completed,Marketplace
+389,188,2024-05-27,Completed,Marketplace
+390,188,2024-09-23,Completed,Web
+391,189,2023-04-14,Completed,Mobile App
+392,190,2024-03-18,Completed,Web
+393,191,2024-11-02,Cancelled,Web
+394,192,2024-11-29,Completed,Marketplace
+395,193,2023-08-11,Completed,Web
+396,194,2023-08-21,Completed,Mobile App
+397,194,2023-09-15,Completed,Mobile App
+398,194,2023-10-06,Completed,Mobile App
+399,194,2023-11-17,Completed,Web
+400,195,2024-03-13,Completed,Mobile App
+401,195,2024-06-28,Completed,Marketplace
+402,196,2023-10-25,Completed,Web
+403,196,2024-04-08,Completed,Web
+404,196,2024-07-25,Completed,Mobile App
+405,196,2024-07-30,Completed,Mobile App
+406,196,2024-08-25,Completed,Web
+407,197,2024-06-06,Completed,Mobile App
+408,198,2023-06-19,Completed,Web
+409,199,2023-05-21,Returned,Marketplace
+410,199,2023-07-20,Completed,Web
+411,199,2023-07-30,Completed,Mobile App
+412,200,2023-03-05,Completed,Mobile App
+413,200,2023-03-28,Completed,Marketplace
+414,200,2023-04-15,Completed,Mobile App
+415,200,2024-01-02,Completed,Mobile App
+416,200,2024-01-28,Completed,Mobile App
+417,201,2023-11-27,Completed,Web
+418,201,2023-12-22,Completed,Web
+419,202,2023-06-06,Completed,Web
+420,202,2023-09-25,Cancelled,Marketplace
+421,202,2023-11-10,Completed,Mobile App
+422,202,2023-12-06,Completed,Web
+423,202,2023-12-12,Completed,Mobile App
+424,202,2023-12-29,Completed,Mobile App
+425,202,2024-01-09,Completed,Mobile App
+426,202,2024-02-04,Cancelled,Web
+427,202,2024-02-10,Completed,Web
+428,202,2024-04-23,Completed,Marketplace
+429,202,2024-06-07,Completed,Web
+430,202,2024-06-13,Completed,Web
+431,202,2024-07-25,Completed,Mobile App
+432,202,2024-08-09,Completed,Web
+433,202,2024-09-29,Returned,Mobile App
+434,202,2024-10-18,Completed,Web
+435,203,2023-08-17,Completed,Web
+436,204,2024-10-23,Completed,Web
+437,205,2024-08-08,Completed,Web
+438,206,2024-08-13,Completed,Web
+439,206,2024-08-25,Completed,Web
+440,207,2024-02-24,Completed,Marketplace
+441,208,2023-03-23,Completed,Web
+442,209,2024-06-12,Completed,Mobile App
+443,209,2024-07-08,Completed,Web
+444,209,2024-09-03,Completed,Marketplace
+445,210,2024-03-11,Completed,Web
+446,210,2024-03-31,Returned,Marketplace
+447,211,2024-09-28,Completed,Mobile App
+448,212,2023-12-27,Completed,Web
+449,213,2023-05-21,Cancelled,Marketplace
+450,214,2024-03-06,Completed,Web
+451,215,2023-11-26,Completed,Marketplace
+452,215,2024-01-14,Completed,Mobile App
+453,215,2024-01-24,Completed,Mobile App
+454,215,2024-03-04,Completed,Web
+455,216,2024-04-15,Completed,Marketplace
+456,216,2024-05-06,Completed,Web
+457,217,2023-10-17,Returned,Web
+458,218,2023-08-29,Returned,Mobile App
+459,218,2023-10-25,Completed,Web
+460,218,2023-11-14,Completed,Marketplace
+461,218,2024-03-28,Completed,Web
+462,219,2023-04-11,Completed,Mobile App
+463,219,2023-04-20,Completed,Mobile App
+464,219,2023-04-25,Completed,Web
+465,219,2023-05-06,Completed,Mobile App
+466,219,2023-07-16,Completed,Web
+467,219,2023-11-09,Completed,Web
+468,220,2024-11-24,Completed,Mobile App
+469,220,2024-12-07,Completed,Mobile App
+470,221,2024-06-28,Completed,Web
+471,221,2024-07-10,Cancelled,Marketplace
+472,221,2024-07-17,Completed,Mobile App
+473,222,2023-12-03,Completed,Web
+474,222,2024-01-21,Completed,Web
+475,222,2024-01-26,Completed,Web
+476,222,2024-02-12,Completed,Mobile App
+477,223,2023-06-26,Cancelled,Web
+478,223,2023-11-09,Completed,Marketplace
+479,224,2024-03-26,Completed,Web
+480,224,2024-04-08,Completed,Web
+481,225,2023-11-01,Completed,Web
+482,225,2024-01-01,Completed,Web
+483,225,2024-02-09,Completed,Mobile App
+484,225,2024-10-04,Completed,Mobile App
+485,226,2024-03-24,Completed,Web
+486,227,2023-03-18,Completed,Web
+487,227,2023-03-27,Completed,Mobile App
+488,228,2023-06-05,Completed,Web
+489,229,2024-06-10,Completed,Marketplace
+490,229,2024-09-14,Completed,Mobile App
+491,229,2024-10-11,Completed,Web
+492,229,2024-12-24,Completed,Marketplace
+493,230,2023-03-07,Completed,Web
+494,231,2024-05-14,Completed,Mobile App
+495,231,2024-07-02,Completed,Marketplace
+496,231,2024-09-05,Completed,Mobile App
+497,232,2023-10-25,Completed,Mobile App
+498,232,2023-11-27,Completed,Mobile App
+499,232,2024-01-25,Completed,Mobile App
+500,232,2024-02-07,Completed,Mobile App
+501,232,2024-04-01,Completed,Mobile App
+502,232,2024-04-06,Completed,Web
+503,232,2024-04-17,Completed,Mobile App
+504,233,2023-01-28,Completed,Mobile App
+505,233,2023-07-14,Completed,Marketplace
+506,234,2024-07-05,Completed,Marketplace
+507,234,2024-09-04,Completed,Web
+508,235,2024-05-04,Returned,Mobile App
+509,235,2024-05-28,Completed,Mobile App
+510,236,2024-08-03,Completed,Marketplace
+511,237,2024-09-18,Completed,Mobile App
+512,237,2024-09-29,Completed,Mobile App
+513,238,2024-06-22,Completed,Web
+514,238,2024-08-27,Completed,Mobile App
+515,239,2024-08-27,Completed,Marketplace
+516,239,2024-09-01,Completed,Marketplace
+517,239,2024-10-01,Completed,Marketplace
+518,239,2024-11-21,Completed,Web
+519,240,2023-04-07,Returned,Web
+520,240,2023-07-14,Completed,Mobile App
+521,241,2024-10-09,Completed,Mobile App
+522,241,2024-12-19,Completed,Web
+523,242,2024-10-20,Completed,Web
+524,243,2024-05-14,Completed,Web
+525,243,2024-05-19,Completed,Web
+526,244,2024-07-15,Returned,Mobile App
+527,245,2024-06-26,Returned,Mobile App
+528,246,2024-09-16,Completed,Mobile App
+529,246,2024-10-03,Cancelled,Web
+530,247,2024-09-24,Cancelled,Web
+531,248,2024-01-19,Returned,Mobile App
+532,248,2024-01-24,Completed,Web
+533,248,2024-01-29,Completed,Mobile App
+534,248,2024-03-22,Returned,Web
+535,249,2024-08-02,Completed,Marketplace
+536,249,2024-09-04,Completed,Mobile App
+537,250,2024-10-25,Completed,Web
+538,251,2023-08-03,Completed,Marketplace
+539,252,2023-02-04,Completed,Mobile App
+540,253,2023-05-04,Completed,Web
+541,253,2023-08-10,Completed,Mobile App
+542,254,2023-02-03,Completed,Marketplace
+543,254,2023-02-10,Completed,Web
+544,254,2023-02-16,Completed,Mobile App
+545,255,2023-11-08,Completed,Mobile App
+546,255,2024-03-29,Completed,Marketplace
+547,256,2023-01-31,Cancelled,Web
+548,257,2023-07-21,Completed,Mobile App
+549,257,2023-08-13,Cancelled,Web
+550,257,2023-09-14,Completed,Marketplace
+551,258,2023-07-06,Completed,Mobile App
+552,258,2023-09-17,Completed,Mobile App
+553,259,2024-05-19,Cancelled,Web
+554,260,2023-07-04,Completed,Mobile App
+555,261,2024-10-26,Cancelled,Web
+556,262,2023-06-06,Completed,Web
+557,263,2024-12-09,Completed,Mobile App
+558,264,2024-02-21,Completed,Web
+559,265,2023-06-25,Completed,Web
+560,266,2023-02-23,Completed,Mobile App
+561,267,2023-09-01,Completed,Web
+562,268,2024-03-10,Completed,Mobile App
+563,269,2023-03-30,Completed,Web
+564,269,2023-05-23,Completed,Web
+565,269,2023-05-28,Completed,Mobile App
+566,269,2023-10-15,Completed,Mobile App
+567,269,2024-01-07,Completed,Mobile App
+568,269,2024-01-12,Completed,Web
+569,270,2023-05-01,Completed,Web
+570,271,2023-03-30,Returned,Web
+571,272,2024-05-03,Completed,Marketplace
+572,272,2024-07-21,Completed,Marketplace
+573,272,2024-11-10,Completed,Web
+574,273,2023-03-07,Completed,Marketplace
+575,274,2023-02-10,Completed,Web
+576,274,2023-03-16,Cancelled,Web
+577,274,2023-07-25,Completed,Web
+578,274,2023-08-12,Completed,Mobile App
+579,274,2023-08-27,Completed,Web
+580,275,2023-11-30,Completed,Mobile App
+581,275,2024-02-29,Completed,Web
+582,275,2024-05-13,Completed,Web
+583,276,2023-08-07,Completed,Web
+584,276,2023-10-24,Completed,Marketplace
+585,276,2024-02-16,Completed,Mobile App
+586,276,2024-02-21,Completed,Web
+587,277,2024-02-18,Returned,Mobile App
+588,278,2024-11-14,Cancelled,Mobile App
+589,278,2024-11-26,Completed,Marketplace
+590,279,2024-09-07,Cancelled,Mobile App
+591,280,2024-01-18,Completed,Mobile App
+592,281,2024-04-01,Completed,Web
+593,281,2024-05-21,Completed,Web
+594,282,2024-07-28,Completed,Web
+595,282,2024-12-03,Completed,Web
+596,282,2024-12-26,Completed,Mobile App
+597,282,2024-12-31,Completed,Mobile App
+598,283,2023-11-07,Completed,Mobile App
+599,283,2023-12-19,Completed,Mobile App
+600,284,2024-04-20,Completed,Mobile App
+601,285,2023-06-09,Completed,Mobile App
+602,286,2024-03-19,Completed,Marketplace
+603,286,2024-04-24,Completed,Web
+604,286,2024-07-11,Completed,Marketplace
+605,286,2024-07-16,Cancelled,Mobile App
+606,286,2024-08-06,Completed,Web
+607,286,2024-08-22,Completed,Marketplace
+608,287,2023-07-12,Completed,Marketplace
+609,287,2023-07-17,Cancelled,Web
+610,287,2023-09-02,Completed,Mobile App
+611,288,2023-05-19,Completed,Web
+612,289,2024-06-22,Completed,Web
+613,289,2024-07-08,Completed,Marketplace
+614,290,2024-03-04,Completed,Web
+615,290,2024-04-11,Completed,Web
+616,290,2024-04-23,Completed,Web
+617,291,2023-10-13,Completed,Web
+618,291,2024-08-05,Completed,Marketplace
+619,291,2024-08-13,Completed,Web
+620,291,2024-08-18,Completed,Web
+621,292,2023-02-15,Completed,Web
+622,292,2023-06-02,Completed,Mobile App
+623,292,2023-06-26,Returned,Marketplace
+624,293,2023-07-10,Completed,Web
+625,293,2023-09-03,Completed,Mobile App
+626,293,2023-12-31,Completed,Mobile App
+627,293,2024-01-05,Completed,Mobile App
+628,293,2024-01-27,Completed,Marketplace
+629,294,2024-07-24,Completed,Web
+630,294,2024-12-26,Completed,Web
+631,295,2023-12-23,Completed,Mobile App
+632,295,2024-03-12,Completed,Mobile App
+633,296,2024-11-06,Completed,Web
+634,297,2024-09-27,Completed,Mobile App
+635,298,2024-09-04,Completed,Web
+636,298,2024-09-24,Completed,Web
+637,299,2023-01-31,Completed,Mobile App
+638,300,2023-02-09,Completed,Web
+639,301,2024-03-07,Completed,Mobile App
+640,302,2023-09-17,Completed,Web
+641,302,2023-10-10,Cancelled,Mobile App
+642,302,2023-10-15,Completed,Marketplace
+643,302,2024-01-12,Completed,Mobile App
+644,303,2024-08-29,Completed,Mobile App
+645,304,2023-08-22,Completed,Web
+646,305,2023-04-26,Completed,Marketplace
+647,305,2023-05-08,Completed,Mobile App
+648,306,2023-04-17,Completed,Web
+649,306,2023-04-26,Completed,Web
+650,306,2023-09-18,Completed,Web
+651,307,2023-08-11,Completed,Marketplace
+652,307,2023-09-04,Completed,Mobile App
+653,307,2023-09-09,Completed,Mobile App
+654,307,2023-09-14,Completed,Web
+655,308,2024-03-31,Completed,Marketplace
+656,308,2024-06-05,Completed,Web
+657,309,2023-03-30,Completed,Web
+658,310,2024-08-04,Completed,Marketplace
+659,311,2023-08-10,Completed,Mobile App
+660,311,2023-09-11,Completed,Mobile App
+661,312,2023-08-22,Returned,Web
+662,312,2023-09-19,Completed,Mobile App
+663,312,2023-11-04,Completed,Mobile App
+664,313,2024-04-28,Completed,Mobile App
+665,313,2024-06-24,Completed,Mobile App
+666,314,2024-09-20,Completed,Mobile App
+667,315,2023-11-22,Completed,Web
+668,316,2024-07-31,Completed,Web
+669,316,2024-09-15,Completed,Web
+670,316,2024-12-14,Completed,Web
+671,316,2024-12-19,Completed,Web
+672,316,2024-12-30,Completed,Mobile App
+673,317,2023-08-06,Completed,Web
+674,318,2023-04-09,Completed,Mobile App
+675,318,2023-05-31,Completed,Web
+676,318,2023-06-07,Completed,Marketplace
+677,318,2023-06-30,Completed,Mobile App
+678,318,2024-02-06,Completed,Web
+679,318,2024-07-13,Completed,Web
+680,319,2024-08-15,Completed,Web
+681,319,2024-08-20,Completed,Web
+682,320,2024-06-23,Completed,Web
+683,321,2024-07-04,Completed,Web
+684,322,2024-10-05,Completed,Web
+685,323,2024-01-11,Completed,Mobile App
+686,323,2024-03-02,Completed,Web
+687,323,2024-04-14,Cancelled,Web
+688,323,2024-04-19,Completed,Web
+689,324,2023-05-28,Completed,Mobile App
+690,325,2024-03-11,Completed,Web
+691,326,2024-02-23,Completed,Web
+692,326,2024-08-05,Cancelled,Web
+693,327,2023-10-27,Completed,Web
+694,328,2024-04-09,Completed,Web
+695,328,2024-07-31,Completed,Web
+696,329,2023-07-22,Completed,Marketplace
+697,329,2023-07-31,Completed,Web
+698,330,2024-03-26,Completed,Mobile App
+699,331,2024-07-16,Completed,Web
+700,331,2024-08-24,Completed,Web
+701,332,2023-03-26,Completed,Marketplace
+702,332,2023-06-10,Completed,Web
+703,332,2023-07-04,Completed,Mobile App
+704,333,2023-12-07,Completed,Web
+705,333,2024-01-14,Returned,Mobile App
+706,334,2024-04-23,Completed,Web
+707,334,2024-06-21,Completed,Marketplace
+708,334,2024-07-07,Completed,Web
+709,335,2023-02-15,Returned,Mobile App
+710,336,2024-03-27,Completed,Web
+711,337,2024-10-01,Completed,Mobile App
+712,338,2024-08-09,Cancelled,Mobile App
+713,338,2024-10-14,Completed,Web
+714,338,2024-11-13,Completed,Mobile App
+715,339,2024-04-29,Cancelled,Web
+716,339,2024-06-01,Completed,Web
+717,339,2024-07-25,Completed,Web
+718,340,2024-08-08,Cancelled,Mobile App
+719,341,2023-09-12,Completed,Web
+720,341,2023-10-02,Completed,Web
+721,341,2023-10-11,Completed,Marketplace
+722,341,2024-02-08,Completed,Marketplace
+723,342,2023-09-09,Completed,Mobile App
+724,343,2023-03-08,Completed,Web
+725,344,2024-05-20,Completed,Mobile App
+726,345,2023-08-20,Completed,Mobile App
+727,346,2024-09-04,Returned,Marketplace
+728,346,2024-10-18,Returned,Web
+729,347,2023-12-15,Completed,Mobile App
+730,347,2024-04-25,Completed,Web
+731,348,2024-09-29,Completed,Marketplace
+732,349,2023-04-09,Completed,Marketplace
+733,350,2023-05-21,Completed,Mobile App
+734,350,2023-06-18,Completed,Mobile App
+735,350,2023-07-01,Completed,Web
+736,351,2023-09-24,Completed,Marketplace
+737,352,2023-02-06,Completed,Mobile App
+738,353,2023-12-31,Completed,Web
+739,354,2024-04-11,Completed,Web
+740,355,2024-05-03,Completed,Marketplace
+741,356,2023-06-09,Completed,Mobile App
+742,356,2023-07-13,Completed,Mobile App
+743,357,2023-04-27,Completed,Web
+744,357,2023-08-10,Completed,Web
+745,357,2023-10-18,Completed,Web
+746,357,2024-02-12,Returned,Web
+747,358,2024-02-22,Completed,Marketplace
+748,359,2024-04-06,Completed,Web
+749,359,2024-06-21,Completed,Mobile App
+750,359,2024-08-04,Completed,Web
+751,359,2024-10-03,Completed,Mobile App
+752,360,2024-11-21,Completed,Web
+753,361,2024-09-24,Completed,Mobile App
+754,362,2023-10-16,Completed,Mobile App
+755,362,2023-11-01,Completed,Mobile App
+756,363,2023-05-22,Completed,Mobile App
+757,364,2023-07-09,Completed,Web
+758,365,2024-09-16,Completed,Web
+759,366,2023-11-16,Completed,Web
+760,366,2023-11-21,Returned,Mobile App
+761,366,2024-01-22,Completed,Web
+762,366,2024-02-29,Cancelled,Web
+763,366,2024-03-25,Completed,Web
+764,366,2024-05-23,Completed,Marketplace
+765,366,2024-05-29,Completed,Mobile App
+766,366,2024-07-07,Completed,Web
+767,367,2024-12-04,Completed,Web
+768,368,2024-04-21,Completed,Web
+769,368,2024-06-12,Completed,Mobile App
+770,368,2024-08-06,Completed,Web
+771,368,2024-09-03,Cancelled,Web
+772,368,2024-09-08,Completed,Mobile App
+773,368,2024-12-10,Completed,Web
+774,369,2024-03-12,Completed,Mobile App
+775,370,2023-04-07,Completed,Web
+776,371,2024-03-15,Completed,Marketplace
+777,371,2024-04-16,Returned,Web
+778,371,2024-05-09,Completed,Marketplace
+779,372,2023-10-11,Cancelled,Marketplace
+780,372,2023-10-29,Completed,Web
+781,372,2024-02-25,Completed,Mobile App
+782,372,2024-03-22,Completed,Marketplace
+783,373,2024-08-26,Completed,Mobile App
+784,374,2023-04-22,Completed,Web
+785,374,2023-08-12,Completed,Web
+786,374,2023-09-14,Completed,Mobile App
+787,374,2023-11-03,Completed,Web
+788,375,2023-05-22,Completed,Web
+789,375,2023-07-18,Completed,Mobile App
+790,375,2024-03-02,Completed,Web
+791,375,2024-05-08,Completed,Web
+792,375,2024-06-15,Completed,Mobile App
+793,375,2024-06-20,Completed,Web
+794,375,2024-07-01,Completed,Web
+795,375,2024-08-04,Completed,Web
+796,375,2024-09-25,Completed,Mobile App
+797,376,2024-04-11,Completed,Web
+798,376,2024-07-15,Completed,Mobile App
+799,377,2024-05-16,Completed,Web
+800,378,2024-08-21,Completed,Mobile App
+801,379,2024-01-04,Completed,Web
+802,379,2024-02-10,Completed,Mobile App
+803,379,2024-02-15,Completed,Mobile App
+804,379,2024-04-16,Completed,Web
+805,379,2024-09-19,Completed,Mobile App
+806,379,2024-11-07,Completed,Mobile App
+807,380,2023-09-28,Completed,Mobile App
+808,380,2023-10-21,Completed,Mobile App
+809,380,2024-01-24,Completed,Mobile App
+810,381,2023-08-28,Completed,Web
+811,382,2023-10-16,Completed,Marketplace
+812,382,2024-02-20,Completed,Marketplace
+813,383,2024-04-19,Completed,Web
+814,384,2024-01-28,Completed,Mobile App
+815,385,2023-08-20,Completed,Mobile App
+816,385,2023-10-09,Completed,Mobile App
+817,386,2023-06-05,Completed,Mobile App
+818,386,2023-11-02,Completed,Marketplace
+819,387,2024-05-17,Completed,Web
+820,387,2024-07-04,Completed,Web
+821,388,2023-07-11,Completed,Web
+822,389,2023-06-23,Completed,Web
+823,389,2023-07-21,Completed,Web
+824,390,2023-09-03,Completed,Mobile App
+825,391,2024-08-22,Completed,Marketplace
+826,391,2024-09-26,Completed,Mobile App
+827,392,2023-11-20,Completed,Web
+828,393,2024-03-16,Cancelled,Web
+829,394,2023-03-08,Completed,Mobile App
+830,395,2023-09-13,Completed,Mobile App
+831,395,2023-11-13,Completed,Mobile App
+832,396,2024-06-20,Completed,Mobile App
+833,397,2024-07-05,Completed,Web
+834,397,2024-08-23,Completed,Mobile App
+835,397,2024-12-12,Completed,Web
+836,398,2024-03-02,Completed,Mobile App
+837,398,2024-06-15,Completed,Web
+838,399,2024-09-12,Completed,Web
+839,400,2023-08-22,Completed,Web
+840,400,2023-10-19,Completed,Marketplace
+841,401,2023-05-24,Completed,Marketplace
+842,401,2023-07-21,Completed,Web
+843,401,2023-10-25,Cancelled,Marketplace
+844,402,2023-03-23,Completed,Web
+845,402,2023-04-04,Completed,Mobile App
+846,402,2023-05-29,Returned,Web
+847,402,2023-08-26,Completed,Mobile App
+848,402,2023-09-18,Completed,Mobile App
+849,402,2023-11-17,Completed,Web
+850,403,2023-06-16,Completed,Mobile App
+851,403,2023-11-14,Completed,Web
+852,404,2024-07-06,Completed,Web
+853,404,2024-12-21,Completed,Marketplace
+854,405,2024-10-23,Completed,Web
+855,406,2023-04-27,Completed,Mobile App
+856,406,2023-05-05,Returned,Web
+857,406,2023-07-02,Completed,Mobile App
+858,407,2024-01-08,Returned,Mobile App
+859,407,2024-02-09,Completed,Web
+860,407,2024-02-21,Completed,Web
+861,408,2023-04-15,Completed,Web
+862,408,2023-06-26,Completed,Mobile App
+863,408,2023-08-10,Completed,Mobile App
+864,408,2023-08-18,Completed,Web
+865,408,2023-08-24,Completed,Web
+866,408,2023-09-29,Completed,Web
+867,408,2023-10-09,Cancelled,Marketplace
+868,408,2023-11-16,Completed,Mobile App
+869,408,2023-12-16,Completed,Mobile App
+870,409,2024-09-01,Completed,Mobile App
+871,409,2024-09-09,Completed,Mobile App
+872,409,2024-12-10,Completed,Web
+873,410,2023-04-30,Completed,Web
+874,410,2023-05-22,Completed,Mobile App
+875,410,2023-05-27,Completed,Web
+876,410,2023-06-22,Completed,Mobile App
+877,411,2024-04-14,Cancelled,Web
+878,411,2024-04-19,Completed,Mobile App
+879,411,2024-04-24,Completed,Web
+880,412,2023-03-04,Completed,Marketplace
+881,413,2024-06-09,Returned,Mobile App
+882,413,2024-08-04,Cancelled,Mobile App
+883,414,2024-10-08,Completed,Marketplace
+884,414,2024-12-24,Completed,Mobile App
+885,414,2024-12-29,Completed,Mobile App
+886,415,2024-05-27,Completed,Web
+887,416,2023-07-16,Completed,Web
+888,416,2023-08-02,Completed,Web
+889,416,2023-08-17,Cancelled,Web
+890,417,2024-09-06,Completed,Mobile App
+891,418,2023-08-17,Completed,Web
+892,418,2023-08-29,Completed,Web
+893,418,2023-09-23,Completed,Mobile App
+894,419,2024-07-05,Completed,Marketplace
+895,419,2024-08-03,Completed,Mobile App
+896,419,2024-10-18,Cancelled,Web
+897,419,2024-11-08,Completed,Mobile App
+898,419,2024-12-07,Completed,Web
+899,420,2024-08-22,Completed,Marketplace
+900,420,2024-09-08,Completed,Web
+901,420,2024-11-23,Cancelled,Web
+902,421,2023-12-09,Completed,Web
+903,421,2023-12-14,Completed,Web
+904,421,2024-04-10,Completed,Web
+905,421,2024-04-26,Completed,Mobile App
+906,422,2024-03-29,Completed,Web
+907,422,2024-04-04,Completed,Web
+908,423,2024-08-31,Completed,Web
+909,423,2024-09-26,Completed,Web
+910,424,2023-05-29,Completed,Mobile App
+911,424,2023-08-04,Returned,Web
+912,425,2023-02-03,Returned,Mobile App
+913,425,2023-05-25,Returned,Mobile App
+914,426,2023-11-16,Completed,Web
+915,426,2023-12-23,Cancelled,Web
+916,427,2023-05-07,Completed,Web
+917,427,2023-12-11,Completed,Marketplace
+918,428,2024-09-24,Completed,Mobile App
+919,428,2024-10-01,Completed,Mobile App
+920,428,2024-11-01,Completed,Mobile App
+921,429,2024-09-18,Completed,Mobile App
+922,429,2024-12-06,Returned,Marketplace
+923,430,2023-10-12,Completed,Web
+924,431,2023-08-15,Completed,Mobile App
+925,431,2023-10-08,Completed,Web
+926,431,2023-10-22,Completed,Mobile App
+927,432,2024-05-18,Completed,Marketplace
+928,432,2024-06-12,Completed,Mobile App
+929,432,2024-07-16,Completed,Web
+930,432,2024-08-30,Completed,Web
+931,432,2024-09-06,Completed,Mobile App
+932,433,2023-11-14,Completed,Mobile App
+933,434,2023-04-02,Completed,Mobile App
+934,435,2024-05-04,Completed,Web
+935,436,2024-06-15,Cancelled,Marketplace
+936,437,2023-03-17,Completed,Web
+937,438,2024-07-03,Completed,Web
+938,439,2024-01-24,Cancelled,Marketplace
+939,439,2024-01-29,Completed,Web
+940,439,2024-04-15,Completed,Mobile App
+941,439,2024-06-20,Completed,Web
+942,439,2024-06-25,Completed,Mobile App
+943,440,2024-08-07,Completed,Mobile App
+944,440,2024-08-15,Completed,Mobile App
+945,440,2024-08-30,Completed,Web
+946,441,2024-08-24,Completed,Web
+947,442,2024-05-10,Completed,Web
+948,443,2023-09-06,Completed,Mobile App
+949,444,2023-09-23,Completed,Web
+950,445,2024-05-24,Completed,Marketplace
+951,445,2024-09-06,Completed,Web
+952,445,2024-09-27,Completed,Mobile App
+953,445,2024-11-25,Completed,Web
+954,446,2023-03-15,Completed,Web
+955,446,2023-05-23,Completed,Web
+956,447,2023-07-04,Returned,Web
+957,447,2023-07-14,Cancelled,Mobile App
+958,447,2023-09-03,Completed,Mobile App
+959,447,2023-09-08,Completed,Web
+960,448,2024-01-22,Returned,Marketplace
+961,448,2024-04-01,Completed,Web
+962,449,2024-11-01,Completed,Mobile App
+963,449,2024-11-06,Completed,Web
+964,450,2024-07-07,Completed,Marketplace
+965,451,2024-08-09,Returned,Marketplace
+966,452,2023-06-09,Cancelled,Mobile App
+967,452,2023-06-25,Completed,Marketplace
+968,453,2023-07-22,Completed,Mobile App
+969,453,2023-08-11,Completed,Web
+970,453,2024-05-10,Completed,Web
+971,454,2023-07-14,Completed,Mobile App
+972,454,2023-08-06,Returned,Marketplace
+973,455,2024-06-26,Completed,Marketplace
+974,455,2024-07-16,Completed,Web
+975,456,2024-01-23,Completed,Web
+976,456,2024-05-18,Completed,Mobile App
+977,456,2024-09-28,Completed,Web
+978,456,2024-11-02,Completed,Marketplace
+979,456,2024-11-07,Completed,Web
+980,456,2024-11-12,Returned,Marketplace
+981,456,2024-12-10,Completed,Mobile App
+982,457,2023-06-16,Completed,Mobile App
+983,457,2023-08-29,Completed,Mobile App
+984,457,2024-02-28,Completed,Web
+985,457,2024-03-15,Completed,Marketplace
+986,457,2024-04-12,Completed,Web
+987,458,2024-06-10,Completed,Web
+988,459,2024-04-16,Returned,Mobile App
+989,459,2024-04-21,Completed,Mobile App
+990,459,2024-05-01,Completed,Web
+991,460,2024-09-25,Cancelled,Web
+992,460,2024-11-08,Cancelled,Web
+993,461,2024-02-20,Completed,Web
+994,461,2024-06-20,Completed,Web
+995,461,2024-07-11,Completed,Web
+996,461,2024-10-30,Completed,Web
+997,462,2023-04-09,Completed,Mobile App
+998,462,2023-05-16,Completed,Marketplace
+999,462,2023-09-28,Returned,Mobile App
+1000,463,2024-09-13,Completed,Mobile App
+1001,463,2024-10-10,Completed,Marketplace
+1002,463,2024-11-30,Completed,Mobile App
+1003,463,2024-12-23,Completed,Web
+1004,464,2023-05-22,Completed,Mobile App
+1005,465,2023-02-26,Completed,Mobile App
+1006,465,2023-03-03,Completed,Marketplace
+1007,466,2024-07-23,Completed,Marketplace
+1008,467,2023-11-22,Completed,Mobile App
+1009,467,2024-01-09,Cancelled,Web
+1010,467,2024-04-14,Completed,Marketplace
+1011,468,2024-04-08,Completed,Mobile App
+1012,469,2023-04-09,Completed,Mobile App
+1013,470,2024-05-23,Returned,Mobile App
+1014,470,2024-07-18,Completed,Web
+1015,471,2023-11-07,Completed,Mobile App
+1016,471,2024-01-24,Completed,Mobile App
+1017,471,2024-04-04,Completed,Mobile App
+1018,472,2024-12-11,Completed,Mobile App
+1019,473,2024-03-24,Completed,Marketplace
+1020,473,2024-08-27,Completed,Mobile App
+1021,473,2024-10-27,Completed,Mobile App
+1022,474,2024-10-22,Returned,Mobile App
+1023,475,2024-07-26,Completed,Web
+1024,475,2024-07-31,Completed,Web
+1025,475,2024-11-14,Completed,Web
+1026,475,2024-11-26,Completed,Marketplace
+1027,476,2024-08-31,Completed,Web
+1028,477,2023-03-30,Completed,Web
+1029,478,2024-07-19,Completed,Web
+1030,478,2024-07-30,Completed,Web
+1031,479,2024-03-23,Cancelled,Mobile App
+1032,479,2024-03-28,Completed,Web
+1033,480,2023-10-20,Completed,Web
+1034,481,2023-08-11,Completed,Web
+1035,481,2024-02-03,Completed,Web
+1036,482,2024-04-01,Completed,Web
+1037,482,2024-06-26,Completed,Mobile App
+1038,483,2023-06-01,Completed,Web
+1039,483,2023-06-12,Completed,Marketplace
+1040,483,2023-07-27,Completed,Web
+1041,483,2023-08-09,Completed,Web
+1042,483,2023-11-05,Completed,Mobile App
+1043,483,2023-11-28,Cancelled,Web
+1044,483,2023-12-26,Completed,Mobile App
+1045,483,2024-01-24,Completed,Web
+1046,484,2023-05-13,Cancelled,Web
+1047,485,2024-09-03,Completed,Web
+1048,486,2024-07-11,Completed,Marketplace
+1049,487,2024-03-18,Completed,Web
+1050,488,2024-07-09,Completed,Web
+1051,488,2024-07-14,Completed,Web
+1052,489,2023-09-10,Completed,Mobile App
+1053,489,2023-11-21,Completed,Mobile App
+1054,489,2023-12-02,Completed,Mobile App
+1055,489,2024-01-22,Completed,Web
+1056,490,2024-05-26,Completed,Web
+1057,491,2023-05-25,Completed,Web
+1058,492,2023-11-16,Completed,Mobile App
+1059,492,2023-12-08,Completed,Web
+1060,492,2023-12-14,Completed,Mobile App
+1061,493,2023-05-03,Completed,Marketplace
+1062,494,2023-10-16,Completed,Mobile App
+1063,495,2023-09-03,Completed,Web
+1064,495,2023-12-23,Completed,Marketplace
+1065,496,2023-11-11,Completed,Web
+1066,496,2023-11-16,Cancelled,Mobile App
+1067,497,2023-12-04,Completed,Mobile App
+1068,497,2024-01-22,Completed,Web
+1069,498,2023-02-17,Completed,Web
+1070,498,2023-02-22,Completed,Mobile App
+1071,498,2023-05-15,Completed,Web
+1072,498,2023-06-22,Completed,Web
+1073,498,2023-08-30,Completed,Mobile App
+1074,498,2023-09-04,Completed,Marketplace
+1075,499,2023-09-17,Completed,Web
+1076,499,2023-09-22,Completed,Web
+1077,500,2024-08-23,Completed,Mobile App
+1078,501,2023-11-12,Completed,Marketplace
+1079,501,2023-11-30,Completed,Web
+1080,502,2024-01-29,Completed,Mobile App
+1081,502,2024-02-03,Completed,Mobile App
+1082,503,2023-03-31,Completed,Web
+1083,503,2023-05-20,Completed,Mobile App
+1084,504,2023-10-22,Completed,Web
+1085,504,2023-10-27,Completed,Web
+1086,504,2024-05-02,Completed,Marketplace
+1087,505,2024-11-15,Completed,Mobile App
+1088,506,2024-02-12,Completed,Mobile App
+1089,507,2023-01-18,Completed,Web
+1090,507,2023-03-04,Completed,Mobile App
+1091,508,2024-06-10,Completed,Mobile App
+1092,508,2024-08-04,Completed,Web
+1093,509,2024-06-26,Completed,Web
+1094,509,2024-07-14,Completed,Mobile App
+1095,509,2024-08-03,Completed,Mobile App
+1096,509,2024-09-01,Completed,Mobile App
+1097,509,2024-09-18,Completed,Mobile App
+1098,510,2023-10-06,Cancelled,Mobile App
+1099,510,2023-10-11,Completed,Mobile App
+1100,510,2024-02-14,Completed,Marketplace
+1101,510,2024-05-23,Completed,Web
+1102,510,2024-08-18,Completed,Mobile App
+1103,511,2023-02-15,Completed,Mobile App
+1104,511,2023-03-13,Completed,Marketplace
+1105,512,2024-08-06,Completed,Mobile App
+1106,513,2023-07-20,Completed,Web
+1107,513,2023-07-25,Completed,Web
+1108,514,2024-10-11,Completed,Web
+1109,515,2023-09-21,Completed,Marketplace
+1110,516,2023-10-06,Completed,Web
+1111,517,2024-07-25,Completed,Mobile App
+1112,517,2024-08-24,Completed,Web
+1113,518,2023-04-09,Completed,Mobile App
+1114,518,2023-08-31,Completed,Web
+1115,518,2023-09-12,Completed,Mobile App
+1116,519,2023-01-31,Completed,Mobile App
+1117,520,2024-06-22,Completed,Mobile App
+1118,521,2024-11-06,Returned,Web
+1119,521,2024-12-18,Completed,Marketplace
+1120,522,2024-11-29,Completed,Mobile App
+1121,523,2023-04-14,Completed,Mobile App
+1122,523,2023-05-08,Completed,Mobile App
+1123,523,2023-05-13,Completed,Mobile App
+1124,523,2023-07-02,Completed,Web
+1125,523,2023-08-07,Completed,Mobile App
+1126,523,2023-12-23,Completed,Web
+1127,523,2024-04-05,Completed,Marketplace
+1128,524,2023-05-04,Completed,Web
+1129,524,2023-05-10,Completed,Mobile App
+1130,524,2023-07-13,Completed,Web
+1131,524,2023-07-29,Completed,Web
+1132,525,2023-09-12,Completed,Web
+1133,526,2024-05-15,Completed,Web
+1134,526,2024-09-11,Completed,Mobile App
+1135,527,2024-10-02,Completed,Web
+1136,528,2024-08-15,Completed,Web
+1137,528,2024-10-03,Returned,Web
+1138,529,2023-10-09,Completed,Web
+1139,529,2023-10-31,Completed,Mobile App
+1140,529,2024-03-14,Completed,Mobile App
+1141,529,2024-05-30,Completed,Web
+1142,530,2024-10-30,Completed,Web
+1143,530,2024-12-07,Completed,Mobile App
+1144,530,2024-12-12,Completed,Web
+1145,531,2023-06-29,Completed,Web
+1146,532,2023-04-15,Returned,Web
+1147,532,2023-05-07,Completed,Web
+1148,533,2023-11-01,Completed,Mobile App
+1149,533,2023-11-06,Completed,Web
+1150,534,2023-03-06,Completed,Mobile App
+1151,534,2023-03-26,Completed,Web
+1152,534,2023-07-27,Completed,Web
+1153,535,2024-05-13,Completed,Web
+1154,535,2024-06-08,Completed,Web
+1155,535,2024-09-25,Completed,Web
+1156,536,2024-11-22,Completed,Mobile App
+1157,536,2024-12-13,Completed,Marketplace
+1158,536,2024-12-18,Completed,Mobile App
+1159,537,2023-04-15,Completed,Web
+1160,537,2023-07-04,Completed,Marketplace
+1161,537,2023-08-06,Completed,Web
+1162,537,2023-10-09,Completed,Web
+1163,537,2023-10-30,Completed,Web
+1164,538,2023-04-13,Completed,Marketplace
+1165,538,2023-05-03,Completed,Web
+1166,538,2023-05-08,Completed,Marketplace
+1167,538,2023-06-08,Completed,Web
+1168,538,2023-07-26,Completed,Mobile App
+1169,538,2023-11-13,Completed,Mobile App
+1170,538,2023-11-30,Completed,Web
+1171,538,2024-01-25,Completed,Web
+1172,538,2024-02-14,Completed,Mobile App
+1173,539,2023-05-18,Completed,Mobile App
+1174,539,2023-05-27,Completed,Marketplace
+1175,539,2023-07-21,Completed,Web
+1176,539,2023-07-26,Completed,Mobile App
+1177,539,2023-09-03,Completed,Mobile App
+1178,540,2023-05-09,Completed,Mobile App
+1179,540,2023-08-27,Completed,Marketplace
+1180,540,2023-09-06,Completed,Web
+1181,540,2023-09-29,Returned,Web
+1182,540,2023-10-19,Completed,Web
+1183,540,2023-12-04,Returned,Web
+1184,540,2023-12-09,Completed,Mobile App
+1185,540,2024-01-29,Returned,Web
+1186,540,2024-05-25,Completed,Web
+1187,540,2024-08-20,Completed,Web
+1188,540,2024-09-12,Completed,Web
+1189,540,2024-09-30,Completed,Mobile App
+1190,541,2024-01-28,Completed,Web
+1191,541,2024-10-03,Returned,Mobile App
+1192,541,2024-11-19,Completed,Marketplace
+1193,542,2024-03-06,Completed,Mobile App
+1194,543,2024-11-02,Completed,Marketplace
+1195,543,2024-12-08,Completed,Mobile App
+1196,544,2023-12-02,Completed,Mobile App
+1197,544,2023-12-21,Completed,Web
+1198,544,2024-04-12,Completed,Mobile App
+1199,544,2024-06-28,Completed,Mobile App
+1200,544,2024-08-22,Completed,Web
+1201,545,2024-10-21,Completed,Mobile App
+1202,545,2024-11-17,Completed,Marketplace
+1203,545,2024-12-09,Completed,Web
+1204,546,2024-07-07,Completed,Mobile App
+1205,547,2024-08-31,Returned,Web
+1206,548,2023-05-29,Cancelled,Marketplace
+1207,548,2023-06-07,Completed,Web
+1208,549,2023-11-23,Returned,Web
+1209,549,2023-11-28,Completed,Web
+1210,549,2024-01-11,Returned,Web
+1211,550,2024-10-30,Completed,Mobile App
+1212,551,2024-06-10,Completed,Marketplace
+1213,551,2024-06-23,Completed,Web
+1214,552,2023-06-17,Completed,Marketplace
+1215,552,2023-08-19,Returned,Web
+1216,552,2023-09-03,Completed,Marketplace
+1217,553,2024-08-16,Returned,Mobile App
+1218,553,2024-08-21,Completed,Marketplace
+1219,553,2024-10-10,Completed,Mobile App
+1220,554,2024-07-14,Completed,Marketplace
+1221,554,2024-07-29,Completed,Marketplace
+1222,554,2024-08-15,Completed,Marketplace
+1223,554,2024-08-28,Completed,Web
+1224,554,2024-10-05,Completed,Web
+1225,554,2024-10-10,Returned,Web
+1226,555,2023-04-21,Completed,Web
+1227,556,2023-03-07,Cancelled,Marketplace
+1228,557,2023-07-27,Completed,Mobile App
+1229,557,2024-07-23,Completed,Marketplace
+1230,557,2024-10-01,Completed,Web
+1231,558,2023-12-25,Returned,Mobile App
+1232,558,2024-03-22,Completed,Mobile App
+1233,558,2024-06-26,Completed,Mobile App
+1234,558,2024-07-25,Completed,Mobile App
+1235,558,2024-09-15,Completed,Web
+1236,559,2023-04-26,Completed,Mobile App
+1237,559,2023-06-22,Completed,Marketplace
+1238,559,2023-07-14,Completed,Mobile App
+1239,560,2023-01-24,Completed,Web
+1240,561,2023-03-30,Completed,Mobile App
+1241,561,2023-10-02,Completed,Marketplace
+1242,562,2023-08-17,Completed,Web
+1243,563,2023-10-06,Completed,Web
+1244,563,2023-12-04,Returned,Web
+1245,563,2023-12-18,Completed,Mobile App
+1246,564,2023-08-10,Completed,Marketplace
+1247,565,2023-11-25,Completed,Web
+1248,565,2024-01-09,Returned,Web
+1249,565,2024-02-04,Completed,Web
+1250,565,2024-03-30,Completed,Mobile App
+1251,566,2024-05-23,Completed,Marketplace
+1252,567,2023-07-08,Completed,Mobile App
+1253,567,2023-09-03,Completed,Web
+1254,568,2023-11-18,Completed,Web
+1255,569,2024-06-04,Completed,Marketplace
+1256,570,2023-02-14,Completed,Web
+1257,570,2023-02-22,Completed,Web
+1258,570,2023-03-09,Completed,Web
+1259,570,2023-04-17,Completed,Mobile App
+1260,571,2024-11-05,Completed,Marketplace
+1261,572,2024-12-21,Completed,Mobile App
+1262,573,2023-08-07,Completed,Marketplace
+1263,573,2023-10-13,Completed,Web
+1264,574,2024-09-21,Completed,Mobile App
+1265,574,2024-11-13,Completed,Web
+1266,574,2024-12-28,Completed,Web
+1267,575,2023-07-18,Completed,Mobile App
+1268,575,2023-07-23,Completed,Mobile App
+1269,575,2023-10-01,Completed,Mobile App
+1270,575,2023-10-16,Completed,Mobile App
+1271,575,2024-04-02,Completed,Web
+1272,575,2024-05-21,Completed,Web
+1273,575,2024-11-02,Completed,Web
+1274,576,2024-10-08,Completed,Web
+1275,577,2024-05-04,Completed,Web
+1276,578,2023-07-08,Completed,Web
+1277,579,2023-03-07,Returned,Marketplace
+1278,579,2023-11-06,Completed,Web
+1279,580,2023-10-08,Completed,Marketplace
+1280,580,2023-10-30,Completed,Web
+1281,580,2023-11-19,Completed,Web
+1282,580,2024-05-20,Completed,Web
+1283,580,2024-06-01,Cancelled,Mobile App
+1284,580,2024-09-11,Completed,Web
+1285,580,2024-11-06,Completed,Web
+1286,580,2024-12-14,Completed,Web
+1287,581,2024-06-13,Completed,Marketplace
+1288,581,2024-07-07,Completed,Web
+1289,582,2023-07-07,Completed,Web
+1290,582,2023-08-20,Completed,Web
+1291,582,2023-12-08,Completed,Mobile App
+1292,582,2023-12-28,Completed,Web
+1293,582,2024-03-23,Completed,Web
+1294,582,2024-03-28,Completed,Web
+1295,582,2024-09-08,Completed,Mobile App
+1296,583,2024-01-18,Completed,Web
+1297,584,2023-04-19,Completed,Web
+1298,584,2023-06-07,Completed,Web
+1299,584,2023-07-09,Completed,Marketplace
+1300,584,2023-08-13,Completed,Web
+1301,584,2023-10-01,Returned,Web
+1302,585,2023-10-29,Completed,Mobile App
+1303,585,2023-11-10,Completed,Mobile App
+1304,585,2023-12-28,Cancelled,Web
+1305,585,2024-01-06,Completed,Web
+1306,585,2024-05-02,Completed,Mobile App
+1307,585,2024-05-19,Completed,Web
+1308,586,2023-02-01,Completed,Mobile App
+1309,586,2023-02-08,Completed,Mobile App
+1310,587,2024-12-17,Completed,Marketplace
+1311,588,2024-01-12,Completed,Web
+1312,588,2024-04-27,Completed,Mobile App
+1313,588,2024-05-21,Completed,Web
+1314,588,2024-05-26,Completed,Marketplace
+1315,589,2024-08-21,Completed,Web
+1316,589,2024-09-22,Completed,Web
+1317,589,2024-11-13,Completed,Web
+1318,589,2024-12-28,Cancelled,Mobile App
+1319,590,2023-04-05,Completed,Web
+1320,590,2023-05-02,Cancelled,Marketplace
+1321,590,2023-05-11,Completed,Mobile App
+1322,591,2023-05-10,Completed,Mobile App
+1323,592,2023-05-10,Completed,Web
+1324,592,2023-06-02,Completed,Mobile App
+1325,592,2023-07-14,Completed,Web
+1326,593,2024-02-23,Returned,Web
+1327,593,2024-04-10,Completed,Mobile App
+1328,593,2024-06-27,Completed,Web
+1329,593,2024-07-27,Completed,Web
+1330,594,2024-08-30,Completed,Mobile App
+1331,595,2024-03-04,Completed,Web
+1332,595,2024-04-15,Completed,Web
+1333,595,2024-09-21,Completed,Mobile App
+1334,595,2024-09-26,Completed,Mobile App
+1335,596,2023-12-22,Completed,Marketplace
+1336,596,2023-12-27,Completed,Web
+1337,596,2024-01-03,Returned,Mobile App
+1338,596,2024-03-24,Completed,Mobile App
+1339,596,2024-07-11,Completed,Marketplace
+1340,596,2024-10-23,Completed,Web
+1341,596,2024-10-28,Completed,Web
+1342,596,2024-11-03,Completed,Marketplace
+1343,596,2024-12-22,Completed,Web
+1344,596,2024-12-27,Completed,Mobile App
+1345,597,2024-11-03,Completed,Mobile App
+1346,598,2023-06-01,Completed,Mobile App
+1347,598,2023-08-05,Completed,Mobile App
+1348,598,2023-11-09,Completed,Web
+1349,598,2024-02-06,Completed,Mobile App
+1350,599,2023-05-21,Completed,Web
+1351,599,2023-05-26,Completed,Marketplace
+1352,599,2023-08-31,Completed,Web
+1353,600,2024-04-13,Completed,Web
+1354,600,2024-05-26,Completed,Marketplace
+1355,601,2024-08-26,Completed,Web
+1356,601,2024-09-23,Returned,Mobile App
+1357,602,2023-08-01,Completed,Web
+1358,602,2023-08-10,Completed,Web
+1359,603,2023-07-19,Completed,Web
+1360,603,2023-12-29,Returned,Mobile App
+1361,603,2024-02-27,Completed,Mobile App
+1362,603,2024-07-18,Cancelled,Web
+1363,604,2024-01-10,Completed,Web
+1364,604,2024-08-10,Completed,Web
+1365,604,2024-08-15,Completed,Web
+1366,604,2024-09-01,Completed,Marketplace
+1367,604,2024-09-20,Completed,Web
+1368,604,2024-10-05,Cancelled,Web
+1369,604,2024-10-10,Completed,Web
+1370,604,2024-10-20,Completed,Web
+1371,605,2024-07-18,Completed,Marketplace
+1372,605,2024-12-11,Completed,Marketplace
+1373,606,2023-07-30,Completed,Mobile App
+1374,606,2023-08-19,Completed,Marketplace
+1375,606,2023-10-17,Completed,Web
+1376,606,2024-01-05,Completed,Web
+1377,607,2024-08-23,Returned,Web
+1378,607,2024-08-30,Completed,Mobile App
+1379,608,2024-01-24,Returned,Mobile App
+1380,609,2024-06-03,Completed,Web
+1381,609,2024-07-20,Completed,Mobile App
+1382,610,2024-04-05,Completed,Marketplace
+1383,610,2024-05-02,Completed,Web
+1384,611,2023-12-10,Completed,Web
+1385,612,2024-01-19,Completed,Web
+1386,613,2024-12-02,Completed,Mobile App
+1387,613,2024-12-09,Completed,Mobile App
+1388,614,2023-10-25,Returned,Web
+1389,614,2024-01-05,Completed,Mobile App
+1390,614,2024-07-18,Completed,Mobile App
+1391,614,2024-07-23,Completed,Web
+1392,614,2024-08-29,Completed,Web
+1393,615,2024-11-07,Completed,Mobile App
+1394,616,2024-07-22,Returned,Web
+1395,616,2024-07-27,Completed,Mobile App
+1396,616,2024-09-06,Cancelled,Marketplace
+1397,617,2023-05-09,Completed,Web
+1398,618,2024-09-21,Completed,Web
+1399,619,2023-10-01,Completed,Web
+1400,619,2023-10-23,Completed,Mobile App
+1401,619,2023-11-27,Completed,Web
+1402,619,2024-02-29,Completed,Mobile App
+1403,619,2024-03-11,Returned,Web
+1404,620,2023-05-14,Completed,Marketplace
+1405,621,2023-07-26,Completed,Mobile App
+1406,621,2024-01-28,Completed,Mobile App
+1407,621,2024-03-04,Completed,Web
+1408,622,2023-04-27,Completed,Mobile App
+1409,623,2023-08-28,Completed,Web
+1410,623,2023-09-28,Completed,Marketplace
+1411,623,2024-03-06,Completed,Web
+1412,623,2024-03-12,Completed,Mobile App
+1413,624,2023-03-25,Completed,Mobile App
+1414,624,2023-04-13,Completed,Web
+1415,625,2024-01-30,Completed,Web
+1416,625,2024-02-19,Completed,Web
+1417,626,2024-11-19,Completed,Web
+1418,626,2024-12-05,Returned,Web
+1419,627,2024-11-19,Completed,Mobile App
+1420,627,2024-12-27,Completed,Marketplace
+1421,628,2024-10-31,Completed,Web
+1422,629,2023-07-05,Completed,Web
+1423,630,2023-07-07,Completed,Mobile App
+1424,631,2024-05-01,Completed,Mobile App
+1425,631,2024-05-14,Completed,Web
+1426,631,2024-09-29,Completed,Web
+1427,632,2024-11-27,Returned,Mobile App
+1428,633,2024-08-19,Completed,Web
+1429,633,2024-08-24,Completed,Mobile App
+1430,633,2024-10-12,Completed,Mobile App
+1431,633,2024-10-18,Completed,Mobile App
+1432,634,2023-06-11,Returned,Mobile App
+1433,634,2023-07-10,Completed,Marketplace
+1434,635,2024-06-12,Completed,Mobile App
+1435,635,2024-12-14,Completed,Marketplace
+1436,636,2024-01-16,Completed,Web
+1437,636,2024-08-30,Completed,Mobile App
+1438,637,2023-11-13,Completed,Web
+1439,637,2024-02-11,Completed,Web
+1440,637,2024-02-19,Completed,Web
+1441,637,2024-07-07,Completed,Marketplace
+1442,638,2024-01-08,Completed,Web
+1443,639,2024-01-27,Returned,Web
+1444,639,2024-03-12,Completed,Web
+1445,640,2024-10-03,Completed,Marketplace
+1446,641,2024-07-29,Completed,Web
+1447,641,2024-08-26,Completed,Mobile App
+1448,641,2024-08-31,Completed,Web
+1449,642,2023-02-25,Completed,Web
+1450,642,2023-03-10,Completed,Mobile App
+1451,643,2024-07-14,Completed,Web
+1452,644,2023-09-04,Completed,Web
+1453,644,2023-09-30,Completed,Mobile App
+1454,645,2023-08-30,Completed,Mobile App
+1455,646,2024-02-27,Completed,Web
+1456,647,2024-12-03,Completed,Web
+1457,648,2023-03-01,Completed,Marketplace
+1458,648,2023-04-28,Completed,Mobile App
+1459,649,2023-12-30,Completed,Mobile App
+1460,649,2024-01-27,Completed,Web
+1461,650,2023-06-20,Completed,Web
+1462,650,2023-07-19,Completed,Mobile App
+1463,651,2024-10-26,Completed,Web
+1464,652,2023-12-16,Completed,Marketplace
+1465,652,2024-02-07,Completed,Web
+1466,653,2024-09-15,Completed,Web
+1467,653,2024-11-23,Completed,Web
+1468,653,2024-11-29,Completed,Web
+1469,653,2024-12-04,Completed,Mobile App
+1470,654,2024-09-08,Returned,Web
+1471,654,2024-09-17,Completed,Mobile App
+1472,655,2023-03-24,Completed,Web
+1473,656,2024-07-13,Completed,Marketplace
+1474,657,2024-07-11,Completed,Marketplace
+1475,657,2024-08-21,Completed,Mobile App
+1476,658,2024-08-14,Completed,Web
+1477,659,2024-11-22,Completed,Web
+1478,659,2024-12-26,Completed,Mobile App
+1479,660,2024-06-27,Completed,Web
+1480,660,2024-08-27,Completed,Mobile App
+1481,660,2024-09-26,Completed,Web
+1482,660,2024-11-02,Completed,Web
+1483,661,2024-08-15,Completed,Mobile App
+1484,661,2024-08-20,Completed,Web
+1485,661,2024-09-30,Completed,Marketplace
+1486,662,2024-05-15,Completed,Mobile App
+1487,663,2023-08-06,Completed,Marketplace
+1488,664,2024-09-02,Completed,Marketplace
+1489,664,2024-10-29,Completed,Web
+1490,665,2024-05-21,Completed,Mobile App
+1491,666,2024-05-13,Completed,Web
+1492,667,2024-11-22,Completed,Mobile App
+1493,667,2024-12-14,Completed,Web
+1494,668,2024-06-15,Completed,Mobile App
+1495,669,2023-09-10,Cancelled,Web
+1496,670,2023-08-12,Completed,Marketplace
+1497,670,2023-09-03,Completed,Web
+1498,670,2023-09-17,Completed,Web
+1499,670,2023-10-15,Completed,Mobile App
+1500,670,2024-02-01,Returned,Web
+1501,670,2024-03-25,Completed,Mobile App
+1502,670,2024-06-09,Completed,Mobile App
+1503,670,2024-06-19,Cancelled,Mobile App
+1504,671,2023-09-03,Completed,Mobile App
+1505,671,2023-09-19,Cancelled,Web
+1506,672,2023-05-08,Completed,Mobile App
+1507,673,2023-02-27,Completed,Mobile App
+1508,673,2023-05-17,Completed,Web
+1509,673,2023-05-26,Completed,Marketplace
+1510,673,2023-10-13,Completed,Web
+1511,673,2024-03-15,Completed,Marketplace
+1512,673,2024-05-20,Completed,Web
+1513,673,2024-05-25,Completed,Web
+1514,673,2024-08-26,Completed,Mobile App
+1515,673,2024-10-07,Completed,Web
+1516,674,2024-07-02,Completed,Web
+1517,674,2024-10-18,Completed,Web
+1518,675,2024-07-29,Completed,Mobile App
+1519,676,2023-05-06,Completed,Mobile App
+1520,676,2023-08-29,Returned,Web
+1521,677,2023-10-08,Completed,Web
+1522,677,2024-01-01,Completed,Web
+1523,678,2024-10-12,Completed,Mobile App
+1524,679,2024-09-07,Completed,Web
+1525,679,2024-12-09,Completed,Web
+1526,679,2024-12-14,Completed,Mobile App
+1527,680,2024-03-16,Completed,Web
+1528,681,2024-11-21,Completed,Web
+1529,682,2023-08-31,Completed,Web
+1530,683,2024-08-22,Completed,Mobile App
+1531,684,2024-11-13,Completed,Mobile App
+1532,685,2024-03-17,Completed,Marketplace
+1533,685,2024-04-12,Cancelled,Web
+1534,686,2023-05-10,Completed,Mobile App
+1535,687,2023-08-20,Completed,Mobile App
+1536,687,2023-12-25,Completed,Mobile App
+1537,687,2024-07-28,Completed,Mobile App
+1538,687,2024-12-30,Completed,Web
+1539,688,2024-01-15,Cancelled,Web
+1540,689,2023-08-08,Completed,Web
+1541,689,2024-01-23,Completed,Marketplace
+1542,689,2024-02-23,Completed,Mobile App
+1543,689,2024-02-28,Completed,Web
+1544,690,2023-03-07,Completed,Web
+1545,691,2023-05-02,Completed,Web
+1546,692,2024-11-08,Completed,Mobile App
+1547,692,2024-12-11,Completed,Mobile App
+1548,693,2023-10-02,Completed,Mobile App
+1549,694,2024-02-18,Completed,Marketplace
+1550,694,2024-04-04,Returned,Web
+1551,694,2024-05-02,Completed,Web
+1552,695,2023-11-30,Returned,Mobile App
+1553,696,2024-07-20,Completed,Mobile App
+1554,697,2023-04-08,Completed,Mobile App
+1555,697,2023-07-02,Completed,Marketplace
+1556,697,2023-07-28,Completed,Mobile App
+1557,697,2023-10-21,Completed,Web
+1558,698,2023-07-19,Completed,Web
+1559,698,2023-08-31,Completed,Marketplace
+1560,699,2024-02-15,Completed,Mobile App
+1561,699,2024-05-27,Completed,Marketplace
+1562,699,2024-06-21,Completed,Mobile App
+1563,699,2024-09-07,Completed,Web
+1564,700,2024-08-11,Completed,Mobile App
+1565,701,2023-11-30,Completed,Web
+1566,701,2023-12-24,Completed,Web
+1567,702,2024-05-06,Completed,Mobile App
+1568,702,2024-08-20,Completed,Web
+1569,702,2024-09-29,Returned,Mobile App
+1570,702,2024-10-26,Returned,Mobile App
+1571,702,2024-11-08,Completed,Mobile App
+1572,703,2024-08-09,Completed,Web
+1573,704,2024-04-20,Completed,Web
+1574,704,2024-04-25,Completed,Mobile App
+1575,705,2024-08-08,Completed,Web
+1576,705,2024-08-15,Completed,Web
+1577,706,2024-11-22,Completed,Web
+1578,707,2023-06-10,Cancelled,Mobile App
+1579,707,2023-11-08,Completed,Web
+1580,707,2023-11-19,Completed,Web
+1581,708,2023-11-04,Completed,Mobile App
+1582,708,2023-11-21,Completed,Web
+1583,709,2023-06-28,Completed,Web
+1584,709,2023-08-31,Completed,Web
+1585,709,2023-09-27,Completed,Web
+1586,710,2023-11-05,Completed,Web
+1587,711,2023-01-18,Completed,Web
+1588,711,2023-01-25,Completed,Web
+1589,711,2023-03-03,Completed,Web
+1590,712,2024-05-08,Completed,Mobile App
+1591,713,2023-07-11,Completed,Web
+1592,714,2024-08-13,Completed,Marketplace
+1593,714,2024-10-08,Cancelled,Marketplace
+1594,714,2024-10-18,Completed,Marketplace
+1595,714,2024-11-11,Completed,Mobile App
+1596,714,2024-12-11,Cancelled,Mobile App
+1597,715,2024-06-13,Completed,Web
+1598,715,2024-10-06,Completed,Mobile App
+1599,715,2024-11-02,Cancelled,Web
+1600,716,2023-09-01,Completed,Web
+1601,716,2023-10-27,Completed,Web
+1602,717,2023-11-19,Completed,Web
+1603,717,2023-12-25,Completed,Mobile App
+1604,717,2024-02-21,Completed,Web
+1605,718,2024-05-02,Completed,Mobile App
+1606,718,2024-06-19,Completed,Web
+1607,718,2024-09-20,Completed,Web
+1608,718,2024-11-22,Completed,Mobile App
+1609,719,2023-11-05,Completed,Web
+1610,719,2023-12-22,Completed,Web
+1611,719,2024-02-06,Completed,Mobile App
+1612,720,2023-06-14,Completed,Mobile App
+1613,720,2023-07-02,Completed,Web
+1614,720,2024-01-28,Completed,Mobile App
+1615,720,2024-02-02,Completed,Mobile App
+1616,720,2024-02-15,Completed,Mobile App
+1617,720,2024-03-27,Cancelled,Marketplace
+1618,720,2024-04-01,Completed,Web
+1619,721,2023-01-31,Completed,Web
+1620,722,2024-02-01,Completed,Marketplace
+1621,723,2024-01-29,Completed,Web
+1622,723,2024-02-05,Completed,Web
+1623,724,2024-07-18,Completed,Mobile App
+1624,725,2023-04-02,Completed,Mobile App
+1625,725,2023-07-02,Completed,Web
+1626,726,2023-02-15,Completed,Marketplace
+1627,727,2024-06-10,Completed,Web
+1628,728,2024-06-01,Completed,Mobile App
+1629,729,2024-07-26,Completed,Marketplace
+1630,729,2024-07-31,Completed,Marketplace
+1631,730,2023-01-26,Returned,Marketplace
+1632,731,2024-04-09,Completed,Web
+1633,732,2024-11-14,Completed,Web
+1634,733,2024-07-16,Cancelled,Mobile App
+1635,733,2024-08-15,Completed,Web
+1636,734,2023-11-25,Completed,Marketplace
+1637,734,2024-01-23,Completed,Web
+1638,735,2023-12-08,Completed,Web
+1639,735,2024-01-09,Completed,Web
+1640,735,2024-05-15,Completed,Mobile App
+1641,735,2024-05-20,Completed,Web
+1642,736,2023-10-31,Completed,Mobile App
+1643,737,2023-03-05,Completed,Web
+1644,738,2024-06-13,Completed,Web
+1645,738,2024-08-24,Completed,Web
+1646,738,2024-08-30,Completed,Mobile App
+1647,738,2024-09-04,Returned,Web
+1648,738,2024-09-13,Completed,Mobile App
+1649,739,2024-01-29,Completed,Web
+1650,740,2024-01-29,Completed,Web
+1651,741,2024-10-14,Completed,Web
+1652,742,2024-06-21,Completed,Marketplace
+1653,743,2024-11-04,Completed,Web
+1654,744,2023-03-19,Completed,Web
+1655,744,2023-07-10,Completed,Web
+1656,744,2023-07-16,Returned,Mobile App
+1657,744,2023-11-02,Completed,Mobile App
+1658,745,2024-11-17,Completed,Web
+1659,745,2024-12-19,Completed,Web
+1660,745,2024-12-30,Completed,Web
+1661,746,2024-01-30,Completed,Marketplace
+1662,746,2024-02-19,Returned,Web
+1663,747,2023-10-22,Completed,Web
+1664,747,2023-11-29,Completed,Marketplace
+1665,747,2024-05-28,Completed,Mobile App
+1666,748,2024-01-30,Completed,Mobile App
+1667,749,2023-02-14,Completed,Mobile App
+1668,750,2024-11-12,Completed,Mobile App
+1669,751,2024-04-04,Completed,Web
+1670,752,2023-02-18,Completed,Mobile App
+1671,752,2023-02-23,Completed,Web
+1672,753,2024-10-05,Completed,Mobile App
+1673,753,2024-11-19,Completed,Marketplace
+1674,754,2023-11-22,Completed,Web
+1675,755,2023-04-05,Completed,Web
+1676,755,2023-04-28,Completed,Marketplace
+1677,755,2023-05-08,Cancelled,Marketplace
+1678,755,2023-11-26,Completed,Marketplace
+1679,755,2024-02-28,Completed,Web
+1680,755,2024-03-29,Completed,Mobile App
+1681,756,2024-03-29,Completed,Mobile App
+1682,756,2024-05-05,Completed,Web
+1683,756,2024-06-25,Completed,Web
+1684,756,2024-06-30,Completed,Mobile App
+1685,756,2024-07-18,Completed,Mobile App
+1686,757,2023-03-16,Cancelled,Mobile App
+1687,758,2024-02-14,Completed,Mobile App
+1688,759,2024-06-26,Completed,Marketplace
+1689,760,2023-03-02,Completed,Mobile App
+1690,761,2024-07-29,Completed,Marketplace
+1691,761,2024-09-05,Completed,Web
+1692,762,2024-02-28,Completed,Web
+1693,763,2023-09-07,Completed,Marketplace
+1694,764,2023-06-21,Completed,Web
+1695,764,2023-07-18,Completed,Mobile App
+1696,764,2023-11-18,Returned,Mobile App
+1697,764,2023-12-10,Completed,Mobile App
+1698,765,2023-02-06,Completed,Web
+1699,765,2023-04-12,Completed,Web
+1700,766,2023-05-19,Completed,Web
+1701,766,2023-05-25,Completed,Mobile App
+1702,767,2023-08-17,Completed,Web
+1703,768,2024-10-05,Completed,Marketplace
+1704,769,2024-01-24,Completed,Mobile App
+1705,770,2023-06-06,Completed,Web
+1706,770,2023-07-12,Completed,Marketplace
+1707,771,2024-06-04,Completed,Mobile App
+1708,771,2024-07-12,Completed,Mobile App
+1709,772,2023-11-30,Returned,Mobile App
+1710,773,2024-08-17,Completed,Marketplace
+1711,773,2024-08-22,Completed,Marketplace
+1712,773,2024-10-17,Completed,Mobile App
+1713,774,2024-06-28,Completed,Web
+1714,775,2024-10-25,Completed,Web
+1715,775,2024-11-04,Completed,Web
+1716,776,2024-06-08,Completed,Mobile App
+1717,776,2024-08-06,Completed,Web
+1718,776,2024-08-31,Completed,Mobile App
+1719,777,2023-03-28,Completed,Web
+1720,777,2023-06-07,Completed,Mobile App
+1721,777,2023-12-08,Completed,Mobile App
+1722,777,2023-12-14,Completed,Web
+1723,778,2024-02-20,Completed,Marketplace
+1724,778,2024-04-14,Completed,Web
+1725,779,2023-11-01,Completed,Web
+1726,779,2023-11-20,Returned,Web
+1727,779,2023-12-14,Completed,Web
+1728,779,2024-05-30,Cancelled,Marketplace
+1729,779,2024-08-18,Completed,Mobile App
+1730,779,2024-09-26,Completed,Web
+1731,780,2024-08-13,Completed,Mobile App
+1732,780,2024-10-12,Completed,Mobile App
+1733,781,2023-05-03,Completed,Mobile App
+1734,781,2023-08-06,Completed,Mobile App
+1735,782,2023-11-25,Completed,Web
+1736,783,2024-08-10,Completed,Web
+1737,784,2024-03-20,Completed,Web
+1738,784,2024-06-04,Completed,Mobile App
+1739,785,2023-02-19,Completed,Mobile App
+1740,786,2024-08-12,Completed,Web
+1741,786,2024-11-07,Completed,Web
+1742,787,2023-10-02,Completed,Mobile App
+1743,788,2024-04-28,Completed,Marketplace
+1744,788,2024-06-11,Completed,Web
+1745,789,2024-04-08,Completed,Web
+1746,789,2024-05-05,Completed,Mobile App
+1747,789,2024-07-23,Completed,Web
+1748,790,2024-04-14,Completed,Web
+1749,791,2023-10-23,Completed,Mobile App
+1750,791,2024-05-20,Cancelled,Web
+1751,791,2024-06-11,Completed,Mobile App
+1752,792,2023-10-26,Completed,Web
+1753,793,2023-03-25,Completed,Mobile App
+1754,793,2023-04-14,Completed,Mobile App
+1755,794,2024-01-26,Completed,Mobile App
+1756,794,2024-05-17,Cancelled,Marketplace
+1757,794,2024-05-25,Completed,Web
+1758,794,2024-05-30,Completed,Marketplace
+1759,794,2024-06-04,Cancelled,Mobile App
+1760,795,2023-08-12,Completed,Mobile App
+1761,796,2023-10-25,Returned,Mobile App
+1762,796,2024-01-18,Completed,Mobile App
+1763,797,2023-05-07,Completed,Web
+1764,797,2023-08-05,Completed,Marketplace
+1765,798,2024-06-25,Completed,Web
+1766,799,2024-10-24,Completed,Web
+1767,800,2023-10-04,Completed,Web
+1768,800,2023-10-09,Completed,Mobile App
+1769,800,2023-10-14,Returned,Web
+1770,801,2023-11-12,Completed,Web
+1771,801,2023-11-29,Completed,Web
+1772,801,2024-03-22,Completed,Web
+1773,801,2024-04-17,Completed,Mobile App
+1774,801,2024-04-23,Completed,Web
+1775,801,2024-05-24,Completed,Web
+1776,801,2024-07-15,Completed,Web
+1777,802,2023-11-28,Completed,Web
+1778,802,2023-12-04,Completed,Mobile App
+1779,802,2023-12-09,Completed,Mobile App
+1780,802,2023-12-21,Completed,Mobile App
+1781,803,2023-03-14,Completed,Marketplace
+1782,804,2024-07-10,Completed,Web
+1783,804,2024-11-28,Completed,Web
+1784,805,2024-10-04,Completed,Web
+1785,805,2024-12-12,Completed,Web
+1786,806,2024-01-12,Completed,Web
+1787,807,2023-02-15,Completed,Mobile App
+1788,808,2023-09-10,Cancelled,Web
+1789,809,2023-05-19,Returned,Marketplace
+1790,809,2023-06-03,Completed,Web
+1791,810,2024-08-07,Completed,Web
+1792,810,2024-09-11,Completed,Mobile App
+1793,810,2024-11-07,Completed,Web
+1794,811,2024-08-11,Completed,Web
+1795,812,2023-10-20,Completed,Web
+1796,813,2023-10-02,Completed,Web
+1797,814,2024-08-29,Cancelled,Marketplace
+1798,815,2023-03-05,Completed,Web
+1799,815,2023-03-19,Returned,Marketplace
+1800,815,2023-03-24,Completed,Mobile App
+1801,816,2024-07-16,Returned,Web
+1802,816,2024-07-30,Returned,Mobile App
+1803,817,2024-11-22,Completed,Web
+1804,818,2023-12-09,Completed,Web
+1805,818,2024-01-29,Completed,Web
+1806,819,2024-06-14,Cancelled,Web
+1807,819,2024-11-08,Completed,Web
+1808,820,2024-05-24,Completed,Mobile App
+1809,820,2024-08-06,Returned,Mobile App
+1810,820,2024-09-23,Completed,Mobile App
+1811,821,2024-10-11,Cancelled,Mobile App
+1812,822,2023-02-21,Completed,Mobile App
+1813,822,2023-04-22,Completed,Mobile App
+1814,822,2023-08-11,Completed,Marketplace
+1815,823,2024-05-21,Completed,Web
+1816,823,2024-10-02,Completed,Web
+1817,823,2024-10-10,Completed,Web
+1818,824,2023-10-20,Completed,Mobile App
+1819,824,2023-12-04,Completed,Mobile App
+1820,824,2023-12-09,Completed,Mobile App
+1821,824,2024-04-13,Completed,Web
+1822,824,2024-07-28,Completed,Mobile App
+1823,824,2024-09-29,Completed,Web
+1824,825,2024-09-09,Completed,Web
+1825,826,2024-09-08,Completed,Mobile App
+1826,826,2024-09-13,Completed,Mobile App
+1827,826,2024-11-30,Returned,Marketplace
+1828,827,2023-08-11,Completed,Web
+1829,827,2023-09-13,Returned,Web
+1830,828,2024-02-18,Completed,Web
+1831,828,2024-03-12,Completed,Web
+1832,828,2024-05-02,Completed,Web
+1833,829,2023-12-13,Returned,Marketplace
+1834,830,2024-02-19,Completed,Mobile App
+1835,830,2024-03-05,Completed,Mobile App
+1836,830,2024-04-05,Completed,Web
+1837,830,2024-07-05,Completed,Marketplace
+1838,830,2024-07-17,Returned,Marketplace
+1839,830,2024-07-25,Cancelled,Mobile App
+1840,830,2024-09-23,Completed,Marketplace
+1841,830,2024-10-09,Completed,Mobile App
+1842,830,2024-10-14,Completed,Mobile App
+1843,831,2024-08-09,Completed,Mobile App
+1844,831,2024-08-26,Completed,Web
+1845,831,2024-09-26,Completed,Web
+1846,832,2024-04-17,Completed,Web
+1847,832,2024-05-04,Completed,Web
+1848,833,2024-06-22,Completed,Web
+1849,833,2024-08-31,Completed,Mobile App
+1850,833,2024-11-18,Completed,Web
+1851,833,2024-12-03,Completed,Mobile App
+1852,833,2024-12-20,Completed,Web
+1853,834,2024-04-30,Completed,Mobile App
+1854,834,2024-05-10,Completed,Web
+1855,834,2024-10-05,Completed,Mobile App
+1856,835,2023-07-24,Completed,Mobile App
+1857,835,2023-09-08,Completed,Web
+1858,835,2023-11-07,Completed,Web
+1859,836,2024-03-11,Completed,Web
+1860,836,2024-03-28,Completed,Mobile App
+1861,836,2024-04-02,Completed,Mobile App
+1862,836,2024-07-20,Completed,Marketplace
+1863,836,2024-08-27,Completed,Web
+1864,837,2023-10-19,Completed,Mobile App
+1865,838,2023-11-20,Completed,Web
+1866,838,2023-11-28,Completed,Web
+1867,838,2023-12-29,Completed,Web
+1868,839,2023-03-22,Completed,Mobile App
+1869,840,2023-05-10,Completed,Mobile App
+1870,840,2023-06-10,Completed,Marketplace
+1871,840,2023-07-04,Cancelled,Mobile App
+1872,840,2023-07-28,Cancelled,Mobile App
+1873,841,2023-09-15,Returned,Mobile App
+1874,842,2023-07-27,Completed,Mobile App
+1875,843,2024-03-22,Returned,Web
+1876,843,2024-07-02,Completed,Web
+1877,844,2023-07-25,Completed,Web
+1878,844,2023-09-06,Completed,Web
+1879,845,2023-06-30,Completed,Mobile App
+1880,845,2023-09-14,Completed,Web
+1881,845,2023-09-19,Completed,Web
+1882,846,2023-11-27,Completed,Web
+1883,847,2024-02-22,Cancelled,Web
+1884,847,2024-04-06,Completed,Mobile App
+1885,848,2024-12-20,Completed,Mobile App
+1886,849,2024-01-02,Completed,Web
+1887,850,2023-09-06,Completed,Mobile App
+1888,850,2023-12-08,Completed,Marketplace
+1889,850,2023-12-13,Returned,Mobile App
+1890,850,2024-06-09,Completed,Web
+1891,850,2024-07-09,Cancelled,Mobile App
+1892,851,2023-08-27,Completed,Web
+1893,852,2023-11-12,Completed,Marketplace
+1894,852,2023-11-19,Returned,Web
+1895,853,2024-10-18,Completed,Web
+1896,854,2023-09-20,Completed,Web
+1897,855,2023-07-12,Completed,Mobile App
+1898,856,2024-02-26,Completed,Mobile App
+1899,857,2024-07-08,Completed,Mobile App
+1900,858,2024-11-10,Completed,Web
+1901,858,2024-11-20,Completed,Mobile App
+1902,859,2023-07-29,Completed,Web
+1903,860,2024-10-04,Completed,Web
+1904,861,2024-08-31,Completed,Mobile App
+1905,861,2024-09-07,Completed,Mobile App
+1906,862,2023-09-26,Completed,Web
+1907,862,2023-10-08,Completed,Web
+1908,863,2023-09-03,Completed,Mobile App
+1909,864,2023-07-11,Completed,Mobile App
+1910,864,2023-08-18,Completed,Mobile App
+1911,864,2023-09-03,Completed,Marketplace
+1912,864,2023-10-02,Completed,Mobile App
+1913,864,2023-10-23,Completed,Mobile App
+1914,864,2023-10-28,Completed,Marketplace
+1915,864,2023-12-13,Cancelled,Mobile App
+1916,864,2023-12-30,Completed,Web
+1917,864,2024-03-25,Completed,Web
+1918,864,2024-04-16,Completed,Web
+1919,864,2024-04-27,Completed,Marketplace
+1920,864,2024-06-08,Completed,Web
+1921,865,2023-08-14,Completed,Web
+1922,865,2023-09-15,Completed,Marketplace
+1923,866,2024-09-18,Completed,Mobile App
+1924,866,2024-11-12,Completed,Mobile App
+1925,867,2023-08-27,Completed,Web
+1926,867,2023-09-01,Completed,Web
+1927,867,2024-03-08,Completed,Web
+1928,867,2024-03-15,Completed,Mobile App
+1929,867,2024-06-08,Completed,Mobile App
+1930,867,2024-09-02,Completed,Mobile App
+1931,868,2024-01-04,Completed,Web
+1932,869,2024-11-09,Completed,Mobile App
+1933,869,2024-11-24,Completed,Web
+1934,870,2024-05-12,Completed,Mobile App
+1935,871,2023-04-22,Completed,Web
+1936,872,2023-02-24,Completed,Mobile App
+1937,872,2023-06-07,Completed,Web
+1938,872,2023-07-24,Completed,Web
+1939,873,2023-07-03,Completed,Web
+1940,874,2024-09-17,Completed,Web
+1941,875,2023-06-16,Cancelled,Marketplace
+1942,876,2023-08-10,Completed,Mobile App
+1943,876,2023-10-06,Completed,Marketplace
+1944,876,2023-10-11,Completed,Mobile App
+1945,877,2024-01-22,Completed,Mobile App
+1946,877,2024-03-15,Completed,Mobile App
+1947,877,2024-05-10,Completed,Web
+1948,877,2024-07-27,Completed,Web
+1949,877,2024-08-08,Completed,Web
+1950,877,2024-08-13,Completed,Web
+1951,878,2023-12-24,Completed,Marketplace
+1952,879,2023-03-17,Completed,Marketplace
+1953,879,2023-03-31,Completed,Web
+1954,879,2023-05-17,Returned,Web
+1955,879,2023-08-05,Completed,Mobile App
+1956,879,2023-09-21,Completed,Mobile App
+1957,880,2023-06-10,Completed,Web
+1958,880,2023-07-25,Completed,Mobile App
+1959,881,2024-11-29,Completed,Web
+1960,882,2023-10-26,Completed,Marketplace
+1961,882,2023-12-06,Returned,Mobile App
+1962,882,2023-12-11,Completed,Web
+1963,882,2023-12-24,Completed,Marketplace
+1964,882,2024-03-14,Completed,Web
+1965,883,2023-08-11,Cancelled,Web
+1966,884,2024-08-09,Cancelled,Web
+1967,884,2024-11-11,Completed,Mobile App
+1968,885,2023-12-11,Completed,Mobile App
+1969,885,2024-01-01,Cancelled,Mobile App
+1970,885,2024-04-11,Completed,Web
+1971,886,2024-08-30,Completed,Marketplace
+1972,886,2024-09-07,Completed,Mobile App
+1973,886,2024-10-12,Completed,Marketplace
+1974,887,2023-05-19,Completed,Web
+1975,887,2023-05-29,Cancelled,Web
+1976,888,2023-12-16,Completed,Web
+1977,888,2024-01-02,Completed,Mobile App
+1978,888,2024-03-01,Completed,Web
+1979,888,2024-03-06,Completed,Web
+1980,889,2024-08-02,Completed,Web
+1981,889,2024-08-09,Completed,Web
+1982,889,2024-08-14,Completed,Mobile App
+1983,890,2024-06-27,Completed,Web
+1984,890,2024-10-27,Completed,Marketplace
+1985,890,2024-11-10,Completed,Marketplace
+1986,891,2024-05-04,Completed,Web
+1987,892,2023-11-27,Completed,Mobile App
+1988,893,2024-08-10,Completed,Mobile App
+1989,893,2024-08-30,Completed,Mobile App
+1990,894,2023-09-30,Completed,Web
+1991,895,2024-04-19,Completed,Mobile App
+1992,895,2024-05-23,Cancelled,Mobile App
+1993,895,2024-06-17,Completed,Web
+1994,895,2024-07-15,Completed,Marketplace
+1995,895,2024-10-06,Completed,Web
+1996,895,2024-10-21,Completed,Web
+1997,895,2024-12-05,Completed,Web
+1998,896,2024-01-20,Completed,Mobile App
+1999,897,2023-08-17,Completed,Mobile App
+2000,898,2023-06-18,Completed,Web
+2001,899,2024-01-17,Completed,Web
+2002,899,2024-04-08,Completed,Mobile App
+2003,900,2023-08-25,Completed,Web
+2004,900,2023-10-08,Completed,Web
+2005,900,2023-12-16,Completed,Marketplace
+2006,900,2024-02-04,Completed,Web
+2007,900,2024-02-24,Completed,Mobile App
+2008,900,2024-02-29,Cancelled,Mobile App
+2009,900,2024-03-05,Completed,Web
+2010,900,2024-03-10,Completed,Marketplace
+2011,901,2024-01-19,Completed,Marketplace
+2012,901,2024-01-25,Completed,Web
+2013,902,2024-05-29,Completed,Marketplace
+2014,903,2024-07-23,Completed,Web
+2015,903,2024-10-04,Completed,Web
+2016,903,2024-11-18,Completed,Mobile App
+2017,903,2024-12-04,Completed,Mobile App
+2018,904,2024-07-20,Completed,Marketplace
+2019,904,2024-07-25,Returned,Mobile App
+2020,905,2023-12-25,Completed,Marketplace
+2021,906,2023-02-14,Completed,Web
+2022,906,2023-08-10,Returned,Mobile App
+2023,907,2023-06-01,Completed,Web
+2024,908,2024-06-06,Completed,Mobile App
+2025,909,2024-03-21,Cancelled,Web
+2026,909,2024-07-06,Completed,Web
+2027,910,2024-08-01,Completed,Web
+2028,910,2024-08-06,Returned,Mobile App
+2029,910,2024-09-25,Completed,Marketplace
+2030,910,2024-11-29,Completed,Mobile App
+2031,910,2024-12-29,Completed,Mobile App
+2032,911,2023-12-19,Completed,Marketplace
+2033,911,2024-05-18,Completed,Web
+2034,912,2023-11-23,Completed,Mobile App
+2035,913,2023-06-21,Completed,Web
+2036,914,2023-02-27,Completed,Marketplace
+2037,915,2023-04-17,Completed,Web
+2038,915,2023-09-06,Completed,Web
+2039,915,2023-11-18,Completed,Mobile App
+2040,915,2023-12-14,Completed,Web
+2041,916,2024-05-04,Completed,Marketplace
+2042,917,2024-02-27,Completed,Web
+2043,917,2024-08-15,Completed,Web
+2044,918,2023-06-28,Cancelled,Web
+2045,918,2023-09-07,Completed,Mobile App
+2046,919,2023-09-29,Completed,Web
+2047,920,2024-03-28,Completed,Web
+2048,920,2024-06-16,Completed,Web
+2049,920,2024-10-30,Completed,Mobile App
+2050,921,2023-10-05,Completed,Web
+2051,921,2023-12-02,Completed,Web
+2052,922,2023-09-24,Completed,Web
+2053,922,2023-12-23,Completed,Web
+2054,923,2023-07-21,Completed,Web
+2055,923,2023-10-12,Completed,Web
+2056,923,2023-10-23,Completed,Web
+2057,923,2023-11-22,Completed,Web
+2058,924,2024-04-13,Completed,Web
+2059,924,2024-04-18,Completed,Mobile App
+2060,924,2024-11-29,Completed,Web
+2061,925,2024-09-30,Completed,Mobile App
+2062,926,2023-07-08,Completed,Mobile App
+2063,926,2023-08-13,Completed,Mobile App
+2064,926,2023-08-18,Completed,Web
+2065,927,2023-08-13,Completed,Web
+2066,927,2023-09-17,Completed,Web
+2067,927,2023-09-24,Completed,Marketplace
+2068,928,2023-12-14,Completed,Web
+2069,928,2023-12-19,Completed,Marketplace
+2070,928,2023-12-24,Completed,Marketplace
+2071,928,2024-01-01,Completed,Web
+2072,928,2024-01-15,Returned,Marketplace
+2073,928,2024-01-29,Completed,Mobile App
+2074,929,2023-05-24,Completed,Web
+2075,929,2023-06-05,Completed,Web
+2076,929,2023-06-14,Completed,Web
+2077,929,2023-07-26,Completed,Mobile App
+2078,929,2023-08-18,Completed,Web
+2079,929,2023-09-03,Completed,Mobile App
+2080,929,2023-11-04,Completed,Web
+2081,929,2024-01-29,Completed,Web
+2082,929,2024-04-15,Returned,Web
+2083,930,2024-01-03,Completed,Mobile App
+2084,930,2024-01-19,Completed,Mobile App
+2085,930,2024-11-07,Completed,Mobile App
+2086,931,2024-09-16,Completed,Marketplace
+2087,932,2024-03-26,Completed,Mobile App
+2088,932,2024-05-08,Completed,Web
+2089,932,2024-09-28,Completed,Mobile App
+2090,933,2023-05-01,Completed,Mobile App
+2091,933,2023-08-07,Completed,Web
+2092,933,2023-09-29,Returned,Web
+2093,933,2023-11-02,Completed,Web
+2094,934,2023-06-20,Completed,Web
+2095,935,2023-03-18,Completed,Web
+2096,935,2023-03-24,Completed,Mobile App
+2097,936,2024-11-25,Completed,Marketplace
+2098,937,2023-09-09,Completed,Web
+2099,937,2023-09-28,Completed,Mobile App
+2100,937,2023-11-23,Completed,Web
+2101,937,2023-12-07,Completed,Marketplace
+2102,937,2024-02-24,Completed,Mobile App
+2103,937,2024-03-20,Completed,Web
+2104,937,2024-07-24,Completed,Web
+2105,937,2024-10-11,Completed,Web
+2106,938,2023-07-23,Completed,Mobile App
+2107,938,2023-07-31,Completed,Web
+2108,938,2023-12-31,Completed,Marketplace
+2109,938,2024-01-05,Completed,Web
+2110,939,2024-09-19,Completed,Mobile App
+2111,939,2024-10-02,Returned,Web
+2112,940,2023-08-19,Completed,Web
+2113,940,2023-09-22,Completed,Web
+2114,941,2023-07-02,Completed,Web
+2115,941,2023-08-17,Completed,Mobile App
+2116,941,2023-09-30,Completed,Web
+2117,941,2023-11-12,Completed,Web
+2118,941,2023-12-04,Completed,Mobile App
+2119,941,2024-03-10,Completed,Mobile App
+2120,941,2024-07-16,Completed,Mobile App
+2121,941,2024-10-26,Completed,Marketplace
+2122,942,2023-07-12,Completed,Web
+2123,942,2023-07-17,Completed,Web
+2124,942,2023-11-06,Completed,Web
+2125,943,2023-10-28,Completed,Marketplace
+2126,944,2023-02-28,Completed,Web
+2127,945,2024-03-29,Completed,Web
+2128,946,2023-11-21,Completed,Mobile App
+2129,947,2024-11-27,Returned,Web
+2130,948,2024-07-03,Completed,Web
+2131,948,2024-07-22,Completed,Web
+2132,948,2024-07-31,Completed,Marketplace
+2133,948,2024-08-31,Cancelled,Web
+2134,948,2024-09-08,Completed,Mobile App
+2135,949,2023-10-03,Returned,Web
+2136,949,2023-10-24,Completed,Web
+2137,950,2024-06-01,Completed,Web
+2138,950,2024-06-12,Returned,Web
+2139,951,2024-08-02,Cancelled,Mobile App
+2140,951,2024-08-29,Completed,Web
+2141,951,2024-09-03,Completed,Mobile App
+2142,952,2023-06-09,Completed,Mobile App
+2143,952,2023-06-28,Completed,Mobile App
+2144,953,2023-04-29,Completed,Marketplace
+2145,954,2023-04-15,Completed,Marketplace
+2146,954,2023-04-20,Completed,Web
+2147,954,2023-07-13,Completed,Mobile App
+2148,955,2023-02-08,Completed,Mobile App
+2149,955,2023-04-19,Completed,Marketplace
+2150,955,2023-06-12,Returned,Web
+2151,955,2023-07-11,Completed,Web
+2152,956,2023-08-26,Cancelled,Mobile App
+2153,956,2023-09-18,Completed,Marketplace
+2154,957,2024-07-30,Completed,Mobile App
+2155,958,2024-07-07,Completed,Marketplace
+2156,959,2023-10-10,Returned,Mobile App
+2157,960,2023-12-18,Completed,Web
+2158,960,2023-12-24,Completed,Web
+2159,960,2024-01-11,Completed,Web
+2160,961,2024-06-25,Completed,Web
+2161,961,2024-08-02,Completed,Marketplace
+2162,961,2024-10-30,Completed,Web
+2163,962,2024-10-08,Cancelled,Web
+2164,962,2024-12-21,Completed,Web
+2165,962,2024-12-26,Completed,Web
+2166,963,2023-08-06,Completed,Marketplace
+2167,964,2024-04-28,Completed,Mobile App
+2168,964,2024-05-16,Completed,Web
+2169,964,2024-06-07,Completed,Web
+2170,965,2024-03-20,Completed,Marketplace
+2171,965,2024-03-25,Cancelled,Mobile App
+2172,966,2024-03-14,Completed,Mobile App
+2173,966,2024-06-13,Completed,Web
+2174,966,2024-06-18,Completed,Marketplace
+2175,966,2024-08-07,Completed,Web
+2176,966,2024-09-24,Completed,Web
+2177,967,2024-07-31,Completed,Web
+2178,967,2024-08-11,Completed,Web
+2179,967,2024-11-10,Completed,Mobile App
+2180,967,2024-11-25,Completed,Marketplace
+2181,968,2024-07-18,Completed,Web
+2182,968,2024-08-25,Completed,Marketplace
+2183,968,2024-09-08,Completed,Web
+2184,968,2024-09-24,Completed,Mobile App
+2185,968,2024-12-27,Completed,Mobile App
+2186,969,2023-10-11,Completed,Marketplace
+2187,969,2024-03-01,Returned,Mobile App
+2188,969,2024-03-06,Completed,Web
+2189,969,2024-06-03,Completed,Web
+2190,969,2024-06-13,Completed,Web
+2191,970,2024-07-07,Completed,Marketplace
+2192,971,2023-02-10,Completed,Marketplace
+2193,972,2023-09-09,Completed,Web
+2194,972,2023-11-07,Returned,Marketplace
+2195,972,2023-11-20,Completed,Web
+2196,973,2023-06-06,Completed,Web
+2197,974,2023-07-21,Completed,Mobile App
+2198,974,2023-10-13,Completed,Mobile App
+2199,974,2023-10-18,Completed,Marketplace
+2200,975,2024-10-01,Completed,Web
+2201,975,2024-11-17,Returned,Web
+2202,975,2024-12-24,Completed,Mobile App
+2203,976,2023-11-09,Completed,Mobile App
+2204,976,2023-12-04,Completed,Web
+2205,977,2023-03-01,Completed,Mobile App
+2206,978,2023-12-29,Completed,Mobile App
+2207,979,2023-03-01,Completed,Mobile App
+2208,980,2023-05-07,Completed,Marketplace
+2209,980,2023-05-12,Completed,Web
+2210,981,2023-09-28,Completed,Mobile App
+2211,981,2023-10-26,Completed,Web
+2212,981,2023-11-05,Completed,Web
+2213,982,2023-11-13,Returned,Web
+2214,982,2024-02-17,Completed,Marketplace
+2215,982,2024-03-10,Completed,Web
+2216,982,2024-04-16,Completed,Mobile App
+2217,982,2024-07-03,Completed,Web
+2218,982,2024-07-10,Completed,Web
+2219,983,2023-06-14,Completed,Mobile App
+2220,984,2024-03-30,Completed,Web
+2221,984,2024-04-17,Completed,Web
+2222,984,2024-10-04,Completed,Web
+2223,985,2023-12-28,Completed,Marketplace
+2224,986,2023-04-13,Completed,Marketplace
+2225,986,2023-08-13,Completed,Web
+2226,987,2024-08-24,Completed,Web
+2227,987,2024-11-06,Completed,Web
+2228,988,2023-04-24,Completed,Marketplace
+2229,988,2023-05-18,Completed,Web
+2230,988,2023-08-31,Completed,Web
+2231,989,2023-09-18,Completed,Marketplace
+2232,989,2023-10-16,Completed,Mobile App
+2233,989,2023-12-05,Returned,Web
+2234,990,2023-05-05,Completed,Mobile App
+2235,990,2023-05-16,Cancelled,Web
+2236,990,2023-07-13,Completed,Mobile App
+2237,991,2024-10-23,Completed,Web
+2238,992,2023-07-26,Completed,Web
+2239,992,2023-07-31,Completed,Web
+2240,992,2023-12-23,Returned,Web
+2241,992,2023-12-29,Completed,Mobile App
+2242,992,2024-05-29,Completed,Web
+2243,993,2024-09-20,Completed,Marketplace
+2244,994,2024-11-09,Completed,Web
+2245,995,2023-06-05,Cancelled,Web
+2246,995,2023-11-19,Completed,Web
+2247,995,2023-12-21,Completed,Marketplace
+2248,996,2023-01-19,Completed,Web
+2249,996,2023-02-01,Completed,Marketplace
+2250,996,2023-03-26,Completed,Web
+2251,997,2023-01-14,Completed,Mobile App
+2252,997,2023-06-19,Completed,Mobile App
+2253,998,2023-06-06,Completed,Web
+2254,998,2023-08-07,Completed,Web
+2255,998,2023-11-06,Completed,Mobile App
+2256,999,2023-10-23,Returned,Web
+2257,999,2024-08-05,Completed,Mobile App
+2258,999,2024-08-15,Completed,Mobile App
+2259,999,2024-11-16,Completed,Mobile App
+2260,1000,2023-05-01,Completed,Web
+2261,1000,2023-05-20,Returned,Web
+2262,1000,2023-08-31,Completed,Mobile App
+2263,1000,2023-09-09,Completed,Mobile App
+2264,1000,2023-09-18,Completed,Mobile App
+2265,1000,2023-11-28,Completed,Web
+2266,1000,2024-07-17,Completed,Marketplace
+2267,1000,2024-12-08,Completed,Mobile App
+2268,1001,2024-11-14,Completed,Web
+2269,1001,2024-12-24,Completed,Web
+2270,1002,2023-12-16,Completed,Mobile App
+2271,1002,2023-12-28,Completed,Web
+2272,1002,2024-02-15,Completed,Web
+2273,1002,2024-04-06,Completed,Web
+2274,1003,2024-09-05,Cancelled,Web
+2275,1003,2024-10-16,Completed,Mobile App
+2276,1003,2024-11-26,Completed,Web
+2277,1003,2024-12-12,Completed,Web
+2278,1004,2023-01-19,Cancelled,Web
+2279,1005,2023-04-03,Completed,Web
+2280,1005,2023-06-04,Completed,Web
+2281,1005,2023-06-15,Returned,Mobile App
+2282,1006,2023-11-18,Completed,Web
+2283,1007,2023-05-13,Completed,Marketplace
+2284,1007,2023-09-09,Cancelled,Mobile App
+2285,1007,2023-11-16,Completed,Web
+2286,1008,2023-05-14,Completed,Web
+2287,1008,2023-05-19,Completed,Mobile App
+2288,1009,2023-01-31,Completed,Mobile App
+2289,1009,2023-02-23,Completed,Mobile App
+2290,1010,2023-08-04,Completed,Web
+2291,1010,2023-08-14,Cancelled,Mobile App
+2292,1011,2024-06-27,Completed,Web
+2293,1011,2024-07-03,Completed,Mobile App
+2294,1012,2024-07-31,Completed,Web
+2295,1012,2024-08-19,Completed,Marketplace
+2296,1013,2024-01-14,Completed,Web
+2297,1013,2024-01-19,Completed,Web
+2298,1014,2023-05-09,Completed,Web
+2299,1014,2023-06-20,Completed,Web
+2300,1014,2023-09-11,Completed,Web
+2301,1014,2023-11-06,Completed,Mobile App
+2302,1015,2023-11-25,Completed,Mobile App
+2303,1015,2023-11-30,Completed,Mobile App
+2304,1015,2024-02-29,Completed,Web
+2305,1016,2024-04-05,Completed,Web
+2306,1016,2024-05-09,Completed,Web
+2307,1017,2023-04-25,Completed,Web
+2308,1017,2023-05-18,Completed,Mobile App
+2309,1017,2023-09-28,Completed,Mobile App
+2310,1018,2023-10-12,Completed,Web
+2311,1019,2024-08-14,Completed,Marketplace
+2312,1019,2024-10-17,Completed,Mobile App
+2313,1019,2024-11-08,Cancelled,Marketplace
+2314,1020,2023-11-06,Completed,Mobile App
+2315,1021,2023-12-20,Completed,Web
+2316,1022,2024-07-27,Completed,Mobile App
+2317,1023,2024-05-10,Returned,Web
+2318,1024,2023-04-29,Returned,Web
+2319,1025,2024-03-28,Completed,Mobile App
+2320,1026,2024-10-16,Completed,Web
+2321,1026,2024-12-01,Completed,Web
+2322,1027,2023-06-13,Completed,Web
+2323,1028,2024-10-13,Completed,Web
+2324,1029,2024-03-14,Completed,Mobile App
+2325,1030,2024-05-03,Completed,Mobile App
+2326,1030,2024-05-30,Completed,Mobile App
+2327,1031,2023-08-25,Completed,Mobile App
+2328,1031,2023-10-04,Completed,Web
+2329,1031,2023-10-20,Completed,Web
+2330,1032,2023-02-23,Completed,Web
+2331,1033,2023-01-24,Completed,Mobile App
+2332,1033,2023-02-11,Completed,Mobile App
+2333,1034,2024-05-07,Completed,Mobile App
+2334,1034,2024-06-12,Completed,Web
+2335,1034,2024-10-04,Cancelled,Web
+2336,1035,2024-11-29,Completed,Mobile App
+2337,1036,2024-03-12,Completed,Marketplace
+2338,1036,2024-03-19,Completed,Web
+2339,1037,2023-09-24,Completed,Mobile App
+2340,1037,2023-10-02,Cancelled,Web
+2341,1038,2024-07-03,Completed,Web
+2342,1038,2024-07-08,Completed,Web
+2343,1038,2024-10-15,Completed,Web
+2344,1039,2024-11-07,Completed,Mobile App
+2345,1040,2023-06-22,Completed,Web
+2346,1041,2023-04-02,Completed,Web
+2347,1042,2024-10-30,Completed,Web
+2348,1042,2024-12-26,Completed,Mobile App
+2349,1043,2023-02-03,Completed,Mobile App
+2350,1043,2023-02-27,Completed,Mobile App
+2351,1043,2023-07-28,Cancelled,Web
+2352,1043,2023-08-16,Completed,Mobile App
+2353,1043,2023-12-27,Completed,Mobile App
+2354,1043,2024-01-20,Completed,Web
+2355,1043,2024-04-12,Completed,Mobile App
+2356,1043,2024-04-22,Completed,Mobile App
+2357,1043,2024-07-02,Completed,Web
+2358,1044,2024-09-20,Completed,Web
+2359,1045,2023-04-19,Completed,Mobile App
+2360,1045,2023-07-06,Returned,Web
+2361,1045,2023-10-07,Completed,Web
+2362,1045,2023-10-19,Completed,Web
+2363,1045,2023-11-17,Completed,Web
+2364,1045,2024-01-26,Completed,Marketplace
+2365,1045,2024-03-10,Returned,Web
+2366,1046,2023-04-14,Completed,Mobile App
+2367,1046,2023-04-23,Completed,Web
+2368,1047,2023-07-25,Completed,Web
+2369,1048,2023-09-03,Completed,Marketplace
+2370,1049,2023-08-26,Completed,Web
+2371,1050,2023-02-02,Completed,Marketplace
+2372,1050,2023-02-25,Completed,Mobile App
+2373,1051,2024-09-18,Cancelled,Web
+2374,1051,2024-12-12,Completed,Marketplace
+2375,1052,2024-08-27,Cancelled,Mobile App
+2376,1052,2024-09-19,Cancelled,Mobile App
+2377,1053,2024-05-09,Completed,Web
+2378,1054,2024-10-14,Cancelled,Web
+2379,1055,2024-10-30,Completed,Web
+2380,1055,2024-11-25,Completed,Mobile App
+2381,1055,2024-12-25,Completed,Web
+2382,1056,2024-12-12,Completed,Web
+2383,1056,2024-12-30,Completed,Mobile App
+2384,1057,2023-09-28,Completed,Mobile App
+2385,1057,2023-10-18,Completed,Web
+2386,1058,2024-03-05,Completed,Mobile App
+2387,1059,2024-07-03,Returned,Mobile App
+2388,1060,2024-04-19,Completed,Mobile App
+2389,1060,2024-05-13,Completed,Web
+2390,1060,2024-07-02,Completed,Mobile App
+2391,1061,2024-07-10,Completed,Web
+2392,1062,2024-04-21,Completed,Web
+2393,1063,2023-09-28,Cancelled,Web
+2394,1063,2023-10-03,Completed,Web
+2395,1064,2024-02-16,Completed,Marketplace
+2396,1064,2024-02-21,Completed,Mobile App
+2397,1065,2023-06-18,Completed,Marketplace
+2398,1066,2024-11-13,Completed,Mobile App
+2399,1067,2024-09-30,Completed,Mobile App
+2400,1067,2024-11-10,Completed,Marketplace
+2401,1068,2024-03-01,Returned,Web
+2402,1068,2024-06-14,Returned,Mobile App
+2403,1068,2024-07-04,Completed,Marketplace
+2404,1068,2024-08-27,Completed,Web
+2405,1068,2024-11-25,Completed,Web
+2406,1069,2024-06-24,Completed,Web
+2407,1070,2023-09-19,Completed,Mobile App
+2408,1070,2024-04-03,Completed,Web
+2409,1070,2024-05-21,Completed,Web
+2410,1071,2023-09-27,Completed,Marketplace
+2411,1072,2023-12-26,Completed,Mobile App
+2412,1072,2024-04-19,Completed,Mobile App
+2413,1073,2023-07-23,Completed,Mobile App
+2414,1074,2023-01-17,Completed,Web
+2415,1075,2023-10-23,Returned,Mobile App
+2416,1076,2024-06-13,Completed,Marketplace
+2417,1076,2024-08-07,Completed,Mobile App
+2418,1077,2023-07-08,Returned,Mobile App
+2419,1078,2024-05-07,Completed,Mobile App
+2420,1078,2024-06-17,Returned,Web
+2421,1078,2024-10-30,Completed,Marketplace
+2422,1079,2024-03-08,Returned,Web
+2423,1079,2024-03-27,Completed,Web
+2424,1080,2023-11-06,Completed,Mobile App
+2425,1081,2024-05-29,Completed,Web
+2426,1081,2024-10-20,Completed,Mobile App
+2427,1082,2024-09-06,Completed,Web
+2428,1082,2024-10-20,Completed,Web
+2429,1083,2024-11-24,Completed,Mobile App
+2430,1084,2024-06-22,Completed,Marketplace
+2431,1084,2024-08-26,Completed,Mobile App
+2432,1085,2023-03-06,Completed,Mobile App
+2433,1086,2023-09-02,Completed,Marketplace
+2434,1086,2023-11-19,Completed,Marketplace
+2435,1087,2024-01-13,Completed,Mobile App
+2436,1087,2024-01-23,Completed,Web
+2437,1088,2023-03-25,Completed,Mobile App
+2438,1088,2023-03-30,Completed,Mobile App
+2439,1089,2023-11-17,Completed,Web
+2440,1090,2023-04-12,Completed,Mobile App
+2441,1090,2023-04-17,Completed,Web
+2442,1091,2024-02-11,Completed,Marketplace
+2443,1091,2024-02-25,Returned,Mobile App
+2444,1092,2023-05-28,Completed,Marketplace
+2445,1092,2023-07-21,Completed,Web
+2446,1092,2023-08-29,Completed,Mobile App
+2447,1093,2023-07-11,Completed,Mobile App
+2448,1093,2023-07-22,Completed,Mobile App
+2449,1093,2023-11-11,Completed,Mobile App
+2450,1093,2024-02-16,Completed,Web
+2451,1093,2024-03-13,Completed,Web
+2452,1094,2023-08-29,Completed,Web
+2453,1094,2023-10-10,Completed,Mobile App
+2454,1094,2023-11-24,Completed,Mobile App
+2455,1095,2024-12-05,Completed,Mobile App
+2456,1096,2023-11-25,Completed,Web
+2457,1096,2023-12-13,Completed,Mobile App
+2458,1096,2024-01-28,Completed,Mobile App
+2459,1097,2024-01-30,Completed,Marketplace
+2460,1098,2024-11-08,Completed,Mobile App
+2461,1098,2024-12-03,Cancelled,Web
+2462,1098,2024-12-20,Completed,Mobile App
+2463,1098,2024-12-27,Completed,Web
+2464,1099,2023-01-24,Completed,Marketplace
+2465,1100,2023-08-04,Completed,Mobile App
+2466,1100,2023-08-30,Completed,Web
+2467,1100,2023-10-08,Completed,Mobile App
+2468,1100,2024-01-17,Completed,Web
+2469,1101,2023-11-12,Completed,Mobile App
+2470,1101,2023-11-22,Cancelled,Web
+2471,1101,2024-01-29,Completed,Marketplace
+2472,1102,2024-10-12,Completed,Marketplace
+2473,1103,2024-06-02,Completed,Marketplace
+2474,1103,2024-07-30,Completed,Web
+2475,1103,2024-11-01,Completed,Mobile App
+2476,1103,2024-11-27,Completed,Mobile App
+2477,1104,2024-05-02,Cancelled,Web
+2478,1104,2024-06-09,Completed,Mobile App
+2479,1105,2023-10-01,Completed,Marketplace
+2480,1105,2024-03-28,Completed,Mobile App
+2481,1105,2024-05-20,Completed,Mobile App
+2482,1106,2024-09-02,Cancelled,Marketplace
+2483,1107,2023-05-22,Completed,Marketplace
+2484,1107,2023-12-29,Completed,Mobile App
+2485,1107,2024-02-06,Completed,Web
+2486,1107,2024-05-29,Completed,Web
+2487,1108,2023-11-01,Completed,Mobile App
+2488,1109,2023-09-24,Completed,Web
+2489,1109,2023-10-18,Completed,Mobile App
+2490,1109,2023-12-12,Cancelled,Mobile App
+2491,1110,2023-01-04,Completed,Web
+2492,1111,2023-03-23,Completed,Marketplace
+2493,1112,2024-07-12,Completed,Web
+2494,1112,2024-08-07,Completed,Web
+2495,1112,2024-10-17,Completed,Mobile App
+2496,1113,2024-10-24,Completed,Mobile App
+2497,1114,2023-06-30,Completed,Web
+2498,1115,2023-03-10,Completed,Mobile App
+2499,1115,2023-04-02,Completed,Web
+2500,1116,2023-04-17,Completed,Mobile App
+2501,1116,2023-05-01,Completed,Web
+2502,1116,2023-05-06,Completed,Mobile App
+2503,1116,2023-06-02,Completed,Web
+2504,1116,2023-09-07,Completed,Web
+2505,1116,2023-09-19,Completed,Marketplace
+2506,1117,2023-02-13,Completed,Mobile App
+2507,1117,2023-04-20,Completed,Web
+2508,1118,2024-08-09,Completed,Marketplace
+2509,1119,2023-02-06,Completed,Mobile App
+2510,1119,2023-03-08,Cancelled,Marketplace
+2511,1119,2023-03-18,Completed,Mobile App
+2512,1119,2023-05-05,Completed,Web
+2513,1120,2024-05-14,Completed,Mobile App
+2514,1120,2024-05-26,Completed,Web
+2515,1120,2024-11-09,Completed,Marketplace
+2516,1121,2024-07-11,Returned,Mobile App
+2517,1121,2024-08-07,Completed,Mobile App
+2518,1122,2023-06-27,Completed,Mobile App
+2519,1123,2023-07-09,Cancelled,Mobile App
+2520,1124,2023-07-08,Cancelled,Web
+2521,1124,2023-07-13,Completed,Mobile App
+2522,1124,2023-08-10,Completed,Web
+2523,1125,2024-06-16,Completed,Mobile App
+2524,1125,2024-08-10,Completed,Web
+2525,1125,2024-08-30,Completed,Mobile App
+2526,1126,2024-11-08,Completed,Web
+2527,1126,2024-11-13,Completed,Marketplace
+2528,1127,2024-07-07,Returned,Marketplace
+2529,1127,2024-10-19,Cancelled,Web
+2530,1127,2024-12-25,Completed,Web
+2531,1128,2023-07-17,Completed,Web
+2532,1129,2024-05-26,Completed,Web
+2533,1129,2024-08-10,Completed,Web
+2534,1129,2024-10-10,Completed,Marketplace
+2535,1130,2024-05-14,Completed,Web
+2536,1131,2023-11-21,Completed,Web
+2537,1131,2023-11-27,Completed,Web
+2538,1132,2023-04-02,Completed,Mobile App
+2539,1132,2023-04-07,Completed,Web
+2540,1133,2023-08-23,Completed,Mobile App
+2541,1134,2024-08-18,Completed,Web
+2542,1134,2024-09-07,Completed,Web
+2543,1135,2024-01-25,Completed,Marketplace
+2544,1135,2024-06-20,Cancelled,Web
+2545,1135,2024-07-14,Cancelled,Marketplace
+2546,1136,2023-04-01,Completed,Web
+2547,1137,2024-10-22,Completed,Marketplace
+2548,1137,2024-11-03,Completed,Web
+2549,1137,2024-11-16,Completed,Web
+2550,1137,2024-11-22,Completed,Web
+2551,1138,2024-01-15,Completed,Mobile App
+2552,1138,2024-02-13,Cancelled,Web
+2553,1139,2023-09-20,Completed,Marketplace
+2554,1139,2024-07-02,Completed,Web
+2555,1140,2023-01-28,Cancelled,Web
+2556,1141,2024-02-09,Completed,Web
+2557,1141,2024-04-23,Completed,Web
+2558,1142,2024-02-09,Completed,Web
+2559,1143,2023-05-02,Completed,Web
+2560,1143,2023-08-17,Completed,Web
+2561,1143,2023-10-10,Completed,Marketplace
+2562,1144,2024-08-29,Completed,Web
+2563,1145,2024-01-10,Returned,Mobile App
+2564,1146,2023-03-02,Completed,Web
+2565,1146,2023-03-14,Completed,Marketplace
+2566,1146,2023-04-07,Completed,Web
+2567,1146,2023-04-27,Completed,Marketplace
+2568,1146,2023-06-11,Completed,Marketplace
+2569,1146,2023-09-05,Completed,Marketplace
+2570,1146,2023-09-17,Completed,Web
+2571,1146,2023-09-22,Completed,Mobile App
+2572,1147,2023-05-28,Completed,Web
+2573,1147,2023-06-18,Completed,Mobile App
+2574,1147,2023-06-26,Cancelled,Web
+2575,1147,2023-07-17,Completed,Web
+2576,1147,2023-07-22,Completed,Mobile App
+2577,1148,2023-08-03,Completed,Marketplace
+2578,1149,2024-06-26,Completed,Web
+2579,1150,2024-06-22,Completed,Web
+2580,1150,2024-07-24,Completed,Web
+2581,1150,2024-07-29,Completed,Mobile App
+2582,1151,2024-08-08,Completed,Mobile App
+2583,1151,2024-09-14,Completed,Mobile App
+2584,1152,2024-03-25,Completed,Web
+2585,1153,2024-10-15,Completed,Web
+2586,1154,2023-08-20,Cancelled,Marketplace
+2587,1154,2023-08-30,Completed,Mobile App
+2588,1155,2024-03-01,Completed,Web
+2589,1155,2024-08-06,Completed,Mobile App
+2590,1156,2024-04-13,Completed,Web
+2591,1157,2023-09-21,Completed,Marketplace
+2592,1158,2023-11-21,Completed,Mobile App
+2593,1158,2023-11-26,Cancelled,Web
+2594,1159,2024-05-28,Completed,Web
+2595,1160,2024-09-01,Completed,Marketplace
+2596,1161,2024-11-01,Completed,Mobile App
+2597,1162,2023-08-16,Completed,Mobile App
+2598,1162,2023-09-03,Cancelled,Web
+2599,1163,2024-06-04,Completed,Web
+2600,1164,2024-07-07,Completed,Mobile App
+2601,1165,2024-11-16,Completed,Marketplace
+2602,1165,2024-12-31,Completed,Web
+2603,1166,2024-03-25,Completed,Web
+2604,1167,2023-06-15,Completed,Web
+2605,1168,2024-06-23,Completed,Marketplace
+2606,1168,2024-08-10,Completed,Web
+2607,1168,2024-09-04,Cancelled,Mobile App
+2608,1169,2023-05-01,Completed,Web
+2609,1169,2023-05-23,Completed,Marketplace
+2610,1170,2023-09-22,Returned,Web
+2611,1171,2023-12-20,Cancelled,Web
+2612,1171,2024-01-02,Completed,Mobile App
+2613,1171,2024-01-12,Completed,Web
+2614,1172,2024-05-24,Completed,Mobile App
+2615,1173,2023-05-14,Completed,Mobile App
+2616,1173,2023-07-11,Cancelled,Mobile App
+2617,1174,2024-05-28,Completed,Web
+2618,1175,2023-05-01,Completed,Mobile App
+2619,1176,2023-10-07,Completed,Web
+2620,1176,2023-11-14,Completed,Marketplace
+2621,1176,2023-12-31,Completed,Web
+2622,1176,2024-05-20,Completed,Web
+2623,1177,2023-04-25,Completed,Mobile App
+2624,1177,2023-04-30,Completed,Marketplace
+2625,1177,2023-05-14,Completed,Web
+2626,1177,2023-06-09,Completed,Web
+2627,1177,2023-08-27,Completed,Web
+2628,1178,2023-01-25,Completed,Mobile App
+2629,1178,2023-03-02,Completed,Web
+2630,1178,2023-04-07,Completed,Web
+2631,1179,2023-09-06,Returned,Marketplace
+2632,1179,2023-10-09,Completed,Web
+2633,1179,2023-10-14,Completed,Web
+2634,1179,2023-11-12,Completed,Marketplace
+2635,1179,2024-04-18,Completed,Mobile App
+2636,1180,2024-11-18,Completed,Web
+2637,1180,2024-12-07,Completed,Mobile App
+2638,1181,2024-02-09,Completed,Mobile App
+2639,1182,2024-05-20,Cancelled,Web
+2640,1182,2024-08-01,Completed,Mobile App
+2641,1183,2023-06-22,Completed,Web
+2642,1183,2023-06-27,Completed,Mobile App
+2643,1184,2023-06-17,Completed,Web
+2644,1184,2023-06-22,Completed,Web
+2645,1184,2023-06-27,Completed,Mobile App
+2646,1185,2024-10-07,Completed,Web
+2647,1185,2024-11-02,Completed,Web
+2648,1185,2024-11-18,Completed,Web
+2649,1185,2024-12-15,Completed,Mobile App
+2650,1186,2024-06-04,Completed,Marketplace
+2651,1186,2024-09-13,Completed,Web
+2652,1187,2023-12-10,Completed,Marketplace
+2653,1187,2024-01-16,Completed,Web
+2654,1188,2023-07-15,Completed,Web
+2655,1189,2024-08-28,Completed,Mobile App
+2656,1190,2023-12-07,Completed,Web
+2657,1191,2023-03-07,Completed,Mobile App
+2658,1191,2023-04-29,Completed,Web
+2659,1191,2023-06-11,Completed,Web
+2660,1192,2024-09-17,Returned,Marketplace
+2661,1193,2023-10-20,Completed,Mobile App
+2662,1194,2023-12-02,Completed,Web
+2663,1194,2023-12-08,Completed,Mobile App
+2664,1195,2023-10-06,Completed,Web
+2665,1195,2023-11-06,Completed,Mobile App
+2666,1195,2024-02-04,Completed,Mobile App
+2667,1195,2024-04-21,Cancelled,Web
+2668,1196,2023-07-28,Returned,Web
+2669,1196,2023-12-12,Completed,Mobile App
+2670,1196,2023-12-17,Completed,Mobile App
+2671,1196,2024-02-27,Completed,Web
+2672,1196,2024-03-08,Completed,Web
+2673,1196,2024-04-26,Completed,Web
+2674,1196,2024-05-17,Completed,Web
+2675,1197,2024-03-05,Completed,Web
+2676,1198,2023-08-04,Completed,Web
+2677,1199,2024-01-14,Completed,Mobile App
+2678,1200,2023-03-20,Completed,Web
+2679,1200,2023-06-14,Completed,Web
+2680,1201,2024-08-12,Completed,Mobile App
+2681,1202,2023-06-05,Completed,Web
+2682,1202,2023-06-10,Completed,Web
+2683,1202,2023-06-30,Completed,Mobile App
+2684,1202,2023-09-03,Returned,Mobile App
+2685,1202,2023-11-30,Completed,Web
+2686,1202,2023-12-08,Completed,Web
+2687,1203,2024-02-28,Completed,Mobile App
+2688,1204,2023-07-10,Cancelled,Mobile App
+2689,1205,2023-05-24,Completed,Web
+2690,1206,2023-05-15,Completed,Web
+2691,1207,2024-05-10,Completed,Web
+2692,1207,2024-10-08,Completed,Mobile App
+2693,1207,2024-12-04,Completed,Web
+2694,1207,2024-12-09,Completed,Mobile App
+2695,1208,2023-03-01,Completed,Web
+2696,1208,2023-04-11,Completed,Mobile App
+2697,1208,2023-05-09,Completed,Web
+2698,1209,2024-08-01,Completed,Marketplace
+2699,1209,2024-10-09,Completed,Web
+2700,1210,2023-12-16,Completed,Web
+2701,1210,2024-03-04,Completed,Web
+2702,1211,2023-11-26,Completed,Mobile App
+2703,1212,2023-06-09,Completed,Web
+2704,1212,2023-07-01,Completed,Mobile App
+2705,1212,2023-07-28,Completed,Mobile App
+2706,1212,2023-08-02,Completed,Web
+2707,1212,2023-08-15,Completed,Marketplace
+2708,1212,2023-11-06,Completed,Marketplace
+2709,1212,2023-11-28,Completed,Mobile App
+2710,1212,2023-12-03,Completed,Mobile App
+2711,1212,2023-12-19,Completed,Mobile App
+2712,1212,2024-04-29,Completed,Web
+2713,1212,2024-05-20,Completed,Web
+2714,1212,2024-07-27,Completed,Web
+2715,1212,2024-08-09,Completed,Web
+2716,1212,2024-08-27,Returned,Mobile App
+2717,1212,2024-09-07,Completed,Mobile App
+2718,1212,2024-09-24,Completed,Web
+2719,1212,2024-10-02,Completed,Marketplace
+2720,1213,2023-09-27,Completed,Mobile App
+2721,1213,2024-01-21,Completed,Web
+2722,1213,2024-03-19,Cancelled,Web
+2723,1213,2024-04-08,Completed,Marketplace
+2724,1214,2024-06-02,Completed,Web
+2725,1215,2024-09-24,Completed,Web
+2726,1215,2024-10-04,Completed,Web
+2727,1215,2024-11-09,Completed,Mobile App
+2728,1216,2024-10-15,Completed,Mobile App
+2729,1216,2024-12-27,Completed,Mobile App
+2730,1217,2024-03-19,Completed,Mobile App
+2731,1218,2023-07-14,Returned,Web
+2732,1219,2023-03-05,Completed,Web
+2733,1220,2024-02-25,Completed,Web
+2734,1220,2024-03-21,Completed,Marketplace
+2735,1221,2024-01-23,Completed,Marketplace
+2736,1221,2024-02-02,Completed,Marketplace
+2737,1221,2024-06-20,Completed,Web
+2738,1221,2024-09-26,Completed,Web
+2739,1222,2023-12-28,Completed,Mobile App
+2740,1222,2024-05-06,Completed,Mobile App
+2741,1223,2024-02-01,Cancelled,Marketplace
+2742,1224,2023-03-16,Completed,Mobile App
+2743,1224,2023-04-04,Completed,Web
+2744,1225,2023-10-30,Completed,Web
+2745,1225,2023-12-01,Cancelled,Web
+2746,1225,2024-03-14,Completed,Web
+2747,1225,2024-09-08,Returned,Mobile App
+2748,1226,2023-04-26,Completed,Web
+2749,1227,2024-08-30,Completed,Mobile App
+2750,1228,2024-09-27,Completed,Web
+2751,1229,2024-08-19,Completed,Web
+2752,1229,2024-09-13,Completed,Mobile App
+2753,1229,2024-10-05,Completed,Marketplace
+2754,1229,2024-11-14,Completed,Web
+2755,1230,2023-12-12,Completed,Web
+2756,1230,2023-12-26,Completed,Web
+2757,1230,2024-07-05,Cancelled,Marketplace
+2758,1230,2024-07-28,Cancelled,Mobile App
+2759,1230,2024-09-05,Completed,Mobile App
+2760,1230,2024-09-11,Completed,Web
+2761,1231,2024-08-06,Completed,Web
+2762,1232,2024-07-31,Completed,Web
+2763,1232,2024-08-28,Cancelled,Marketplace
+2764,1233,2023-09-26,Completed,Web
+2765,1233,2023-10-21,Completed,Mobile App
+2766,1233,2024-01-07,Completed,Web
+2767,1233,2024-01-13,Completed,Mobile App
+2768,1234,2023-02-24,Completed,Marketplace
+2769,1234,2023-05-19,Completed,Web
+2770,1235,2024-08-25,Completed,Web
+2771,1236,2024-03-01,Completed,Mobile App
+2772,1237,2023-11-27,Completed,Web
+2773,1238,2024-09-18,Completed,Mobile App
+2774,1239,2024-11-04,Cancelled,Web
+2775,1240,2024-09-08,Completed,Mobile App
+2776,1240,2024-09-23,Completed,Web
+2777,1240,2024-10-02,Completed,Marketplace
+2778,1240,2024-10-07,Completed,Web
+2779,1240,2024-10-12,Returned,Web
+2780,1240,2024-12-28,Completed,Marketplace
+2781,1241,2023-01-14,Completed,Web
+2782,1241,2023-02-03,Returned,Marketplace
+2783,1241,2023-03-22,Completed,Web
+2784,1242,2023-01-06,Completed,Mobile App
+2785,1243,2023-12-26,Cancelled,Web
+2786,1243,2024-03-07,Completed,Mobile App
+2787,1244,2024-01-18,Completed,Mobile App
+2788,1244,2024-07-02,Completed,Web
+2789,1244,2024-07-17,Completed,Mobile App
+2790,1244,2024-09-12,Completed,Web
+2791,1244,2024-12-27,Completed,Web
+2792,1245,2023-06-26,Completed,Web
+2793,1246,2023-10-07,Completed,Mobile App
+2794,1246,2023-10-30,Completed,Web
+2795,1246,2023-12-18,Completed,Mobile App
+2796,1246,2024-04-05,Returned,Web
+2797,1246,2024-04-11,Completed,Marketplace
+2798,1246,2024-06-12,Cancelled,Mobile App
+2799,1247,2024-02-06,Completed,Web
+2800,1247,2024-02-15,Completed,Mobile App
+2801,1248,2024-07-08,Completed,Web
+2802,1248,2024-07-13,Completed,Mobile App
+2803,1248,2024-11-20,Completed,Web
+2804,1249,2024-07-10,Completed,Web
+2805,1250,2023-03-16,Returned,Web
+2806,1250,2023-04-25,Completed,Web
+2807,1250,2023-05-22,Returned,Web
+2808,1250,2023-06-04,Cancelled,Web
+2809,1250,2023-12-23,Completed,Web
+2810,1250,2024-02-26,Completed,Marketplace
+2811,1250,2024-07-12,Completed,Web
+2812,1251,2023-10-18,Completed,Mobile App
+2813,1252,2023-07-08,Completed,Mobile App
+2814,1252,2023-07-30,Completed,Web
+2815,1252,2023-09-08,Completed,Web
+2816,1252,2023-11-12,Completed,Web
+2817,1253,2023-07-28,Completed,Web
+2818,1254,2024-08-03,Completed,Mobile App
+2819,1255,2023-11-03,Completed,Web
+2820,1256,2023-12-17,Completed,Web
+2821,1256,2024-04-08,Completed,Web
+2822,1257,2024-11-25,Completed,Web
+2823,1258,2023-11-23,Completed,Mobile App
+2824,1258,2023-12-03,Completed,Mobile App
+2825,1258,2024-04-17,Completed,Marketplace
+2826,1259,2024-06-10,Completed,Web
+2827,1259,2024-10-07,Completed,Mobile App
+2828,1259,2024-10-18,Completed,Mobile App
+2829,1259,2024-11-01,Completed,Marketplace
+2830,1260,2024-11-27,Returned,Mobile App
+2831,1261,2024-11-30,Completed,Mobile App
+2832,1262,2023-09-07,Completed,Mobile App
+2833,1262,2023-12-13,Completed,Mobile App
+2834,1262,2023-12-31,Returned,Web
+2835,1263,2023-10-21,Returned,Web
+2836,1263,2024-01-07,Completed,Mobile App
+2837,1264,2023-01-30,Completed,Web
+2838,1264,2023-02-19,Completed,Web
+2839,1264,2023-08-01,Completed,Web
+2840,1265,2024-06-07,Completed,Web
+2841,1266,2023-10-24,Completed,Mobile App
+2842,1266,2023-12-18,Completed,Web
+2843,1266,2023-12-27,Completed,Web
+2844,1266,2024-03-02,Completed,Web
+2845,1267,2023-01-27,Cancelled,Marketplace
+2846,1268,2023-04-27,Returned,Web
+2847,1269,2023-05-23,Completed,Mobile App
+2848,1270,2023-03-27,Completed,Mobile App
+2849,1270,2023-04-08,Returned,Marketplace
+2850,1270,2023-04-30,Completed,Web
+2851,1271,2023-03-16,Completed,Mobile App
+2852,1272,2024-02-14,Returned,Web
+2853,1272,2024-02-19,Completed,Web
+2854,1272,2024-04-16,Returned,Web
+2855,1272,2024-05-19,Completed,Marketplace
+2856,1273,2023-06-18,Cancelled,Mobile App
+2857,1274,2024-11-24,Completed,Mobile App
+2858,1275,2024-02-25,Completed,Marketplace
+2859,1275,2024-05-05,Completed,Mobile App
+2860,1275,2024-05-10,Completed,Mobile App
+2861,1276,2024-03-08,Completed,Mobile App
+2862,1276,2024-03-26,Completed,Web
+2863,1276,2024-08-10,Returned,Web
+2864,1276,2024-08-19,Completed,Web
+2865,1277,2024-01-28,Completed,Web
+2866,1277,2024-03-18,Completed,Marketplace
+2867,1277,2024-04-12,Completed,Mobile App
+2868,1278,2024-03-28,Returned,Web
+2869,1278,2024-04-17,Completed,Web
+2870,1278,2024-05-03,Completed,Mobile App
+2871,1279,2024-07-23,Completed,Mobile App
+2872,1280,2023-08-26,Completed,Mobile App
+2873,1281,2024-03-30,Completed,Marketplace
+2874,1281,2024-06-12,Completed,Web
+2875,1282,2024-02-29,Completed,Mobile App
+2876,1282,2024-03-17,Completed,Web
+2877,1282,2024-06-09,Completed,Web
+2878,1283,2024-05-14,Completed,Mobile App
+2879,1283,2024-09-02,Completed,Marketplace
+2880,1284,2024-06-24,Completed,Mobile App
+2881,1284,2024-08-05,Completed,Web
+2882,1284,2024-10-09,Completed,Mobile App
+2883,1284,2024-11-22,Completed,Web
+2884,1285,2024-06-22,Completed,Mobile App
+2885,1285,2024-09-29,Completed,Web
+2886,1285,2024-10-30,Cancelled,Web
+2887,1285,2024-11-20,Returned,Mobile App
+2888,1286,2024-02-24,Completed,Mobile App
+2889,1286,2024-04-05,Completed,Mobile App
+2890,1287,2023-03-16,Completed,Mobile App
+2891,1287,2023-08-01,Completed,Web
+2892,1288,2024-07-21,Completed,Web
+2893,1289,2024-11-26,Completed,Web
+2894,1290,2024-02-13,Completed,Web
+2895,1290,2024-05-26,Completed,Web
+2896,1290,2024-09-19,Completed,Web
+2897,1290,2024-12-12,Completed,Mobile App
+2898,1291,2023-11-22,Completed,Web
+2899,1292,2023-06-10,Completed,Web
+2900,1292,2023-07-25,Completed,Web
+2901,1292,2023-08-25,Completed,Web
+2902,1292,2023-09-05,Completed,Web
+2903,1292,2023-12-09,Completed,Web
+2904,1293,2023-11-30,Returned,Mobile App
+2905,1293,2024-01-25,Completed,Web
+2906,1294,2024-03-12,Completed,Mobile App
+2907,1295,2024-06-27,Completed,Web
+2908,1295,2024-08-01,Completed,Marketplace
+2909,1295,2024-08-07,Completed,Web
+2910,1295,2024-10-03,Completed,Web
+2911,1296,2023-12-18,Completed,Mobile App
+2912,1297,2023-05-13,Completed,Mobile App
+2913,1297,2023-08-27,Completed,Marketplace
+2914,1297,2024-02-15,Completed,Web
+2915,1297,2024-03-03,Completed,Web
+2916,1297,2024-03-23,Completed,Web
+2917,1297,2024-04-01,Completed,Marketplace
+2918,1297,2024-06-08,Completed,Mobile App
+2919,1298,2023-05-11,Completed,Web
+2920,1298,2023-08-29,Completed,Mobile App
+2921,1299,2024-01-18,Completed,Web
+2922,1300,2024-03-22,Completed,Web
+2923,1300,2024-04-07,Completed,Mobile App
+2924,1301,2024-09-13,Cancelled,Mobile App
+2925,1301,2024-12-02,Completed,Web
+2926,1302,2024-07-28,Completed,Web
+2927,1303,2024-02-15,Completed,Web
+2928,1304,2023-04-15,Completed,Web
+2929,1304,2023-08-06,Completed,Web
+2930,1304,2023-08-11,Completed,Web
+2931,1304,2023-11-12,Returned,Web
+2932,1304,2024-06-22,Completed,Mobile App
+2933,1304,2024-07-24,Completed,Web
+2934,1304,2024-08-06,Completed,Mobile App
+2935,1304,2024-08-11,Completed,Web
+2936,1305,2024-08-17,Completed,Web
+2937,1305,2024-10-23,Completed,Mobile App
+2938,1305,2024-11-26,Completed,Mobile App
+2939,1306,2024-02-04,Completed,Mobile App
+2940,1306,2024-05-14,Completed,Mobile App
+2941,1307,2024-09-03,Completed,Mobile App
+2942,1307,2024-12-06,Completed,Web
+2943,1308,2024-05-31,Completed,Marketplace
+2944,1308,2024-06-22,Completed,Marketplace
+2945,1309,2023-09-01,Completed,Mobile App
+2946,1309,2023-10-14,Completed,Web
+2947,1310,2023-10-19,Completed,Web
+2948,1310,2023-10-31,Completed,Mobile App
+2949,1310,2024-04-24,Completed,Marketplace
+2950,1311,2023-11-07,Completed,Mobile App
+2951,1312,2023-07-11,Completed,Web
+2952,1312,2023-11-02,Completed,Mobile App
+2953,1313,2024-07-08,Returned,Marketplace
+2954,1314,2023-10-12,Completed,Web
+2955,1314,2023-10-27,Completed,Mobile App
+2956,1315,2024-05-28,Completed,Mobile App
+2957,1316,2024-01-30,Completed,Mobile App
+2958,1317,2023-10-29,Completed,Web
+2959,1318,2024-05-04,Completed,Mobile App
+2960,1319,2023-05-07,Completed,Marketplace
+2961,1319,2023-05-20,Completed,Web
+2962,1319,2023-07-06,Completed,Mobile App
+2963,1320,2024-02-20,Completed,Web
+2964,1320,2024-04-01,Completed,Web
+2965,1320,2024-08-03,Completed,Web
+2966,1320,2024-08-14,Completed,Mobile App
+2967,1320,2024-11-03,Completed,Web
+2968,1320,2024-12-06,Completed,Mobile App
+2969,1321,2023-04-22,Returned,Mobile App
+2970,1321,2023-04-30,Completed,Web
+2971,1321,2023-06-06,Completed,Mobile App
+2972,1322,2023-04-12,Completed,Mobile App
+2973,1322,2023-07-06,Completed,Web
+2974,1323,2024-08-05,Completed,Web
+2975,1324,2024-08-16,Completed,Web
+2976,1325,2024-05-06,Completed,Web
+2977,1326,2024-10-29,Completed,Web
+2978,1327,2024-03-05,Completed,Marketplace
+2979,1327,2024-09-21,Completed,Web
+2980,1328,2023-03-20,Completed,Mobile App
+2981,1328,2023-04-15,Completed,Mobile App
+2982,1328,2023-07-05,Returned,Marketplace
+2983,1328,2023-08-23,Completed,Web
+2984,1329,2023-09-27,Completed,Marketplace
+2985,1330,2023-07-20,Completed,Marketplace
+2986,1331,2024-05-25,Completed,Mobile App
+2987,1331,2024-07-28,Completed,Mobile App
+2988,1331,2024-11-30,Completed,Mobile App
+2989,1332,2023-05-05,Completed,Marketplace
+2990,1332,2023-05-10,Completed,Web
+2991,1332,2023-05-18,Completed,Web
+2992,1332,2023-07-26,Completed,Mobile App
+2993,1332,2023-08-06,Completed,Marketplace
+2994,1332,2023-09-24,Completed,Web
+2995,1332,2023-10-26,Completed,Web
+2996,1332,2023-11-14,Completed,Mobile App
+2997,1333,2024-03-13,Completed,Mobile App
+2998,1334,2024-09-06,Cancelled,Mobile App
+2999,1334,2024-09-23,Completed,Web
+3000,1335,2023-05-14,Cancelled,Mobile App
+3001,1335,2023-05-25,Completed,Web
+3002,1335,2023-08-20,Completed,Mobile App
+3003,1335,2023-09-11,Completed,Mobile App
+3004,1335,2024-01-06,Completed,Web
+3005,1335,2024-03-31,Completed,Web
+3006,1336,2024-10-06,Completed,Mobile App
+3007,1337,2024-05-08,Cancelled,Marketplace
+3008,1338,2023-01-31,Completed,Mobile App
+3009,1339,2024-01-09,Completed,Mobile App
+3010,1339,2024-03-22,Completed,Web
+3011,1339,2024-03-27,Completed,Web
+3012,1340,2023-09-09,Completed,Mobile App
+3013,1340,2024-05-24,Completed,Web
+3014,1341,2024-05-07,Returned,Mobile App
+3015,1342,2023-06-09,Completed,Mobile App
+3016,1343,2023-12-27,Completed,Marketplace
+3017,1344,2023-12-08,Completed,Mobile App
+3018,1345,2024-01-01,Completed,Marketplace
+3019,1345,2024-07-09,Completed,Marketplace
+3020,1345,2024-07-14,Completed,Mobile App
+3021,1345,2024-09-25,Completed,Mobile App
+3022,1346,2024-10-29,Completed,Mobile App
+3023,1347,2024-11-10,Completed,Marketplace
+3024,1347,2024-12-01,Completed,Mobile App
+3025,1348,2023-03-07,Completed,Marketplace
+3026,1348,2023-07-25,Completed,Web
+3027,1348,2023-08-28,Completed,Mobile App
+3028,1348,2024-01-05,Returned,Marketplace
+3029,1348,2024-03-12,Completed,Web
+3030,1349,2024-07-12,Completed,Mobile App
+3031,1349,2024-08-24,Completed,Mobile App
+3032,1349,2024-09-03,Completed,Mobile App
+3033,1350,2023-05-24,Completed,Web
+3034,1351,2023-05-02,Completed,Web
+3035,1351,2023-07-20,Completed,Web
+3036,1351,2024-02-04,Completed,Marketplace
+3037,1351,2024-05-12,Completed,Web
+3038,1352,2023-12-15,Completed,Web
+3039,1352,2024-01-23,Completed,Marketplace
+3040,1352,2024-02-09,Cancelled,Web
+3041,1352,2024-03-26,Completed,Mobile App
+3042,1352,2024-05-23,Completed,Web
+3043,1352,2024-06-10,Completed,Mobile App
+3044,1352,2024-07-18,Completed,Web
+3045,1353,2024-11-18,Completed,Web
+3046,1354,2024-01-11,Completed,Mobile App
+3047,1354,2024-01-16,Completed,Web
+3048,1354,2024-02-25,Completed,Web
+3049,1355,2024-02-28,Completed,Web
+3050,1356,2024-06-08,Completed,Mobile App
+3051,1357,2023-12-23,Completed,Marketplace
+3052,1357,2024-01-27,Completed,Marketplace
+3053,1357,2024-05-01,Completed,Marketplace
+3054,1357,2024-08-04,Completed,Mobile App
+3055,1358,2023-11-28,Completed,Mobile App
+3056,1359,2024-05-05,Cancelled,Web
+3057,1359,2024-06-01,Completed,Web
+3058,1359,2024-09-02,Completed,Web
+3059,1359,2024-09-25,Returned,Marketplace
+3060,1359,2024-11-11,Completed,Mobile App
+3061,1360,2023-05-04,Completed,Web
+3062,1360,2023-05-14,Completed,Web
+3063,1360,2023-07-21,Completed,Mobile App
+3064,1360,2023-08-22,Completed,Mobile App
+3065,1360,2023-09-11,Completed,Web
+3066,1360,2023-10-14,Completed,Web
+3067,1360,2023-10-19,Completed,Web
+3068,1361,2024-09-14,Completed,Mobile App
+3069,1361,2024-10-21,Completed,Web
+3070,1361,2024-11-10,Completed,Web
+3071,1362,2023-09-28,Completed,Marketplace
+3072,1362,2023-10-17,Completed,Marketplace
+3073,1363,2024-02-26,Completed,Web
+3074,1363,2024-04-11,Completed,Mobile App
+3075,1364,2024-11-19,Completed,Web
+3076,1365,2024-07-11,Completed,Web
+3077,1366,2024-07-01,Completed,Marketplace
+3078,1366,2024-08-22,Completed,Web
+3079,1367,2024-08-15,Completed,Mobile App
+3080,1368,2023-04-09,Completed,Web
+3081,1368,2023-05-20,Completed,Mobile App
+3082,1368,2023-06-08,Completed,Web
+3083,1368,2023-06-13,Completed,Web
+3084,1369,2023-11-27,Completed,Web
+3085,1369,2024-01-07,Completed,Web
+3086,1369,2024-01-27,Cancelled,Mobile App
+3087,1369,2024-03-06,Completed,Mobile App
+3088,1369,2024-03-16,Completed,Web
+3089,1370,2024-07-19,Completed,Web
+3090,1371,2023-07-15,Completed,Web
+3091,1371,2023-12-01,Completed,Web
+3092,1371,2023-12-22,Completed,Web
+3093,1371,2024-03-21,Completed,Web
+3094,1371,2024-05-09,Completed,Marketplace
+3095,1371,2024-06-21,Completed,Web
+3096,1372,2023-08-07,Completed,Marketplace
+3097,1373,2024-09-10,Completed,Mobile App
+3098,1374,2024-07-20,Completed,Mobile App
+3099,1374,2024-08-22,Completed,Web
+3100,1375,2023-06-27,Completed,Mobile App
+3101,1375,2023-07-17,Returned,Mobile App
+3102,1375,2023-07-29,Completed,Marketplace
+3103,1376,2023-01-31,Returned,Web
+3104,1376,2023-04-17,Completed,Marketplace
+3105,1376,2023-06-18,Completed,Web
+3106,1376,2023-08-23,Cancelled,Web
+3107,1377,2023-12-19,Cancelled,Marketplace
+3108,1378,2024-09-02,Completed,Web
+3109,1379,2024-02-08,Completed,Mobile App
+3110,1380,2023-04-25,Completed,Web
+3111,1380,2023-06-29,Completed,Web
+3112,1381,2023-12-10,Completed,Web
+3113,1381,2023-12-19,Completed,Mobile App
+3114,1382,2023-11-29,Completed,Mobile App
+3115,1383,2024-03-13,Completed,Web
+3116,1383,2024-03-19,Completed,Mobile App
+3117,1383,2024-04-06,Completed,Marketplace
+3118,1383,2024-04-12,Completed,Mobile App
+3119,1383,2024-04-17,Completed,Mobile App
+3120,1383,2024-05-02,Completed,Web
+3121,1383,2024-08-06,Completed,Web
+3122,1384,2024-04-10,Completed,Web
+3123,1385,2023-07-09,Completed,Mobile App
+3124,1385,2023-08-08,Completed,Web
+3125,1385,2023-08-24,Completed,Web
+3126,1385,2023-09-27,Completed,Mobile App
+3127,1386,2023-12-24,Completed,Web
+3128,1386,2024-02-17,Completed,Mobile App
+3129,1387,2023-12-29,Completed,Web
+3130,1387,2024-01-22,Completed,Web
+3131,1387,2024-01-29,Completed,Web
+3132,1387,2024-03-05,Cancelled,Mobile App
+3133,1387,2024-04-27,Cancelled,Web
+3134,1388,2023-05-12,Returned,Marketplace
+3135,1389,2024-01-04,Completed,Mobile App
+3136,1389,2024-02-20,Completed,Mobile App
+3137,1390,2023-04-26,Completed,Web
+3138,1391,2023-06-06,Completed,Web
+3139,1391,2023-09-15,Completed,Web
+3140,1392,2023-08-14,Completed,Web
+3141,1393,2024-11-25,Completed,Web
+3142,1393,2024-12-19,Completed,Mobile App
+3143,1394,2023-03-07,Returned,Web
+3144,1395,2024-09-01,Completed,Web
+3145,1395,2024-10-25,Completed,Mobile App
+3146,1396,2023-06-23,Completed,Web
+3147,1397,2024-11-06,Completed,Mobile App
+3148,1397,2024-12-27,Completed,Web
+3149,1398,2023-04-27,Completed,Web
+3150,1399,2024-03-24,Completed,Marketplace
+3151,1399,2024-04-27,Completed,Mobile App
+3152,1400,2023-12-06,Cancelled,Mobile App
+3153,1401,2023-06-21,Completed,Marketplace
+3154,1402,2023-10-05,Completed,Mobile App
+3155,1402,2023-11-18,Completed,Mobile App
+3156,1403,2023-11-04,Completed,Web
+3157,1403,2023-12-30,Completed,Web
+3158,1403,2024-02-15,Completed,Mobile App
+3159,1403,2024-04-05,Completed,Web
+3160,1404,2024-03-04,Completed,Marketplace
+3161,1404,2024-06-12,Completed,Web
+3162,1404,2024-09-28,Completed,Mobile App
+3163,1404,2024-12-04,Completed,Web
+3164,1405,2024-05-31,Completed,Mobile App
+3165,1405,2024-10-05,Completed,Marketplace
+3166,1405,2024-10-10,Completed,Marketplace
+3167,1406,2023-07-27,Completed,Web
+3168,1407,2023-10-04,Completed,Marketplace
+3169,1408,2023-02-12,Completed,Mobile App
+3170,1408,2023-03-21,Completed,Marketplace
+3171,1409,2023-07-07,Completed,Mobile App
+3172,1409,2023-07-21,Completed,Mobile App
+3173,1409,2023-07-31,Completed,Web
+3174,1409,2023-10-12,Completed,Web
+3175,1410,2023-09-15,Completed,Web
+3176,1410,2024-01-03,Completed,Web
+3177,1410,2024-02-28,Completed,Web
+3178,1411,2024-07-26,Completed,Web
+3179,1412,2024-07-08,Completed,Mobile App
+3180,1412,2024-08-12,Completed,Mobile App
+3181,1412,2024-10-05,Completed,Web
+3182,1412,2024-12-21,Completed,Mobile App
+3183,1413,2024-07-22,Completed,Mobile App
+3184,1413,2024-12-04,Completed,Mobile App
+3185,1413,2024-12-19,Completed,Marketplace
+3186,1414,2023-07-15,Completed,Mobile App
+3187,1415,2023-06-10,Completed,Mobile App
+3188,1415,2023-06-25,Completed,Mobile App
+3189,1416,2023-10-12,Completed,Web
+3190,1416,2023-11-05,Completed,Marketplace
+3191,1417,2023-11-02,Completed,Web
+3192,1418,2024-07-06,Completed,Mobile App
+3193,1418,2024-09-11,Completed,Web
+3194,1419,2024-09-02,Completed,Mobile App
+3195,1419,2024-10-22,Completed,Marketplace
+3196,1420,2023-11-03,Completed,Marketplace
+3197,1420,2023-11-20,Completed,Web
+3198,1420,2024-01-14,Completed,Web
+3199,1421,2023-06-08,Completed,Marketplace
+3200,1421,2023-09-01,Completed,Marketplace
+3201,1422,2024-10-08,Cancelled,Marketplace
+3202,1422,2024-10-15,Completed,Marketplace
+3203,1423,2024-01-15,Completed,Web
+3204,1423,2024-02-10,Completed,Web
+3205,1424,2024-11-01,Completed,Web
+3206,1425,2023-10-04,Completed,Web
+3207,1425,2024-01-18,Completed,Marketplace
+3208,1425,2024-12-24,Completed,Mobile App
+3209,1426,2023-08-12,Completed,Web
+3210,1427,2023-03-04,Completed,Web
+3211,1427,2023-03-11,Completed,Web
+3212,1427,2023-03-30,Returned,Web
+3213,1428,2024-06-03,Completed,Marketplace
+3214,1429,2024-01-06,Completed,Marketplace
+3215,1429,2024-01-27,Completed,Marketplace
+3216,1429,2024-02-19,Completed,Web
+3217,1429,2024-03-05,Cancelled,Web
+3218,1430,2023-07-07,Completed,Web
+3219,1430,2023-08-08,Completed,Mobile App
+3220,1430,2023-09-30,Completed,Marketplace
+3221,1430,2023-11-13,Completed,Web
+3222,1431,2023-11-15,Completed,Web
+3223,1432,2023-05-03,Completed,Mobile App
+3224,1432,2023-05-18,Completed,Web
+3225,1432,2023-10-27,Completed,Mobile App
+3226,1432,2023-11-01,Cancelled,Marketplace
+3227,1433,2024-12-03,Completed,Mobile App
+3228,1434,2023-11-30,Returned,Web
+3229,1434,2023-12-05,Completed,Mobile App
+3230,1435,2023-07-31,Completed,Web
+3231,1435,2023-11-29,Returned,Mobile App
+3232,1435,2023-12-07,Returned,Web
+3233,1436,2024-03-20,Completed,Web
+3234,1437,2024-07-21,Completed,Web
+3235,1438,2024-10-17,Completed,Mobile App
+3236,1438,2024-10-22,Completed,Web
+3237,1438,2024-10-27,Completed,Mobile App
+3238,1439,2024-05-11,Returned,Mobile App
+3239,1439,2024-07-08,Completed,Web
+3240,1439,2024-09-03,Completed,Mobile App
+3241,1439,2024-09-08,Completed,Web
+3242,1440,2023-04-13,Completed,Marketplace
+3243,1440,2024-04-06,Completed,Mobile App
+3244,1441,2023-10-27,Completed,Mobile App
+3245,1441,2023-11-03,Completed,Web
+3246,1442,2024-05-24,Completed,Web
+3247,1442,2024-06-06,Completed,Mobile App
+3248,1442,2024-07-11,Completed,Mobile App
+3249,1442,2024-10-05,Completed,Mobile App
+3250,1442,2024-11-24,Completed,Web
+3251,1442,2024-12-17,Returned,Marketplace
+3252,1443,2024-08-15,Returned,Marketplace
+3253,1443,2024-08-20,Completed,Mobile App
+3254,1443,2024-10-20,Returned,Mobile App
+3255,1444,2023-12-11,Completed,Web
+3256,1444,2023-12-19,Completed,Mobile App
+3257,1445,2024-08-29,Completed,Mobile App
+3258,1446,2023-04-25,Completed,Web
+3259,1446,2023-05-03,Completed,Web
+3260,1447,2023-09-13,Returned,Mobile App
+3261,1448,2024-12-02,Completed,Web
+3262,1449,2023-05-31,Completed,Web
+3263,1449,2023-07-13,Completed,Marketplace
+3264,1449,2023-08-26,Completed,Web
+3265,1450,2024-05-17,Completed,Mobile App
+3266,1450,2024-09-17,Completed,Web
+3267,1451,2023-06-17,Completed,Web
+3268,1452,2023-04-26,Completed,Web
+3269,1453,2023-04-29,Completed,Web
+3270,1454,2024-10-04,Completed,Marketplace
+3271,1454,2024-10-09,Completed,Mobile App
+3272,1455,2024-11-25,Returned,Marketplace
+3273,1456,2023-03-24,Completed,Mobile App
+3274,1456,2023-05-17,Completed,Mobile App
+3275,1457,2024-05-15,Completed,Mobile App
+3276,1458,2023-03-31,Completed,Web
+3277,1459,2024-08-10,Completed,Web
+3278,1459,2024-09-16,Completed,Mobile App
+3279,1459,2024-10-12,Returned,Mobile App
+3280,1460,2023-09-13,Completed,Web
+3281,1461,2023-02-27,Completed,Web
+3282,1461,2023-03-24,Completed,Marketplace
+3283,1462,2024-11-07,Completed,Web
+3284,1462,2024-11-21,Completed,Web
+3285,1463,2024-10-21,Completed,Web
+3286,1463,2024-12-06,Completed,Web
+3287,1464,2023-02-02,Cancelled,Mobile App
+3288,1464,2023-04-10,Completed,Mobile App
+3289,1465,2023-10-01,Completed,Marketplace
+3290,1466,2024-10-27,Completed,Web
+3291,1467,2023-09-30,Completed,Web
+3292,1468,2024-03-08,Completed,Mobile App
+3293,1468,2024-04-29,Completed,Marketplace
+3294,1469,2024-09-08,Completed,Mobile App
+3295,1470,2023-03-02,Completed,Web
+3296,1470,2023-04-22,Completed,Web
+3297,1470,2023-05-31,Completed,Marketplace
+3298,1470,2023-09-08,Completed,Mobile App
+3299,1470,2023-09-26,Completed,Mobile App
+3300,1470,2024-02-02,Completed,Web
+3301,1471,2023-12-19,Cancelled,Marketplace
+3302,1472,2024-02-26,Completed,Mobile App
+3303,1472,2024-04-30,Completed,Web
+3304,1473,2024-10-14,Completed,Mobile App
+3305,1473,2024-11-01,Returned,Web
+3306,1473,2024-12-08,Completed,Web
+3307,1473,2024-12-27,Completed,Web
+3308,1474,2023-11-21,Completed,Web
+3309,1474,2024-01-04,Completed,Mobile App
+3310,1474,2024-02-04,Returned,Mobile App
+3311,1474,2024-03-25,Completed,Web
+3312,1475,2024-08-14,Completed,Mobile App
+3313,1475,2024-09-26,Completed,Web
+3314,1476,2024-02-28,Completed,Web
+3315,1476,2024-03-04,Completed,Web
+3316,1477,2023-11-08,Completed,Mobile App
+3317,1478,2024-06-14,Completed,Marketplace
+3318,1479,2024-09-02,Completed,Web
+3319,1479,2024-10-11,Cancelled,Web
+3320,1479,2024-10-24,Completed,Mobile App
+3321,1480,2024-04-28,Completed,Web
+3322,1480,2024-06-29,Completed,Mobile App
+3323,1481,2024-03-19,Completed,Mobile App
+3324,1482,2024-12-04,Completed,Marketplace
+3325,1483,2024-02-27,Returned,Web
+3326,1483,2024-03-04,Completed,Web
+3327,1484,2023-05-06,Completed,Web
+3328,1485,2024-10-25,Cancelled,Web
+3329,1486,2024-08-08,Returned,Web
+3330,1487,2023-10-13,Completed,Mobile App
+3331,1487,2023-12-21,Completed,Mobile App
+3332,1488,2023-10-31,Completed,Web
+3333,1488,2024-01-08,Completed,Mobile App
+3334,1489,2024-04-27,Completed,Mobile App
+3335,1489,2024-06-18,Completed,Mobile App
+3336,1490,2024-07-18,Completed,Web
+3337,1491,2024-05-07,Completed,Web
+3338,1492,2024-10-12,Completed,Web
+3339,1492,2024-10-30,Completed,Marketplace
+3340,1493,2023-03-18,Completed,Web
+3341,1494,2024-12-06,Completed,Marketplace
+3342,1495,2023-12-17,Completed,Mobile App
+3343,1495,2024-01-21,Completed,Web
+3344,1495,2024-03-07,Completed,Web
+3345,1496,2023-07-21,Cancelled,Web
+3346,1497,2023-06-28,Completed,Mobile App
+3347,1498,2023-11-15,Completed,Marketplace
+3348,1498,2023-11-21,Completed,Web
+3349,1499,2023-08-21,Completed,Marketplace
+3350,1500,2024-10-31,Completed,Web

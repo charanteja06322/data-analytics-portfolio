@@ -1,0 +1,16 @@
+category,rank_in_category,product_name,revenue,profit,pct_of_category_revenue
+Electronics,1,Mechanical Keyboard,25108.51,13764.07,21.3
+Electronics,2,Webcam,24402.52,11521.64,20.7
+Electronics,3,Wireless Mouse,21349.15,7243.0,18.1
+Fitness,1,Resistance Bands,19237.08,11012.44,23.7
+Fitness,2,Jump Rope,14684.33,5548.88,18.1
+Fitness,3,Dumbbells,14552.95,5066.04,17.9
+Home Office,1,Desk Lamp,25442.38,9423.5,22.5
+Home Office,2,Footrest,21573.97,13106.72,19.0
+Home Office,3,Ergonomic Chair,19577.36,8709.08,17.3
+Kitchen,1,Air Fryer,20499.37,8731.99,21.8
+Kitchen,2,Kettle,19810.05,9934.41,21.0
+Kitchen,3,Coffee Grinder,15156.61,5254.63,16.1
+Stationery,1,Desk Organiser,10313.51,5776.01,21.6
+Stationery,2,Planner,10119.91,4657.41,21.2
+Stationery,3,Gel Pen Set,8791.07,2874.07,18.4

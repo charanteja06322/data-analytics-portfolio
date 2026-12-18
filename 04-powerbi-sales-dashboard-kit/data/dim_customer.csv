@@ -1,0 +1,1201 @@
+customer_key,customer_name,segment,region_key
+1,Customer 0001,Small Business,8
+2,Customer 0002,Consumer,1
+3,Customer 0003,Small Business,5
+4,Customer 0004,Consumer,5
+5,Customer 0005,Consumer,4
+6,Customer 0006,Corporate,1
+7,Customer 0007,Consumer,8
+8,Customer 0008,Consumer,8
+9,Customer 0009,Corporate,1
+10,Customer 0010,Small Business,5
+11,Customer 0011,Consumer,3
+12,Customer 0012,Small Business,1
+13,Customer 0013,Corporate,3
+14,Customer 0014,Consumer,7
+15,Customer 0015,Small Business,3
+16,Customer 0016,Small Business,8
+17,Customer 0017,Consumer,7
+18,Customer 0018,Consumer,8
+19,Customer 0019,Corporate,8
+20,Customer 0020,Consumer,7
+21,Customer 0021,Consumer,8
+22,Customer 0022,Small Business,5
+23,Customer 0023,Consumer,1
+24,Customer 0024,Consumer,3
+25,Customer 0025,Consumer,3
+26,Customer 0026,Consumer,8
+27,Customer 0027,Small Business,6
+28,Customer 0028,Consumer,4
+29,Customer 0029,Consumer,3
+30,Customer 0030,Consumer,8
+31,Customer 0031,Small Business,4
+32,Customer 0032,Consumer,7
+33,Customer 0033,Small Business,4
+34,Customer 0034,Consumer,6
+35,Customer 0035,Consumer,8
+36,Customer 0036,Consumer,6
+37,Customer 0037,Consumer,8
+38,Customer 0038,Consumer,4
+39,Customer 0039,Consumer,1
+40,Customer 0040,Consumer,1
+41,Customer 0041,Consumer,1
+42,Customer 0042,Consumer,3
+43,Customer 0043,Corporate,1
+44,Customer 0044,Small Business,1
+45,Customer 0045,Consumer,3
+46,Customer 0046,Consumer,8
+47,Customer 0047,Small Business,4
+48,Customer 0048,Consumer,8
+49,Customer 0049,Consumer,3
+50,Customer 0050,Consumer,8
+51,Customer 0051,Consumer,8
+52,Customer 0052,Corporate,8
+53,Customer 0053,Small Business,6
+54,Customer 0054,Consumer,2
+55,Customer 0055,Consumer,5
+56,Customer 0056,Consumer,5
+57,Customer 0057,Corporate,4
+58,Customer 0058,Consumer,8
+59,Customer 0059,Consumer,4
+60,Customer 0060,Consumer,1
+61,Customer 0061,Consumer,1
+62,Customer 0062,Small Business,4
+63,Customer 0063,Consumer,8
+64,Customer 0064,Small Business,5
+65,Customer 0065,Consumer,4
+66,Customer 0066,Consumer,6
+67,Customer 0067,Consumer,8
+68,Customer 0068,Consumer,3
+69,Customer 0069,Small Business,7
+70,Customer 0070,Consumer,1
+71,Customer 0071,Consumer,3
+72,Customer 0072,Consumer,3
+73,Customer 0073,Consumer,4
+74,Customer 0074,Consumer,5
+75,Customer 0075,Small Business,2
+76,Customer 0076,Small Business,1
+77,Customer 0077,Small Business,8
+78,Customer 0078,Consumer,6
+79,Customer 0079,Small Business,1
+80,Customer 0080,Consumer,6
+81,Customer 0081,Consumer,1
+82,Customer 0082,Small Business,4
+83,Customer 0083,Consumer,1
+84,Customer 0084,Small Business,8
+85,Customer 0085,Small Business,4
+86,Customer 0086,Consumer,6
+87,Customer 0087,Consumer,6
+88,Customer 0088,Corporate,1
+89,Customer 0089,Small Business,8
+90,Customer 0090,Consumer,1
+91,Customer 0091,Corporate,1
+92,Customer 0092,Consumer,4
+93,Customer 0093,Consumer,4
+94,Customer 0094,Small Business,8
+95,Customer 0095,Corporate,5
+96,Customer 0096,Small Business,8
+97,Customer 0097,Small Business,3
+98,Customer 0098,Consumer,5
+99,Customer 0099,Consumer,5
+100,Customer 0100,Small Business,2
+101,Customer 0101,Corporate,5
+102,Customer 0102,Consumer,1
+103,Customer 0103,Small Business,5
+104,Customer 0104,Consumer,1
+105,Customer 0105,Small Business,1
+106,Customer 0106,Consumer,8
+107,Customer 0107,Consumer,7
+108,Customer 0108,Consumer,2
+109,Customer 0109,Consumer,6
+110,Customer 0110,Consumer,2
+111,Customer 0111,Small Business,1
+112,Customer 0112,Consumer,3
+113,Customer 0113,Consumer,1
+114,Customer 0114,Consumer,4
+115,Customer 0115,Small Business,1
+116,Customer 0116,Consumer,5
+117,Customer 0117,Consumer,5
+118,Customer 0118,Consumer,7
+119,Customer 0119,Consumer,8
+120,Customer 0120,Small Business,6
+121,Customer 0121,Consumer,7
+122,Customer 0122,Corporate,7
+123,Customer 0123,Consumer,8
+124,Customer 0124,Consumer,6
+125,Customer 0125,Small Business,6
+126,Customer 0126,Corporate,8
+127,Customer 0127,Small Business,6
+128,Customer 0128,Consumer,8
+129,Customer 0129,Small Business,7
+130,Customer 0130,Consumer,1
+131,Customer 0131,Consumer,8
+132,Customer 0132,Small Business,7
+133,Customer 0133,Corporate,3
+134,Customer 0134,Consumer,6
+135,Customer 0135,Small Business,3
+136,Customer 0136,Corporate,8
+137,Customer 0137,Consumer,4
+138,Customer 0138,Consumer,6
+139,Customer 0139,Consumer,4
+140,Customer 0140,Consumer,6
+141,Customer 0141,Small Business,1
+142,Customer 0142,Consumer,1
+143,Customer 0143,Small Business,2
+144,Customer 0144,Small Business,2
+145,Customer 0145,Consumer,6
+146,Customer 0146,Consumer,3
+147,Customer 0147,Consumer,7
+148,Customer 0148,Consumer,3
+149,Customer 0149,Consumer,7
+150,Customer 0150,Consumer,4
+151,Customer 0151,Consumer,3
+152,Customer 0152,Consumer,1
+153,Customer 0153,Corporate,4
+154,Customer 0154,Consumer,3
+155,Customer 0155,Consumer,1
+156,Customer 0156,Consumer,6
+157,Customer 0157,Corporate,1
+158,Customer 0158,Small Business,2
+159,Customer 0159,Consumer,3
+160,Customer 0160,Corporate,8
+161,Customer 0161,Consumer,3
+162,Customer 0162,Small Business,1
+163,Customer 0163,Consumer,4
+164,Customer 0164,Consumer,2
+165,Customer 0165,Consumer,1
+166,Customer 0166,Consumer,8
+167,Customer 0167,Consumer,1
+168,Customer 0168,Consumer,2
+169,Customer 0169,Consumer,1
+170,Customer 0170,Consumer,2
+171,Customer 0171,Small Business,1
+172,Customer 0172,Consumer,5
+173,Customer 0173,Corporate,7
+174,Customer 0174,Consumer,4
+175,Customer 0175,Consumer,6
+176,Customer 0176,Consumer,8
+177,Customer 0177,Small Business,6
+178,Customer 0178,Consumer,1
+179,Customer 0179,Small Business,8
+180,Customer 0180,Consumer,8
+181,Customer 0181,Consumer,8
+182,Customer 0182,Consumer,2
+183,Customer 0183,Consumer,8
+184,Customer 0184,Consumer,2
+185,Customer 0185,Consumer,2
+186,Customer 0186,Small Business,4
+187,Customer 0187,Corporate,6
+188,Customer 0188,Consumer,3
+189,Customer 0189,Consumer,2
+190,Customer 0190,Small Business,3
+191,Customer 0191,Small Business,1
+192,Customer 0192,Consumer,5
+193,Customer 0193,Consumer,6
+194,Customer 0194,Corporate,4
+195,Customer 0195,Consumer,8
+196,Customer 0196,Small Business,7
+197,Customer 0197,Consumer,3
+198,Customer 0198,Small Business,5
+199,Customer 0199,Consumer,5
+200,Customer 0200,Small Business,1
+201,Customer 0201,Consumer,3
+202,Customer 0202,Consumer,6
+203,Customer 0203,Consumer,3
+204,Customer 0204,Consumer,1
+205,Customer 0205,Consumer,3
+206,Customer 0206,Consumer,2
+207,Customer 0207,Small Business,3
+208,Customer 0208,Consumer,1
+209,Customer 0209,Consumer,5
+210,Customer 0210,Consumer,4
+211,Customer 0211,Consumer,2
+212,Customer 0212,Small Business,6
+213,Customer 0213,Consumer,8
+214,Customer 0214,Consumer,3
+215,Customer 0215,Corporate,3
+216,Customer 0216,Consumer,7
+217,Customer 0217,Consumer,7
+218,Customer 0218,Small Business,2
+219,Customer 0219,Corporate,3
+220,Customer 0220,Small Business,1
+221,Customer 0221,Consumer,7
+222,Customer 0222,Consumer,5
+223,Customer 0223,Consumer,8
+224,Customer 0224,Corporate,4
+225,Customer 0225,Consumer,3
+226,Customer 0226,Small Business,8
+227,Customer 0227,Consumer,1
+228,Customer 0228,Consumer,4
+229,Customer 0229,Small Business,5
+230,Customer 0230,Small Business,4
+231,Customer 0231,Consumer,7
+232,Customer 0232,Consumer,7
+233,Customer 0233,Consumer,7
+234,Customer 0234,Small Business,3
+235,Customer 0235,Corporate,5
+236,Customer 0236,Consumer,1
+237,Customer 0237,Consumer,1
+238,Customer 0238,Consumer,1
+239,Customer 0239,Consumer,7
+240,Customer 0240,Consumer,5
+241,Customer 0241,Small Business,5
+242,Customer 0242,Consumer,6
+243,Customer 0243,Consumer,6
+244,Customer 0244,Consumer,6
+245,Customer 0245,Consumer,4
+246,Customer 0246,Consumer,7
+247,Customer 0247,Consumer,1
+248,Customer 0248,Consumer,6
+249,Customer 0249,Corporate,3
+250,Customer 0250,Corporate,1
+251,Customer 0251,Consumer,6
+252,Customer 0252,Consumer,8
+253,Customer 0253,Consumer,1
+254,Customer 0254,Consumer,1
+255,Customer 0255,Corporate,5
+256,Customer 0256,Consumer,4
+257,Customer 0257,Consumer,1
+258,Customer 0258,Corporate,2
+259,Customer 0259,Consumer,5
+260,Customer 0260,Consumer,1
+261,Customer 0261,Consumer,5
+262,Customer 0262,Small Business,1
+263,Customer 0263,Consumer,6
+264,Customer 0264,Consumer,6
+265,Customer 0265,Consumer,7
+266,Customer 0266,Small Business,8
+267,Customer 0267,Consumer,8
+268,Customer 0268,Consumer,7
+269,Customer 0269,Consumer,5
+270,Customer 0270,Small Business,6
+271,Customer 0271,Consumer,5
+272,Customer 0272,Consumer,7
+273,Customer 0273,Consumer,6
+274,Customer 0274,Consumer,5
+275,Customer 0275,Small Business,1
+276,Customer 0276,Consumer,7
+277,Customer 0277,Corporate,2
+278,Customer 0278,Small Business,7
+279,Customer 0279,Small Business,8
+280,Customer 0280,Consumer,4
+281,Customer 0281,Consumer,7
+282,Customer 0282,Consumer,1
+283,Customer 0283,Consumer,8
+284,Customer 0284,Consumer,2
+285,Customer 0285,Consumer,1
+286,Customer 0286,Small Business,4
+287,Customer 0287,Consumer,1
+288,Customer 0288,Consumer,3
+289,Customer 0289,Small Business,2
+290,Customer 0290,Corporate,8
+291,Customer 0291,Consumer,8
+292,Customer 0292,Small Business,4
+293,Customer 0293,Small Business,6
+294,Customer 0294,Small Business,2
+295,Customer 0295,Consumer,5
+296,Customer 0296,Consumer,8
+297,Customer 0297,Consumer,1
+298,Customer 0298,Small Business,4
+299,Customer 0299,Corporate,1
+300,Customer 0300,Small Business,1
+301,Customer 0301,Small Business,2
+302,Customer 0302,Corporate,1
+303,Customer 0303,Consumer,8
+304,Customer 0304,Consumer,7
+305,Customer 0305,Consumer,1
+306,Customer 0306,Consumer,6
+307,Customer 0307,Consumer,8
+308,Customer 0308,Consumer,3
+309,Customer 0309,Small Business,3
+310,Customer 0310,Consumer,6
+311,Customer 0311,Small Business,8
+312,Customer 0312,Consumer,6
+313,Customer 0313,Corporate,4
+314,Customer 0314,Consumer,1
+315,Customer 0315,Consumer,2
+316,Customer 0316,Consumer,2
+317,Customer 0317,Small Business,8
+318,Customer 0318,Small Business,7
+319,Customer 0319,Small Business,1
+320,Customer 0320,Consumer,1
+321,Customer 0321,Consumer,1
+322,Customer 0322,Consumer,3
+323,Customer 0323,Consumer,6
+324,Customer 0324,Corporate,8
+325,Customer 0325,Small Business,4
+326,Customer 0326,Small Business,1
+327,Customer 0327,Consumer,8
+328,Customer 0328,Consumer,5
+329,Customer 0329,Consumer,1
+330,Customer 0330,Consumer,1
+331,Customer 0331,Small Business,8
+332,Customer 0332,Consumer,8
+333,Customer 0333,Small Business,7
+334,Customer 0334,Consumer,1
+335,Customer 0335,Small Business,7
+336,Customer 0336,Consumer,2
+337,Customer 0337,Small Business,8
+338,Customer 0338,Consumer,1
+339,Customer 0339,Consumer,3
+340,Customer 0340,Small Business,4
+341,Customer 0341,Consumer,7
+342,Customer 0342,Consumer,4
+343,Customer 0343,Consumer,4
+344,Customer 0344,Consumer,8
+345,Customer 0345,Consumer,2
+346,Customer 0346,Corporate,3
+347,Customer 0347,Small Business,6
+348,Customer 0348,Consumer,4
+349,Customer 0349,Small Business,4
+350,Customer 0350,Consumer,2
+351,Customer 0351,Consumer,4
+352,Customer 0352,Small Business,1
+353,Customer 0353,Corporate,5
+354,Customer 0354,Consumer,6
+355,Customer 0355,Consumer,2
+356,Customer 0356,Small Business,1
+357,Customer 0357,Consumer,6
+358,Customer 0358,Consumer,8
+359,Customer 0359,Consumer,1
+360,Customer 0360,Small Business,8
+361,Customer 0361,Consumer,8
+362,Customer 0362,Small Business,7
+363,Customer 0363,Consumer,8
+364,Customer 0364,Consumer,3
+365,Customer 0365,Corporate,6
+366,Customer 0366,Consumer,2
+367,Customer 0367,Small Business,1
+368,Customer 0368,Consumer,8
+369,Customer 0369,Small Business,3
+370,Customer 0370,Consumer,8
+371,Customer 0371,Consumer,4
+372,Customer 0372,Small Business,1
+373,Customer 0373,Consumer,8
+374,Customer 0374,Consumer,7
+375,Customer 0375,Corporate,8
+376,Customer 0376,Consumer,6
+377,Customer 0377,Consumer,8
+378,Customer 0378,Corporate,5
+379,Customer 0379,Small Business,1
+380,Customer 0380,Corporate,8
+381,Customer 0381,Consumer,1
+382,Customer 0382,Small Business,5
+383,Customer 0383,Consumer,1
+384,Customer 0384,Corporate,3
+385,Customer 0385,Consumer,1
+386,Customer 0386,Consumer,1
+387,Customer 0387,Consumer,8
+388,Customer 0388,Consumer,5
+389,Customer 0389,Corporate,2
+390,Customer 0390,Small Business,2
+391,Customer 0391,Consumer,7
+392,Customer 0392,Consumer,2
+393,Customer 0393,Small Business,1
+394,Customer 0394,Consumer,8
+395,Customer 0395,Corporate,5
+396,Customer 0396,Consumer,3
+397,Customer 0397,Consumer,7
+398,Customer 0398,Consumer,1
+399,Customer 0399,Consumer,6
+400,Customer 0400,Consumer,3
+401,Customer 0401,Consumer,5
+402,Customer 0402,Consumer,6
+403,Customer 0403,Corporate,8
+404,Customer 0404,Consumer,4
+405,Customer 0405,Small Business,1
+406,Customer 0406,Consumer,1
+407,Customer 0407,Consumer,6
+408,Customer 0408,Consumer,5
+409,Customer 0409,Consumer,8
+410,Customer 0410,Consumer,2
+411,Customer 0411,Consumer,8
+412,Customer 0412,Small Business,5
+413,Customer 0413,Consumer,8
+414,Customer 0414,Corporate,2
+415,Customer 0415,Consumer,1
+416,Customer 0416,Consumer,7
+417,Customer 0417,Consumer,2
+418,Customer 0418,Small Business,5
+419,Customer 0419,Consumer,5
+420,Customer 0420,Consumer,8
+421,Customer 0421,Consumer,7
+422,Customer 0422,Small Business,6
+423,Customer 0423,Consumer,1
+424,Customer 0424,Consumer,8
+425,Customer 0425,Consumer,1
+426,Customer 0426,Small Business,1
+427,Customer 0427,Small Business,8
+428,Customer 0428,Consumer,5
+429,Customer 0429,Corporate,3
+430,Customer 0430,Consumer,2
+431,Customer 0431,Consumer,8
+432,Customer 0432,Consumer,6
+433,Customer 0433,Small Business,8
+434,Customer 0434,Consumer,8
+435,Customer 0435,Consumer,3
+436,Customer 0436,Consumer,8
+437,Customer 0437,Consumer,2
+438,Customer 0438,Consumer,8
+439,Customer 0439,Consumer,8
+440,Customer 0440,Consumer,5
+441,Customer 0441,Small Business,1
+442,Customer 0442,Consumer,1
+443,Customer 0443,Consumer,4
+444,Customer 0444,Corporate,7
+445,Customer 0445,Small Business,5
+446,Customer 0446,Consumer,8
+447,Customer 0447,Consumer,2
+448,Customer 0448,Consumer,8
+449,Customer 0449,Consumer,3
+450,Customer 0450,Consumer,2
+451,Customer 0451,Corporate,4
+452,Customer 0452,Consumer,1
+453,Customer 0453,Small Business,2
+454,Customer 0454,Small Business,2
+455,Customer 0455,Consumer,1
+456,Customer 0456,Consumer,1
+457,Customer 0457,Consumer,4
+458,Customer 0458,Corporate,5
+459,Customer 0459,Consumer,1
+460,Customer 0460,Small Business,8
+461,Customer 0461,Consumer,3
+462,Customer 0462,Consumer,2
+463,Customer 0463,Consumer,8
+464,Customer 0464,Corporate,2
+465,Customer 0465,Corporate,4
+466,Customer 0466,Consumer,6
+467,Customer 0467,Small Business,1
+468,Customer 0468,Consumer,5
+469,Customer 0469,Consumer,8
+470,Customer 0470,Consumer,8
+471,Customer 0471,Consumer,1
+472,Customer 0472,Consumer,1
+473,Customer 0473,Small Business,8
+474,Customer 0474,Consumer,4
+475,Customer 0475,Consumer,5
+476,Customer 0476,Consumer,3
+477,Customer 0477,Consumer,1
+478,Customer 0478,Consumer,7
+479,Customer 0479,Small Business,7
+480,Customer 0480,Consumer,1
+481,Customer 0481,Consumer,6
+482,Customer 0482,Small Business,2
+483,Customer 0483,Consumer,6
+484,Customer 0484,Consumer,7
+485,Customer 0485,Small Business,5
+486,Customer 0486,Consumer,2
+487,Customer 0487,Small Business,5
+488,Customer 0488,Consumer,1
+489,Customer 0489,Corporate,7
+490,Customer 0490,Small Business,8
+491,Customer 0491,Consumer,6
+492,Customer 0492,Consumer,1
+493,Customer 0493,Corporate,4
+494,Customer 0494,Consumer,6
+495,Customer 0495,Consumer,2
+496,Customer 0496,Consumer,1
+497,Customer 0497,Consumer,6
+498,Customer 0498,Consumer,1
+499,Customer 0499,Consumer,2
+500,Customer 0500,Consumer,4
+501,Customer 0501,Small Business,1
+502,Customer 0502,Consumer,1
+503,Customer 0503,Corporate,1
+504,Customer 0504,Small Business,5
+505,Customer 0505,Consumer,8
+506,Customer 0506,Consumer,4
+507,Customer 0507,Consumer,4
+508,Customer 0508,Consumer,7
+509,Customer 0509,Consumer,6
+510,Customer 0510,Consumer,7
+511,Customer 0511,Consumer,1
+512,Customer 0512,Consumer,3
+513,Customer 0513,Consumer,2
+514,Customer 0514,Consumer,3
+515,Customer 0515,Consumer,8
+516,Customer 0516,Consumer,8
+517,Customer 0517,Consumer,8
+518,Customer 0518,Small Business,8
+519,Customer 0519,Consumer,4
+520,Customer 0520,Consumer,5
+521,Customer 0521,Corporate,4
+522,Customer 0522,Corporate,1
+523,Customer 0523,Consumer,8
+524,Customer 0524,Consumer,7
+525,Customer 0525,Consumer,1
+526,Customer 0526,Consumer,6
+527,Customer 0527,Consumer,2
+528,Customer 0528,Corporate,2
+529,Customer 0529,Consumer,7
+530,Customer 0530,Corporate,8
+531,Customer 0531,Consumer,6
+532,Customer 0532,Consumer,1
+533,Customer 0533,Consumer,3
+534,Customer 0534,Small Business,7
+535,Customer 0535,Consumer,2
+536,Customer 0536,Consumer,4
+537,Customer 0537,Small Business,4
+538,Customer 0538,Small Business,3
+539,Customer 0539,Consumer,4
+540,Customer 0540,Small Business,1
+541,Customer 0541,Consumer,3
+542,Customer 0542,Consumer,3
+543,Customer 0543,Consumer,6
+544,Customer 0544,Consumer,3
+545,Customer 0545,Consumer,5
+546,Customer 0546,Corporate,1
+547,Customer 0547,Consumer,5
+548,Customer 0548,Small Business,1
+549,Customer 0549,Consumer,3
+550,Customer 0550,Consumer,5
+551,Customer 0551,Corporate,6
+552,Customer 0552,Small Business,8
+553,Customer 0553,Consumer,4
+554,Customer 0554,Consumer,1
+555,Customer 0555,Consumer,3
+556,Customer 0556,Small Business,2
+557,Customer 0557,Consumer,8
+558,Customer 0558,Consumer,1
+559,Customer 0559,Consumer,3
+560,Customer 0560,Consumer,8
+561,Customer 0561,Small Business,5
+562,Customer 0562,Consumer,1
+563,Customer 0563,Small Business,2
+564,Customer 0564,Consumer,5
+565,Customer 0565,Consumer,4
+566,Customer 0566,Consumer,5
+567,Customer 0567,Consumer,7
+568,Customer 0568,Consumer,2
+569,Customer 0569,Small Business,4
+570,Customer 0570,Consumer,1
+571,Customer 0571,Consumer,5
+572,Customer 0572,Small Business,8
+573,Customer 0573,Consumer,8
+574,Customer 0574,Consumer,6
+575,Customer 0575,Consumer,5
+576,Customer 0576,Consumer,1
+577,Customer 0577,Consumer,3
+578,Customer 0578,Consumer,6
+579,Customer 0579,Consumer,4
+580,Customer 0580,Small Business,5
+581,Customer 0581,Consumer,1
+582,Customer 0582,Consumer,2
+583,Customer 0583,Small Business,2
+584,Customer 0584,Small Business,1
+585,Customer 0585,Consumer,8
+586,Customer 0586,Small Business,1
+587,Customer 0587,Consumer,4
+588,Customer 0588,Consumer,4
+589,Customer 0589,Small Business,8
+590,Customer 0590,Consumer,7
+591,Customer 0591,Consumer,1
+592,Customer 0592,Consumer,8
+593,Customer 0593,Consumer,8
+594,Customer 0594,Consumer,7
+595,Customer 0595,Corporate,7
+596,Customer 0596,Consumer,8
+597,Customer 0597,Consumer,8
+598,Customer 0598,Consumer,7
+599,Customer 0599,Small Business,5
+600,Customer 0600,Consumer,6
+601,Customer 0601,Consumer,8
+602,Customer 0602,Small Business,2
+603,Customer 0603,Corporate,8
+604,Customer 0604,Consumer,6
+605,Customer 0605,Small Business,4
+606,Customer 0606,Consumer,5
+607,Customer 0607,Consumer,7
+608,Customer 0608,Consumer,1
+609,Customer 0609,Consumer,3
+610,Customer 0610,Consumer,1
+611,Customer 0611,Small Business,4
+612,Customer 0612,Corporate,6
+613,Customer 0613,Consumer,4
+614,Customer 0614,Small Business,6
+615,Customer 0615,Corporate,4
+616,Customer 0616,Corporate,8
+617,Customer 0617,Consumer,7
+618,Customer 0618,Consumer,2
+619,Customer 0619,Small Business,4
+620,Customer 0620,Consumer,8
+621,Customer 0621,Consumer,4
+622,Customer 0622,Small Business,2
+623,Customer 0623,Consumer,1
+624,Customer 0624,Small Business,3
+625,Customer 0625,Consumer,8
+626,Customer 0626,Consumer,5
+627,Customer 0627,Small Business,2
+628,Customer 0628,Consumer,1
+629,Customer 0629,Consumer,4
+630,Customer 0630,Small Business,1
+631,Customer 0631,Consumer,1
+632,Customer 0632,Consumer,6
+633,Customer 0633,Consumer,7
+634,Customer 0634,Small Business,8
+635,Customer 0635,Consumer,8
+636,Customer 0636,Consumer,8
+637,Customer 0637,Small Business,5
+638,Customer 0638,Small Business,4
+639,Customer 0639,Consumer,4
+640,Customer 0640,Small Business,8
+641,Customer 0641,Consumer,8
+642,Customer 0642,Consumer,8
+643,Customer 0643,Small Business,1
+644,Customer 0644,Consumer,1
+645,Customer 0645,Consumer,7
+646,Customer 0646,Consumer,6
+647,Customer 0647,Consumer,8
+648,Customer 0648,Consumer,1
+649,Customer 0649,Consumer,1
+650,Customer 0650,Consumer,1
+651,Customer 0651,Consumer,1
+652,Customer 0652,Small Business,1
+653,Customer 0653,Consumer,8
+654,Customer 0654,Small Business,2
+655,Customer 0655,Small Business,8
+656,Customer 0656,Corporate,5
+657,Customer 0657,Consumer,1
+658,Customer 0658,Consumer,8
+659,Customer 0659,Consumer,8
+660,Customer 0660,Consumer,1
+661,Customer 0661,Small Business,5
+662,Customer 0662,Consumer,4
+663,Customer 0663,Consumer,4
+664,Customer 0664,Small Business,3
+665,Customer 0665,Consumer,3
+666,Customer 0666,Consumer,4
+667,Customer 0667,Corporate,7
+668,Customer 0668,Consumer,1
+669,Customer 0669,Consumer,8
+670,Customer 0670,Consumer,8
+671,Customer 0671,Small Business,1
+672,Customer 0672,Consumer,5
+673,Customer 0673,Consumer,4
+674,Customer 0674,Consumer,4
+675,Customer 0675,Small Business,4
+676,Customer 0676,Consumer,1
+677,Customer 0677,Corporate,7
+678,Customer 0678,Small Business,1
+679,Customer 0679,Corporate,8
+680,Customer 0680,Consumer,6
+681,Customer 0681,Consumer,3
+682,Customer 0682,Small Business,6
+683,Customer 0683,Consumer,5
+684,Customer 0684,Consumer,8
+685,Customer 0685,Consumer,1
+686,Customer 0686,Consumer,1
+687,Customer 0687,Corporate,5
+688,Customer 0688,Consumer,7
+689,Customer 0689,Small Business,3
+690,Customer 0690,Consumer,8
+691,Customer 0691,Small Business,1
+692,Customer 0692,Consumer,3
+693,Customer 0693,Consumer,8
+694,Customer 0694,Consumer,7
+695,Customer 0695,Small Business,1
+696,Customer 0696,Consumer,6
+697,Customer 0697,Corporate,1
+698,Customer 0698,Corporate,1
+699,Customer 0699,Consumer,1
+700,Customer 0700,Consumer,8
+701,Customer 0701,Consumer,2
+702,Customer 0702,Consumer,2
+703,Customer 0703,Consumer,4
+704,Customer 0704,Corporate,4
+705,Customer 0705,Small Business,4
+706,Customer 0706,Small Business,2
+707,Customer 0707,Small Business,6
+708,Customer 0708,Consumer,6
+709,Customer 0709,Consumer,8
+710,Customer 0710,Consumer,7
+711,Customer 0711,Consumer,8
+712,Customer 0712,Consumer,1
+713,Customer 0713,Consumer,5
+714,Customer 0714,Consumer,2
+715,Customer 0715,Small Business,2
+716,Customer 0716,Small Business,3
+717,Customer 0717,Consumer,6
+718,Customer 0718,Corporate,4
+719,Customer 0719,Small Business,1
+720,Customer 0720,Consumer,5
+721,Customer 0721,Consumer,8
+722,Customer 0722,Consumer,8
+723,Customer 0723,Small Business,8
+724,Customer 0724,Corporate,8
+725,Customer 0725,Small Business,2
+726,Customer 0726,Consumer,8
+727,Customer 0727,Corporate,1
+728,Customer 0728,Consumer,1
+729,Customer 0729,Consumer,8
+730,Customer 0730,Consumer,6
+731,Customer 0731,Consumer,8
+732,Customer 0732,Consumer,2
+733,Customer 0733,Consumer,6
+734,Customer 0734,Consumer,6
+735,Customer 0735,Consumer,6
+736,Customer 0736,Small Business,8
+737,Customer 0737,Consumer,8
+738,Customer 0738,Corporate,1
+739,Customer 0739,Small Business,8
+740,Customer 0740,Small Business,2
+741,Customer 0741,Consumer,1
+742,Customer 0742,Corporate,8
+743,Customer 0743,Small Business,2
+744,Customer 0744,Small Business,7
+745,Customer 0745,Consumer,1
+746,Customer 0746,Consumer,8
+747,Customer 0747,Consumer,4
+748,Customer 0748,Consumer,8
+749,Customer 0749,Small Business,6
+750,Customer 0750,Consumer,8
+751,Customer 0751,Small Business,7
+752,Customer 0752,Small Business,8
+753,Customer 0753,Consumer,1
+754,Customer 0754,Consumer,1
+755,Customer 0755,Small Business,1
+756,Customer 0756,Consumer,8
+757,Customer 0757,Small Business,8
+758,Customer 0758,Small Business,2
+759,Customer 0759,Small Business,1
+760,Customer 0760,Small Business,3
+761,Customer 0761,Consumer,3
+762,Customer 0762,Consumer,8
+763,Customer 0763,Consumer,4
+764,Customer 0764,Small Business,2
+765,Customer 0765,Consumer,7
+766,Customer 0766,Consumer,8
+767,Customer 0767,Consumer,2
+768,Customer 0768,Consumer,7
+769,Customer 0769,Small Business,8
+770,Customer 0770,Consumer,2
+771,Customer 0771,Consumer,6
+772,Customer 0772,Consumer,3
+773,Customer 0773,Consumer,7
+774,Customer 0774,Corporate,7
+775,Customer 0775,Consumer,1
+776,Customer 0776,Consumer,1
+777,Customer 0777,Small Business,1
+778,Customer 0778,Consumer,2
+779,Customer 0779,Small Business,7
+780,Customer 0780,Small Business,1
+781,Customer 0781,Consumer,1
+782,Customer 0782,Consumer,7
+783,Customer 0783,Small Business,3
+784,Customer 0784,Small Business,8
+785,Customer 0785,Consumer,8
+786,Customer 0786,Consumer,5
+787,Customer 0787,Consumer,2
+788,Customer 0788,Small Business,4
+789,Customer 0789,Small Business,7
+790,Customer 0790,Consumer,1
+791,Customer 0791,Consumer,7
+792,Customer 0792,Small Business,6
+793,Customer 0793,Consumer,6
+794,Customer 0794,Consumer,7
+795,Customer 0795,Consumer,6
+796,Customer 0796,Consumer,4
+797,Customer 0797,Consumer,1
+798,Customer 0798,Consumer,6
+799,Customer 0799,Consumer,8
+800,Customer 0800,Consumer,6
+801,Customer 0801,Consumer,2
+802,Customer 0802,Consumer,4
+803,Customer 0803,Small Business,8
+804,Customer 0804,Consumer,2
+805,Customer 0805,Corporate,8
+806,Customer 0806,Consumer,4
+807,Customer 0807,Consumer,6
+808,Customer 0808,Corporate,3
+809,Customer 0809,Small Business,1
+810,Customer 0810,Consumer,3
+811,Customer 0811,Consumer,3
+812,Customer 0812,Consumer,8
+813,Customer 0813,Consumer,7
+814,Customer 0814,Corporate,8
+815,Customer 0815,Consumer,3
+816,Customer 0816,Consumer,5
+817,Customer 0817,Consumer,7
+818,Customer 0818,Small Business,4
+819,Customer 0819,Consumer,6
+820,Customer 0820,Corporate,3
+821,Customer 0821,Small Business,6
+822,Customer 0822,Corporate,2
+823,Customer 0823,Consumer,8
+824,Customer 0824,Consumer,8
+825,Customer 0825,Small Business,4
+826,Customer 0826,Consumer,3
+827,Customer 0827,Corporate,1
+828,Customer 0828,Consumer,2
+829,Customer 0829,Small Business,7
+830,Customer 0830,Consumer,3
+831,Customer 0831,Small Business,2
+832,Customer 0832,Consumer,1
+833,Customer 0833,Corporate,1
+834,Customer 0834,Small Business,7
+835,Customer 0835,Small Business,8
+836,Customer 0836,Small Business,4
+837,Customer 0837,Corporate,2
+838,Customer 0838,Consumer,2
+839,Customer 0839,Small Business,2
+840,Customer 0840,Small Business,1
+841,Customer 0841,Consumer,3
+842,Customer 0842,Consumer,6
+843,Customer 0843,Consumer,7
+844,Customer 0844,Consumer,7
+845,Customer 0845,Consumer,4
+846,Customer 0846,Consumer,1
+847,Customer 0847,Consumer,5
+848,Customer 0848,Consumer,7
+849,Customer 0849,Small Business,8
+850,Customer 0850,Consumer,1
+851,Customer 0851,Consumer,2
+852,Customer 0852,Consumer,1
+853,Customer 0853,Consumer,1
+854,Customer 0854,Consumer,8
+855,Customer 0855,Consumer,2
+856,Customer 0856,Small Business,1
+857,Customer 0857,Small Business,8
+858,Customer 0858,Small Business,3
+859,Customer 0859,Small Business,1
+860,Customer 0860,Consumer,1
+861,Customer 0861,Small Business,3
+862,Customer 0862,Consumer,8
+863,Customer 0863,Small Business,8
+864,Customer 0864,Consumer,7
+865,Customer 0865,Consumer,3
+866,Customer 0866,Consumer,7
+867,Customer 0867,Consumer,3
+868,Customer 0868,Consumer,4
+869,Customer 0869,Consumer,6
+870,Customer 0870,Consumer,6
+871,Customer 0871,Consumer,4
+872,Customer 0872,Small Business,7
+873,Customer 0873,Consumer,7
+874,Customer 0874,Small Business,8
+875,Customer 0875,Consumer,1
+876,Customer 0876,Corporate,8
+877,Customer 0877,Consumer,8
+878,Customer 0878,Small Business,6
+879,Customer 0879,Consumer,6
+880,Customer 0880,Consumer,8
+881,Customer 0881,Consumer,3
+882,Customer 0882,Consumer,7
+883,Customer 0883,Small Business,8
+884,Customer 0884,Small Business,5
+885,Customer 0885,Small Business,5
+886,Customer 0886,Consumer,1
+887,Customer 0887,Corporate,1
+888,Customer 0888,Small Business,2
+889,Customer 0889,Consumer,4
+890,Customer 0890,Consumer,2
+891,Customer 0891,Small Business,5
+892,Customer 0892,Corporate,1
+893,Customer 0893,Consumer,3
+894,Customer 0894,Consumer,1
+895,Customer 0895,Small Business,8
+896,Customer 0896,Consumer,8
+897,Customer 0897,Consumer,7
+898,Customer 0898,Consumer,1
+899,Customer 0899,Consumer,8
+900,Customer 0900,Consumer,6
+901,Customer 0901,Consumer,4
+902,Customer 0902,Small Business,7
+903,Customer 0903,Consumer,2
+904,Customer 0904,Consumer,7
+905,Customer 0905,Consumer,3
+906,Customer 0906,Consumer,1
+907,Customer 0907,Consumer,1
+908,Customer 0908,Small Business,5
+909,Customer 0909,Consumer,1
+910,Customer 0910,Small Business,8
+911,Customer 0911,Small Business,8
+912,Customer 0912,Consumer,8
+913,Customer 0913,Consumer,3
+914,Customer 0914,Corporate,6
+915,Customer 0915,Consumer,5
+916,Customer 0916,Small Business,1
+917,Customer 0917,Small Business,8
+918,Customer 0918,Corporate,8
+919,Customer 0919,Consumer,1
+920,Customer 0920,Small Business,8
+921,Customer 0921,Corporate,3
+922,Customer 0922,Corporate,1
+923,Customer 0923,Consumer,5
+924,Customer 0924,Consumer,2
+925,Customer 0925,Small Business,5
+926,Customer 0926,Small Business,7
+927,Customer 0927,Consumer,3
+928,Customer 0928,Small Business,6
+929,Customer 0929,Consumer,3
+930,Customer 0930,Consumer,8
+931,Customer 0931,Consumer,7
+932,Customer 0932,Small Business,1
+933,Customer 0933,Corporate,7
+934,Customer 0934,Consumer,4
+935,Customer 0935,Consumer,1
+936,Customer 0936,Consumer,2
+937,Customer 0937,Consumer,1
+938,Customer 0938,Consumer,7
+939,Customer 0939,Consumer,6
+940,Customer 0940,Small Business,4
+941,Customer 0941,Consumer,4
+942,Customer 0942,Small Business,1
+943,Customer 0943,Small Business,4
+944,Customer 0944,Consumer,8
+945,Customer 0945,Consumer,8
+946,Customer 0946,Consumer,1
+947,Customer 0947,Consumer,1
+948,Customer 0948,Consumer,1
+949,Customer 0949,Corporate,4
+950,Customer 0950,Corporate,7
+951,Customer 0951,Small Business,1
+952,Customer 0952,Consumer,7
+953,Customer 0953,Consumer,6
+954,Customer 0954,Consumer,1
+955,Customer 0955,Small Business,8
+956,Customer 0956,Consumer,8
+957,Customer 0957,Consumer,7
+958,Customer 0958,Consumer,4
+959,Customer 0959,Corporate,6
+960,Customer 0960,Small Business,1
+961,Customer 0961,Consumer,7
+962,Customer 0962,Corporate,8
+963,Customer 0963,Consumer,1
+964,Customer 0964,Small Business,3
+965,Customer 0965,Small Business,4
+966,Customer 0966,Consumer,8
+967,Customer 0967,Consumer,1
+968,Customer 0968,Consumer,4
+969,Customer 0969,Consumer,7
+970,Customer 0970,Consumer,5
+971,Customer 0971,Small Business,1
+972,Customer 0972,Consumer,7
+973,Customer 0973,Consumer,1
+974,Customer 0974,Consumer,1
+975,Customer 0975,Consumer,8
+976,Customer 0976,Small Business,4
+977,Customer 0977,Consumer,3
+978,Customer 0978,Consumer,6
+979,Customer 0979,Consumer,3
+980,Customer 0980,Consumer,8
+981,Customer 0981,Small Business,6
+982,Customer 0982,Small Business,5
+983,Customer 0983,Small Business,6
+984,Customer 0984,Consumer,1
+985,Customer 0985,Small Business,8
+986,Customer 0986,Small Business,8
+987,Customer 0987,Consumer,1
+988,Customer 0988,Small Business,1
+989,Customer 0989,Consumer,5
+990,Customer 0990,Consumer,8
+991,Customer 0991,Corporate,4
+992,Customer 0992,Small Business,4
+993,Customer 0993,Corporate,1
+994,Customer 0994,Consumer,8
+995,Customer 0995,Consumer,5
+996,Customer 0996,Small Business,8
+997,Customer 0997,Consumer,8
+998,Customer 0998,Consumer,5
+999,Customer 0999,Small Business,1
+1000,Customer 1000,Consumer,2
+1001,Customer 1001,Small Business,1
+1002,Customer 1002,Consumer,8
+1003,Customer 1003,Consumer,5
+1004,Customer 1004,Small Business,5
+1005,Customer 1005,Consumer,2
+1006,Customer 1006,Consumer,3
+1007,Customer 1007,Small Business,4
+1008,Customer 1008,Consumer,5
+1009,Customer 1009,Consumer,8
+1010,Customer 1010,Consumer,1
+1011,Customer 1011,Consumer,4
+1012,Customer 1012,Consumer,7
+1013,Customer 1013,Consumer,1
+1014,Customer 1014,Consumer,8
+1015,Customer 1015,Consumer,6
+1016,Customer 1016,Corporate,3
+1017,Customer 1017,Consumer,2
+1018,Customer 1018,Small Business,3
+1019,Customer 1019,Consumer,1
+1020,Customer 1020,Consumer,7
+1021,Customer 1021,Small Business,2
+1022,Customer 1022,Consumer,1
+1023,Customer 1023,Consumer,3
+1024,Customer 1024,Corporate,3
+1025,Customer 1025,Consumer,2
+1026,Customer 1026,Consumer,1
+1027,Customer 1027,Small Business,4
+1028,Customer 1028,Small Business,8
+1029,Customer 1029,Corporate,8
+1030,Customer 1030,Consumer,7
+1031,Customer 1031,Consumer,1
+1032,Customer 1032,Corporate,4
+1033,Customer 1033,Consumer,1
+1034,Customer 1034,Consumer,3
+1035,Customer 1035,Consumer,8
+1036,Customer 1036,Small Business,8
+1037,Customer 1037,Consumer,8
+1038,Customer 1038,Consumer,3
+1039,Customer 1039,Consumer,3
+1040,Customer 1040,Consumer,4
+1041,Customer 1041,Small Business,3
+1042,Customer 1042,Consumer,6
+1043,Customer 1043,Small Business,4
+1044,Customer 1044,Small Business,6
+1045,Customer 1045,Consumer,4
+1046,Customer 1046,Small Business,1
+1047,Customer 1047,Corporate,8
+1048,Customer 1048,Small Business,6
+1049,Customer 1049,Consumer,5
+1050,Customer 1050,Consumer,2
+1051,Customer 1051,Consumer,2
+1052,Customer 1052,Consumer,2
+1053,Customer 1053,Consumer,8
+1054,Customer 1054,Corporate,2
+1055,Customer 1055,Small Business,5
+1056,Customer 1056,Corporate,4
+1057,Customer 1057,Small Business,3
+1058,Customer 1058,Small Business,1
+1059,Customer 1059,Consumer,1
+1060,Customer 1060,Consumer,4
+1061,Customer 1061,Corporate,6
+1062,Customer 1062,Consumer,1
+1063,Customer 1063,Small Business,1
+1064,Customer 1064,Small Business,1
+1065,Customer 1065,Small Business,1
+1066,Customer 1066,Small Business,8
+1067,Customer 1067,Small Business,6
+1068,Customer 1068,Consumer,5
+1069,Customer 1069,Consumer,8
+1070,Customer 1070,Small Business,4
+1071,Customer 1071,Consumer,4
+1072,Customer 1072,Consumer,6
+1073,Customer 1073,Consumer,3
+1074,Customer 1074,Consumer,5
+1075,Customer 1075,Consumer,8
+1076,Customer 1076,Consumer,8
+1077,Customer 1077,Corporate,1
+1078,Customer 1078,Small Business,7
+1079,Customer 1079,Small Business,1
+1080,Customer 1080,Consumer,8
+1081,Customer 1081,Consumer,8
+1082,Customer 1082,Corporate,8
+1083,Customer 1083,Consumer,8
+1084,Customer 1084,Small Business,3
+1085,Customer 1085,Consumer,8
+1086,Customer 1086,Small Business,2
+1087,Customer 1087,Consumer,1
+1088,Customer 1088,Consumer,4
+1089,Customer 1089,Consumer,1
+1090,Customer 1090,Small Business,7
+1091,Customer 1091,Small Business,1
+1092,Customer 1092,Small Business,2
+1093,Customer 1093,Consumer,8
+1094,Customer 1094,Consumer,6
+1095,Customer 1095,Consumer,2
+1096,Customer 1096,Consumer,8
+1097,Customer 1097,Small Business,1
+1098,Customer 1098,Consumer,5
+1099,Customer 1099,Consumer,8
+1100,Customer 1100,Consumer,5
+1101,Customer 1101,Small Business,4
+1102,Customer 1102,Consumer,2
+1103,Customer 1103,Consumer,8
+1104,Customer 1104,Consumer,2
+1105,Customer 1105,Corporate,8
+1106,Customer 1106,Corporate,6
+1107,Customer 1107,Consumer,3
+1108,Customer 1108,Consumer,5
+1109,Customer 1109,Consumer,5
+1110,Customer 1110,Consumer,2
+1111,Customer 1111,Consumer,7
+1112,Customer 1112,Corporate,2
+1113,Customer 1113,Consumer,5
+1114,Customer 1114,Small Business,4
+1115,Customer 1115,Small Business,1
+1116,Customer 1116,Consumer,8
+1117,Customer 1117,Consumer,4
+1118,Customer 1118,Corporate,1
+1119,Customer 1119,Consumer,8
+1120,Customer 1120,Consumer,4
+1121,Customer 1121,Consumer,8
+1122,Customer 1122,Consumer,1
+1123,Customer 1123,Consumer,8
+1124,Customer 1124,Consumer,7
+1125,Customer 1125,Small Business,6
+1126,Customer 1126,Small Business,3
+1127,Customer 1127,Consumer,8
+1128,Customer 1128,Consumer,4
+1129,Customer 1129,Consumer,1
+1130,Customer 1130,Consumer,7
+1131,Customer 1131,Consumer,5
+1132,Customer 1132,Consumer,2
+1133,Customer 1133,Corporate,5
+1134,Customer 1134,Consumer,6
+1135,Customer 1135,Consumer,1
+1136,Customer 1136,Consumer,7
+1137,Customer 1137,Corporate,5
+1138,Customer 1138,Consumer,1
+1139,Customer 1139,Consumer,6
+1140,Customer 1140,Small Business,8
+1141,Customer 1141,Consumer,4
+1142,Customer 1142,Corporate,6
+1143,Customer 1143,Corporate,2
+1144,Customer 1144,Corporate,4
+1145,Customer 1145,Consumer,2
+1146,Customer 1146,Corporate,6
+1147,Customer 1147,Small Business,8
+1148,Customer 1148,Consumer,1
+1149,Customer 1149,Small Business,7
+1150,Customer 1150,Consumer,2
+1151,Customer 1151,Consumer,1
+1152,Customer 1152,Corporate,5
+1153,Customer 1153,Consumer,1
+1154,Customer 1154,Small Business,8
+1155,Customer 1155,Corporate,4
+1156,Customer 1156,Small Business,8
+1157,Customer 1157,Consumer,8
+1158,Customer 1158,Consumer,1
+1159,Customer 1159,Consumer,5
+1160,Customer 1160,Small Business,8
+1161,Customer 1161,Consumer,5
+1162,Customer 1162,Small Business,7
+1163,Customer 1163,Consumer,1
+1164,Customer 1164,Small Business,2
+1165,Customer 1165,Consumer,2
+1166,Customer 1166,Consumer,2
+1167,Customer 1167,Small Business,4
+1168,Customer 1168,Corporate,4
+1169,Customer 1169,Small Business,1
+1170,Customer 1170,Small Business,8
+1171,Customer 1171,Consumer,3
+1172,Customer 1172,Consumer,1
+1173,Customer 1173,Corporate,6
+1174,Customer 1174,Consumer,1
+1175,Customer 1175,Small Business,6
+1176,Customer 1176,Corporate,8
+1177,Customer 1177,Small Business,5
+1178,Customer 1178,Small Business,8
+1179,Customer 1179,Consumer,5
+1180,Customer 1180,Consumer,5
+1181,Customer 1181,Consumer,8
+1182,Customer 1182,Small Business,1
+1183,Customer 1183,Corporate,5
+1184,Customer 1184,Small Business,8
+1185,Customer 1185,Consumer,8
+1186,Customer 1186,Consumer,1
+1187,Customer 1187,Consumer,3
+1188,Customer 1188,Consumer,6
+1189,Customer 1189,Consumer,8
+1190,Customer 1190,Small Business,1
+1191,Customer 1191,Consumer,5
+1192,Customer 1192,Consumer,8
+1193,Customer 1193,Consumer,4
+1194,Customer 1194,Small Business,5
+1195,Customer 1195,Consumer,1
+1196,Customer 1196,Consumer,6
+1197,Customer 1197,Consumer,4
+1198,Customer 1198,Corporate,6
+1199,Customer 1199,Consumer,5
+1200,Customer 1200,Consumer,6

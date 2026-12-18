@@ -1,0 +1,54 @@
+filter_context,measure,expected_value
+All dates,Revenue,478614.68
+All dates,Cost,237001.6
+All dates,Gross Profit,241613.08
+All dates,Gross Margin %,0.5048
+All dates,Orders,4430.0
+All dates,Units,17054.0
+All dates,Active Customers,1097.0
+All dates,Avg Order Value,108.0394
+All dates,Return Rate %,0.0498
+Year = 2023,Revenue,223410.27
+Year = 2023,Cost,110437.6
+Year = 2023,Gross Profit,112972.67
+Year = 2023,Gross Margin %,0.5057
+Year = 2023,Orders,2043.0
+Year = 2023,Units,7924.0
+Year = 2023,Active Customers,869.0
+Year = 2023,Avg Order Value,109.354
+Year = 2023,Return Rate %,0.0511
+Year = 2024,Revenue,255204.41
+Year = 2024,Cost,126564.0
+Year = 2024,Gross Profit,128640.41
+Year = 2024,Gross Margin %,0.5041
+Year = 2024,Orders,2387.0
+Year = 2024,Units,9130.0
+Year = 2024,Active Customers,917.0
+Year = 2024,Avg Order Value,106.9143
+Year = 2024,Return Rate %,0.0487
+"Year = 2024, Category = Electronics",Revenue,73271.69
+"Year = 2024, Category = Electronics",Cost,38258.0
+"Year = 2024, Category = Electronics",Gross Profit,35013.69
+"Year = 2024, Category = Electronics",Gross Margin %,0.4779
+"Year = 2024, Category = Electronics",Orders,664.0
+"Year = 2024, Category = Electronics",Units,1427.0
+"Year = 2024, Category = Electronics",Active Customers,434.0
+"Year = 2024, Category = Electronics",Avg Order Value,110.3489
+"Year = 2024, Category = Electronics",Return Rate %,0.081
+"Year = 2024, Region = West",Revenue,75790.65
+"Year = 2024, Region = West",Cost,38498.7
+"Year = 2024, Region = West",Gross Profit,37291.95
+"Year = 2024, Region = West",Gross Margin %,0.492
+"Year = 2024, Region = West",Orders,672.0
+"Year = 2024, Region = West",Units,2614.0
+"Year = 2024, Region = West",Active Customers,264.0
+"Year = 2024, Region = West",Avg Order Value,112.7837
+"Year = 2024, Region = West",Return Rate %,0.042
+Year = 2024,Revenue LY,223410.27
+Year = 2024,Revenue YoY %,0.1423
+"Year = 2024, Month = Jun",Revenue YTD,108890.21
+"Year = 2024, Month = Dec",Revenue YTD,255204.41
+"Year = 2024, Category = Electronics",Revenue % of Total,0.2871
+"Year = 2024, Category = Fitness",Revenue % of Total,0.2427
+"Year = 2024, Category = Home Office",Revenue % of Total,0.3205
+"Year = 2024, Category = Stationery",Revenue % of Total,0.1497

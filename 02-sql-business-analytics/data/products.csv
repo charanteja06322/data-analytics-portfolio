@@ -1,0 +1,31 @@
+product_id,product_name,category,unit_price,unit_cost
+1,Wireless Mouse,Electronics,93.76,58.05
+2,Mechanical Keyboard,Electronics,109.12,45.56
+3,USB-C Hub,Electronics,60.62,37.1
+4,Headphones,Electronics,30.54,18.21
+5,Webcam,Electronics,111.3,54.58
+6,Power Bank,Electronics,60.91,26.41
+7,Desk Mat,Home Office,51.33,24.82
+8,Ergonomic Chair,Home Office,74.68,38.54
+9,Desk Lamp,Home Office,120.58,70.88
+10,Monitor Arm,Home Office,85.67,55.4
+11,Cable Organiser,Home Office,47.63,18.96
+12,Footrest,Home Office,84.77,30.79
+13,Notebook Pack,Stationery,6.73,3.4
+14,Gel Pen Set,Stationery,15.51,9.7
+15,Planner,Stationery,18.84,9.5
+16,Markers,Stationery,16.14,6.85
+17,Sticky Notes,Stationery,6.24,2.54
+18,Desk Organiser,Stationery,20.12,8.25
+19,Yoga Mat,Fitness,33.85,11.89
+20,Resistance Bands,Fitness,57.33,22.72
+21,Water Bottle,Fitness,28.65,17.59
+22,Dumbbells,Fitness,41.0,24.77
+23,Jump Rope,Fitness,47.63,27.27
+24,Foam Roller,Fitness,19.67,10.08
+25,Coffee Grinder,Kitchen,54.53,33.34
+26,Chef Knife,Kitchen,44.57,23.6
+27,Lunch Box,Kitchen,24.03,11.2
+28,Cutting Board,Kitchen,41.97,16.58
+29,Kettle,Kitchen,75.51,35.02
+30,Air Fryer,Kitchen,86.55,45.61

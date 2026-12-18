@@ -1,0 +1,31 @@
+product_name,category,revenue,cumulative_pct,abc_class
+Desk Lamp,Home Office,25442.38,5.6,A
+Mechanical Keyboard,Electronics,25108.51,11.1,A
+Webcam,Electronics,24402.52,16.5,A
+Footrest,Home Office,21573.97,21.2,A
+Wireless Mouse,Electronics,21349.15,25.9,A
+Air Fryer,Kitchen,20499.37,30.5,A
+Kettle,Kitchen,19810.05,34.8,A
+Ergonomic Chair,Home Office,19577.36,39.1,A
+Resistance Bands,Fitness,19237.08,43.4,A
+Power Bank,Electronics,17855.77,47.3,A
+USB-C Hub,Electronics,17340.35,51.1,A
+Monitor Arm,Home Office,16517.18,54.7,A
+Desk Mat,Home Office,16079.12,58.3,A
+Coffee Grinder,Kitchen,15156.61,61.6,A
+Jump Rope,Fitness,14684.33,64.8,A
+Dumbbells,Fitness,14552.95,68.0,A
+Cable Organiser,Home Office,14079.43,71.1,A
+Chef Knife,Kitchen,14046.24,74.2,A
+Yoga Mat,Fitness,12930.7,77.1,A
+Cutting Board,Kitchen,12737.9,79.9,A
+Headphones,Electronics,11941.14,82.5,A
+Lunch Box,Kitchen,11930.9,85.1,B
+Desk Organiser,Stationery,10313.51,87.4,B
+Water Bottle,Fitness,10172.18,89.7,B
+Planner,Stationery,10119.91,91.9,B
+Foam Roller,Fitness,9534.05,94.0,B
+Gel Pen Set,Stationery,8791.07,95.9,B
+Markers,Stationery,7942.49,97.7,C
+Notebook Pack,Stationery,5395.44,98.8,C
+Sticky Notes,Stationery,5238.48,100.0,C

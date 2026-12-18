@@ -1,0 +1,16 @@
+customer_id,full_name,segment,orders,last_order_date,days_since_last_order,lifetime_revenue
+408,Sneha Nair,Corporate,8,2023-12-16,381,2132.25
+538,Arjun Patel,Consumer,9,2024-02-14,321,1814.14
+1146,Arjun Nair,Consumer,8,2023-09-22,466,1736.52
+864,Priya Patel,Consumer,11,2024-06-08,206,1577.77
+1371,Aarav Singh,Small Business,6,2024-06-21,193,1536.43
+232,Rahul Reddy,Small Business,7,2024-04-17,258,1507.81
+1360,Rohan Nair,Corporate,7,2023-10-19,439,1502.05
+1304,Vikram Mehta,Consumer,7,2024-08-11,142,1381.48
+293,Sneha Sharma,Consumer,5,2024-01-27,339,1368.71
+1332,Vikram Singh,Small Business,8,2023-11-14,413,1329.81
+1116,Vikram Singh,Consumer,6,2023-09-19,469,1321.57
+929,Anjali Mehta,Consumer,8,2024-01-29,337,1277.71
+318,Sneha Reddy,Corporate,6,2024-07-13,171,1259.55
+1383,Sneha Iyer,Consumer,7,2024-08-06,147,1224.38
+755,Anjali Khan,Consumer,5,2024-03-29,277,1202.99
