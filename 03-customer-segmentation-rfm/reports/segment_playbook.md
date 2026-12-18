@@ -1,12 +1,12 @@
 # Segment playbook
 
-_3,000 customers, 8,519 orders, $653,661 revenue. Snapshot date = day after the last order._
+3,000 customers, 8,519 orders, $653,661 revenue. Recency is measured to the day after the last order.
 
 ## Headline numbers
 
-- Top 10% of customers generate **46%** of revenue; top 20% generate **64%**.
-- **39%** of customers have bought only once.
-- On average **14%** of a cohort buys again in the month after their first order.
+- Top 10% of customers generate 46% of revenue; top 20% generate 64%.
+- 39% of customers have bought only once.
+- On average 14% of a cohort buys again in the month after their first order.
 
 ## Segments
 
@@ -20,9 +20,9 @@ _3,000 customers, 8,519 orders, $653,661 revenue. Snapshot date = day after the 
 | Hibernating | 432 | 14.4% | 6.2% | 369 | 1.4 | $93 | Low-cost reactivation email; stop spending if there is no response. |
 | Lost | 484 | 16.1% | 6.2% | 579 | 1.3 | $84 | One last win-back/survey, then exclude from paid campaigns. |
 
-## Where to act first
+## Win-back candidates
 
-**At Risk** customers are 9.5% of the base but hold 11.6% of lifetime revenue and have not ordered for 434 days on average: previously valuable customers who went quiet, the natural first group for a win-back test (with a holdout to measure lift).
+At Risk customers are 9.5% of the base but hold 11.6% of lifetime revenue and have not ordered for 434 days on average: customers who spent a fair amount and then stopped. They are a sensible group for a first win-back test, with a holdout group to measure the effect.
 
 ## Method notes
 

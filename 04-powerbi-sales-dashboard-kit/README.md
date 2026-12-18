@@ -1,33 +1,33 @@
-# 04 - Power BI sales dashboard kit (star schema, DAX, Power Query)
+# 04 - Power BI sales dashboard kit
 
-**Tools:** Power BI (DAX, Power Query M, data modelling), Python (data build and independent KPI check)
+Power BI (DAX, Power Query, data model) with Python for the data and the checks
 
-Everything needed to build a three-page Sales Performance report in Power BI Desktop, plus an independent "answer key" to prove
-the measures are right.
+Everything needed to build a three-page sales report in Power BI Desktop: a star schema, DAX measures, Power Query loaders, a theme, a page-by-page spec,
+and a set of expected KPI values to check the measures against.
 
 ![Dashboard preview](docs/dashboard_preview.png)
 
-> **This preview is rendered in Python, not a Power BI screenshot.** It draws page 1 of the layout specified in
-> [`docs/dashboard_spec.md`](docs/dashboard_spec.md) from the same data. **The kit does not include a `.pbix` file**: Power BI Desktop
-> runs on Windows and I have not built the report here. The build checklist takes about 45 minutes.
+This image is not a Power BI screenshot. `src/render_dashboard_preview.py` draws page 1 of the spec with matplotlib, using the same data.
+There is no `.pbix` file in the repo, because Power BI Desktop only runs on Windows and I haven't built the report yet. The checklist at the end of
+`docs/dashboard_spec.md` covers the steps.
 
-## What is in the kit
+## Files
 
-| File | Purpose |
+| File | What it is |
 |---|---|
-| [`src/build_star_schema.py`](src/build_star_schema.py) | Generates a synthetic star schema (1 fact, 4 dimensions; 9,030 sales lines, 731 days) and the Power Query script |
-| [`powerbi/load_data.pq`](powerbi/load_data.pq) | Power Query (M) loaders with typed columns, one query per table |
-| [`powerbi/measures.dax`](powerbi/measures.dax) | 18 documented measures: revenue, margin, AOV, return rate, YoY, YTD, rolling 3M, share of total, ranking, Pareto |
-| [`powerbi/theme.json`](powerbi/theme.json) | Report theme (colours, text classes) |
-| [`docs/data_model.md`](docs/data_model.md) | Star schema diagram (Mermaid), grain, and modelling decisions to explain in interviews |
-| [`docs/dashboard_spec.md`](docs/dashboard_spec.md) | Page-by-page visual spec, interaction rules, build checklist |
-| [`src/validate_kpis.py`](src/validate_kpis.py) -> [`docs/expected_kpis.csv`](docs/expected_kpis.csv) | KPI values per filter context, calculated independently in pandas |
+| `src/build_star_schema.py` | Generates synthetic data: one fact table (9,030 sales lines) and four dimensions (731 days, 1,200 customers, 24 products, 8 cities), plus `powerbi/load_data.pq` |
+| `powerbi/load_data.pq` | Power Query (M) code, one query per table, with column types set |
+| `powerbi/measures.dax` | 18 measures: revenue, cost, margin, orders, AOV, return rate, YoY, YTD, rolling 3 months, share of total, rank, Pareto |
+| `powerbi/theme.json` | Report theme |
+| `docs/data_model.md` | Model diagram and notes on the choices I made |
+| `docs/dashboard_spec.md` | The three pages, visual by visual, and the build checklist |
+| `src/validate_kpis.py`, `docs/expected_kpis.csv` | KPI values for several filter contexts, calculated in pandas |
 
-## How the measures are checked
-`validate_kpis.py` computes each KPI in pandas for several filter contexts (all dates, each year, a category, a region).
-After building the report, set the same slicers and confirm each card matches `expected_kpis.csv`. For example:
+## Checking the measures
+`validate_kpis.py` calculates each KPI in pandas for all dates, each year, one category and one region. Once the report is built, put the same
+slicers on and compare the cards with `expected_kpis.csv`:
 
-| Measure (Year = 2024) | Expected value |
+| Measure, Year = 2024 | Expected value |
 |---|---:|
 | Revenue | $255,204.41 |
 | Cost | $126,564.00 |
@@ -41,20 +41,18 @@ After building the report, set the same slicers and confirm each card matches `e
 | Revenue LY | $223,410.27 |
 | Revenue YoY % | 14.2% |
 
-**Status:** the DAX has **not** been executed in Power BI Desktop in this repo; the expected values exist precisely so that any
-discrepancy (wrong relationship direction, unmarked date table, filter-context mistake) shows up immediately.
+I haven't run the DAX in Power BI Desktop, so these numbers are the only test it has had so far. A mismatch usually means a relationship points the wrong
+way, the date table isn't marked as one, or a filter context is off.
 
-## Why it is built this way
-- **Star schema** with a contiguous, marked date table, so `SAMEPERIODLASTYEAR`, `TOTALYTD` and `DATESINPERIOD` behave.
-- **Measures, not calculated columns,** for everything that aggregates; money lives on the fact table.
-- **Returns as a flag:** Revenue, Cost and Orders exclude returned lines, while `Return Rate %` uses all lines. This definition is
-  stated in the measure file so nobody has to guess.
+## Modelling choices
+- Star schema with a complete, marked date table. `SAMEPERIODLASTYEAR`, `TOTALYTD` and `DATESINPERIOD` give wrong results without one.
+- Money columns sit on the fact table and are summed in measures, never dropped straight into a visual.
+- Returns are a 0/1 flag. Revenue, Cost and Orders leave returned lines out, and Return Rate % counts every line.
 
-## Run it
+## Run
 ```bash
 pip install -r ../requirements.txt
-python src/build_star_schema.py        # data/*.csv + powerbi/load_data.pq
-python src/validate_kpis.py            # docs/expected_kpis.csv
-python src/render_dashboard_preview.py # docs/dashboard_preview.png
+python3 src/build_star_schema.py        # data/*.csv and powerbi/load_data.pq
+python3 src/validate_kpis.py            # docs/expected_kpis.csv
+python3 src/render_dashboard_preview.py # docs/dashboard_preview.png
 ```
-Then follow the **Build checklist** in [`docs/dashboard_spec.md`](docs/dashboard_spec.md).

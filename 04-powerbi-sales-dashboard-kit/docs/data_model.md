@@ -56,11 +56,11 @@ erDiagram
 | `dim_product` | one row per product | 24 |
 | `dim_region` | one row per city | 8 |
 
-## Modelling decisions worth explaining in an interview
+## Modelling notes
 
-- **Star, not one flat table.** Dimensions are filtered once and shared by every visual; `dim_date` enables time intelligence.
-- **`dim_date` is complete and contiguous** (no missing days) and marked as the date table: `SAMEPERIODLASTYEAR`, `TOTALYTD` and `DATESINPERIOD` silently return wrong values otherwise.
-- **`region_key` appears in both `fact_sales` and `dim_customer`.** Only the fact relationship is active, to avoid ambiguous filter paths; the customer-to-region link is imported but left inactive.
-- **Money is stored on the fact table** (`net_revenue`, `cost_amount`) and aggregated in measures, never summed in a visual's "Sum of..." field well.
-- **Returns are a flag, not negative rows**: measures exclude `is_returned = 1` so "Revenue" means kept revenue, while `Return Rate %` uses all lines.
-- **Keys are integers** (`date_key` = `YYYYMMDD`) - small, fast, and unambiguous across locales.
+- One flat table would also work for this data, but with a star schema each dimension is filtered once and shared by every visual, and `dim_date` makes the time-intelligence functions possible.
+- `dim_date` has every day from 2023-01-01 to 2024-12-31 and is marked as the date table. `SAMEPERIODLASTYEAR`, `TOTALYTD` and `DATESINPERIOD` return wrong numbers otherwise.
+- `region_key` is in both `fact_sales` and `dim_customer`. Only the fact relationship is active, so there is a single filter path. The customer-to-region link is loaded but left inactive.
+- `net_revenue` and `cost_amount` are stored on the fact table and summed in measures.
+- Returns are a flag, not negative rows. The measures skip `is_returned = 1`, so "Revenue" means revenue from lines that were kept. `Return Rate %` uses all lines.
+- Keys are integers, and `date_key` is `YYYYMMDD`.

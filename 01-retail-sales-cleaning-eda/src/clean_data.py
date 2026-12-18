@@ -1,7 +1,7 @@
 """Clean the raw retail-orders extract and write a data-quality report.
 
-Every fix is counted, so the report shows *what was wrong, how much, and what
-rule was applied* - the first thing a reviewer asks about a cleaning script.
+Every fix is counted, so the report lists what was wrong, how many rows it
+affected and which rule was applied.
 
 Run:  python src/clean_data.py
 """

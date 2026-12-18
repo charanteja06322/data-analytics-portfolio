@@ -156,7 +156,7 @@ def main() -> None:
     # --- playbook
     m1 = ret[1].dropna().mean()
     lines = ["# Segment playbook", "",
-             f"_{n:,} customers, {len(tx):,} orders, ${total_rev:,.0f} revenue. Snapshot date = day after the last order._", "",
+             f"{n:,} customers, {len(tx):,} orders, ${total_rev:,.0f} revenue. Recency is measured to the day after the last order.", "",
              "## Headline numbers", "",
              f"- Top 10% of customers generate **{top10:.0%}** of revenue; top 20% generate **{top20:.0%}**.",
              f"- **{one_time:.0%}** of customers have bought only once.",
@@ -168,14 +168,14 @@ def main() -> None:
         lines.append(f"| {name} | {r.customers:,.0f} | {r.pct_customers:.1f}% | {r.pct_revenue:.1f}% | {r.avg_recency_days:.0f} | "
                      f"{r.avg_orders:.1f} | ${r.avg_spend:,.0f} | {ACTIONS[name]} |")
     at_risk = seg.loc["At Risk"]
-    lines += ["", "## Where to act first", "",
+    lines += ["", "## Win-back candidates", "",
               f"**At Risk** customers are {at_risk.pct_customers:.1f}% of the base but hold {at_risk.pct_revenue:.1f}% of lifetime revenue "
-              f"and have not ordered for {at_risk.avg_recency_days:.0f} days on average: previously valuable customers who went quiet, the natural first group for a win-back test (with a holdout to measure lift).", "",
+              f"and have not ordered for {at_risk.avg_recency_days:.0f} days on average: customers who spent a fair amount and then stopped. They are a sensible group for a first win-back test, with a holdout group to measure the effect.", "",
               "## Method notes", "",
               "- R and M scores are quintiles by rank. F uses fixed bins (1, 2, 3-4, 5-7, 8+ orders) because many customers share the same count.",
               "- Segment rules are applied in order; see `build_rfm()` in `src/rfm_analysis.py`.",
               "- Data is synthetic; segment sizes illustrate the method, they are not market benchmarks."]
-    (ROOT / "reports" / "segment_playbook.md").write_text("\n".join(lines) + "\n")
+    (ROOT / "reports" / "segment_playbook.md").write_text("\n".join(lines).replace("**", "") + "\n")
     print("\n".join(lines))
 
 

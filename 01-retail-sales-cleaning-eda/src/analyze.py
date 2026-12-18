@@ -60,7 +60,7 @@ def main() -> None:
     q4_share = monthly.loc[[10, 11, 12], 2024].sum() / monthly[2024].sum()
     findings.append(
         f"**Revenue grew {growth:.0%} year on year** ({money(by_year[2023])} in 2023 to {money(by_year[2024])} in 2024). "
-        f"Seasonality is strong: {pd.Timestamp(2024, peak_m, 1):%B} was the peak month and Oct-Dec delivered "
+        f"Sales are seasonal: {pd.Timestamp(2024, peak_m, 1):%B} was the best month, and October to December brought in "
         f"{q4_share:.0%} of 2024 revenue.")
 
     fig, ax = plt.subplots(figsize=(8, 4))
@@ -121,7 +121,7 @@ def main() -> None:
     deep_ppo = deep["profit"].sum() / deep["orders"].sum()
     full_margin, full_ppo = disc.loc[0.0, "margin"], disc.loc[0.0, "profit_per_order"]
     findings.append(
-        f"**Deep discounts (20%+) do not pay for themselves.** Margin falls from {full_margin:.0%} at full price to "
+        f"**Discounts of 20% or more do not pay for themselves.** Margin falls from {full_margin:.0%} at full price to "
         f"{deep_margin:.0%}, and profit per order from {money(full_ppo)} to {money(deep_ppo)}, while average basket size "
         f"only moves from {disc.loc[0.0, 'qty']:.2f} to {deep['qty'].mean():.2f} units. "
         f"Deep discounts are applied to {deep['orders'].sum() / disc['orders'].sum():.0%} of completed orders.")
@@ -144,7 +144,7 @@ def main() -> None:
     findings.append(
         f"**{slow} ships slowest: {ship.loc[slow, 'avg_days']:.1f} days on average and {ship.loc[slow, 'share_over_5']:.0%} of orders "
         f"take more than 5 days**, versus {ship.loc[fast, 'avg_days']:.1f} days in {fast}. "
-        f"{'It is also the lowest-revenue region; this data cannot prove slow delivery causes that, but it is the first hypothesis to test (e.g. repeat-order rate by delivery time).' if slow == low else ''}".strip())
+        f"{'It is also the lowest-revenue region; this data cannot show that slow delivery is the cause. A first thing to test would be repeat-order rate by delivery time.' if slow == low else ''}".strip())
 
     fig, axes = plt.subplots(1, 2, figsize=(11, 4))
     axes[0].bar(reg.index, reg["revenue"], color=BLUE)
@@ -172,9 +172,9 @@ def main() -> None:
     findings.append(f"**{pay.index[0]} is the most-used payment method ({pay.iloc[0]:.0%} of completed orders).**")
 
     # write findings -----------------------------------------------------------
-    body = ["# Key findings", "", "_Computed from the cleaned synthetic dataset by `src/analyze.py`; "
-            "revenue = net revenue on Completed orders._", ""]
-    body += [f"{i}. {t}" for i, t in enumerate(findings, 1)]
+    body = ["# Key findings", "", "Computed by `src/analyze.py` from the cleaned (synthetic) data. Revenue means net revenue "
+            "after discount on Completed orders.", ""]
+    body += [f"{i}. {t.replace('**', '')}" for i, t in enumerate(findings, 1)]
     (REPORTS / "findings.md").write_text("\n".join(body) + "\n")
     print("\n".join(body))
 

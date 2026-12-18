@@ -1,21 +1,21 @@
 # 03 - Customer segmentation (RFM) and cohort retention
 
-**Tools:** Python, Pandas, NumPy, Matplotlib
+Python (Pandas, NumPy, Matplotlib)
 
-Who are the customers worth protecting, and who is slipping away? This project scores every customer on **Recency, Frequency and
-Monetary value**, groups them into seven actionable segments, measures revenue concentration, and builds a monthly **cohort
-retention** heat-map.
+Each customer gets a score for how recently they bought (R), how often (F) and how much they spent (M). The scores are turned
+into seven segments, each with a suggested action. The project also measures how concentrated revenue is, and builds a monthly
+cohort retention heat-map.
 
-> **About the data:** synthetic transaction log (3,000 customers, 8,519 orders, 2023-2024) with different customer behaviours
-> (loyal, big spender, regular, occasional, lapsed). The latent type is **not** in the output - the analysis only sees
-> `customer_id`, `order_date`, `order_value`, like a real export.
+## Data
+Synthetic transaction log: 3,000 customers and 8,519 orders over 2023-2024. The generator gives customers different habits (loyal,
+big spender, regular, occasional, lapsed), but that label isn't saved. The analysis only gets `customer_id`, `order_date` and `order_value`,
+as it would from a real export. Segment sizes depend on how I set the generator, so don't treat them as benchmarks.
 
-## Headline numbers
-- Top 10% of customers generate **46%** of revenue; top 20% generate **64%**.
-- **39%** of customers have bought only once.
-- On average **14%** of a cohort buys again in the month after their first order.
+## Results
+- Top 10% of customers generate 46% of revenue; top 20% generate 64%.
+- 39% of customers have bought only once.
+- On average 14% of a cohort buys again in the month after their first order.
 
-## Segments and recommended actions
 | Segment | Customers | % customers | % revenue | Avg days since last order | Avg orders | Avg spend | Recommended action |
 |---|---:|---:|---:|---:|---:|---:|---|
 | Champions | 362 | 12.1% | 42.4% | 47 | 8.7 | $766 | Reward and recruit: early access, referral programme. Do not discount - they already buy. |
@@ -26,7 +26,7 @@ retention** heat-map.
 | Hibernating | 432 | 14.4% | 6.2% | 369 | 1.4 | $93 | Low-cost reactivation email; stop spending if there is no response. |
 | Lost | 484 | 16.1% | 6.2% | 579 | 1.3 | $84 | One last win-back/survey, then exclude from paid campaigns. |
 
-**Where to act first.** **At Risk** customers are 9.5% of the base but hold 11.6% of lifetime revenue and have not ordered for 434 days on average: previously valuable customers who went quiet, the natural first group for a win-back test (with a holdout to measure lift).
+At Risk customers are 9.5% of the base but hold 11.6% of lifetime revenue and have not ordered for 434 days on average: customers who spent a fair amount and then stopped. They are a sensible group for a first win-back test, with a holdout group to measure the effect.
 
 | | |
 |---|---|
@@ -34,21 +34,18 @@ retention** heat-map.
 
 ![Cohort retention](reports/figures/03_cohort_retention.png)
 
-## Method
-- **R** = days since last order, **M** = total spend - scored 1-5 by quintile rank.
-- **F** = order count, scored with *fixed bins* (1, 2, 3-4, 5-7, 8+) because many customers share the same count, and quantile
-  scoring would split identical customers across different scores.
-- Segments come from ordered rules on R and F (`build_rfm()` in [`src/rfm_analysis.py`](src/rfm_analysis.py)).
-- Cohort retention: cohort = first-purchase month; cells that haven't happened yet are left blank rather than shown as 0%.
-- Output [`data/customer_segments.csv`](data/customer_segments.csv) has one row per customer, ready to load into a CRM or BI tool.
+## How the scoring works
+- R (days since last order) and M (total spend) are scored 1-5 by quintile rank.
+- F (order count) uses fixed bins: 1, 2, 3-4, 5-7, 8+. Many customers have the same count, and quintiles would give identical customers different scores.
+- Segments come from ordered rules on R and F, in `build_rfm()` in `src/rfm_analysis.py`.
+- Cohort = month of first purchase. Months that haven't happened yet are left blank, not shown as 0%.
+- `data/customer_segments.csv` has one row per customer.
 
-## Run it
+## Run
 ```bash
 pip install -r ../requirements.txt
-python src/generate_transactions.py   # data/transactions.csv
-python src/rfm_analysis.py            # segments, playbook and charts
+python3 src/generate_transactions.py   # data/transactions.csv
+python3 src/rfm_analysis.py            # segments, playbook, charts
 ```
 
-## Limits
-RFM describes past behaviour; it doesn't prove a campaign would work. The suggested win-back test should run with a **holdout group** to
-measure lift. Segment sizes depend on the synthetic data and are not benchmarks.
+RFM only describes past behaviour. Whether a win-back offer works has to be tested, ideally with a holdout group.
